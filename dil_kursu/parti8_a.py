@@ -340,7 +340,7 @@ _a2(69, "Keşifler ve icatlar", "Bilim, keşifler ve bir şeyin nasıl yapıldı
   "One day, he saw something strange. The chocolate bar in his pocket had melted!", "He wanted an explanation, so he tried again with some popcorn. It started to pop.",
   "By using this discovery, he made the first microwave oven.", "The first model was enormous. It was almost two metres tall and very heavy.",
   "Today, the figures are amazing: more than ninety per cent of American homes contain a microwave.", "And it all started with a chocolate bar."],
- [("Percy Spencer nerede çalışıyordu?", "Where was Percy Spencer working?", "In a lab with radar machines."),
+ [("Mühendis nerede çalışıyordu?", "Where was Percy Spencer working?", "In a lab with radar machines."),
   ("Cebindeki çikolataya ne oldu?", "What happened to the chocolate in his pocket?", "It melted."),
   ("İlk model nasıldı?", "What was the first model like?", "Enormous, almost two metres tall and very heavy.")],
  ["Şimdi sıra sizde. Önemli bulduğunuz bir icadı İngilizce anlatın ve hayatımızı nasıl değiştirdiğini söyleyin."] + SIRA,

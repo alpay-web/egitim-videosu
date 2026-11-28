@@ -1,0 +1,99 @@
+{
+"baslik": "dil kursu parti 8 düzeltme",
+"telaffuz": {
+"A1": "a bir",
+"A2": "a iki",
+"B1": "be bir",
+"B2": "be iki",
+"C1": "ce bir",
+"IELTS": "ayelts",
+"YDS": "ye de se",
+"Green": "Grin",
+"Kate": "Keyt",
+"Scrum": "Skram",
+"podcast'inden": "podkestinden",
+"Mr Brown": "Mister Braun",
+"Jack": "Cek",
+"Tom'un": "Tomun"
+},
+"sahneler": [
+{
+"baslik": "c1",
+"tur": "metin",
+"metin": "Şu kalıptan sonra ise fiil ek alır:",
+"anlatim": "Şu kalıptan sonra ise fiil ek alır:"
+},
+{
+"baslik": "c2",
+"tur": "metin",
+"metin": "olağan, her zamanki.",
+"anlatim": "olağan, her zamanki."
+},
+{
+"baslik": "c3",
+"tur": "metin",
+"metin": "Eski şehirde sokaklar dar.",
+"anlatim": "Eski şehirde sokaklar dar."
+},
+{
+"baslik": "c4",
+"tur": "metin",
+"metin": "Büyükanneyle nerede tanıştı?",
+"anlatim": "Büyükanneyle nerede tanıştı?"
+},
+{
+"baslik": "c5",
+"tur": "metin",
+"metin": "Mühendis nerede çalışıyordu?",
+"anlatim": "Mühendis nerede çalışıyordu?"
+},
+{
+"baslik": "c6",
+"tur": "metin",
+"metin": "temerrüt, ödememe; ödememek.",
+"anlatim": "temerrüt, ödememe; ödememek."
+},
+{
+"baslik": "c7",
+"tur": "metin",
+"metin": "Onay oranı ne?",
+"anlatim": "Onay oranı ne?"
+},
+{
+"baslik": "c8",
+"tur": "metin",
+"metin": "Öğretmenler modern pedagojide eğitiliyor.",
+"anlatim": "Öğretmenler modern pedagojide eğitiliyor."
+},
+{
+"baslik": "c9",
+"tur": "metin",
+"metin": "Ardından mastar gelir:",
+"anlatim": "Ardından mastar gelir:"
+},
+{
+"baslik": "c10",
+"tur": "metin",
+"metin": "Türkçesi şöyle: erkek yeğen.",
+"anlatim": "Türkçesi şöyle: erkek yeğen."
+},
+{
+"baslik": "c11",
+"tur": "metin",
+"metin": "uygulamayla araç çağırma.",
+"anlatim": "uygulamayla araç çağırma."
+},
+{
+"baslik": "c12",
+"tur": "metin",
+"metin": "Türkçesi şöyle: ağ, şebeke.",
+"anlatim": "Türkçesi şöyle: ağ, şebeke."
+},
+{
+"baslik": "c13",
+"tur": "metin",
+"metin": "gündelik dilde bir şeyi yaptırmak.",
+"anlatim": "gündelik dilde bir şeyi yaptırmak."
+}
+]
+}
