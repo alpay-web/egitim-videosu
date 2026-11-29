@@ -321,7 +321,7 @@ _gb1(5, "Doğa ve maddeler", "Doğal olaylar, maddeler ve geçmişte farklı bir
 
 # ------------------------------------------------------------------ B1G-06
 _gb1(6, "Beden ve iyileşme", "Beden, yaralanmalar ve edilgen yapıda yardımcı fiiller.", ["bm_lewis", "af_heart"], "am_michael", "bf_emma", [
- ("chest", "göğüs.", "I have a pain in my chest.", "Göğsümde bir ağrı var."),
+ ("chest", "göğüs, göğüs kafesi.", "I have a pain in my chest.", "Göğsümde bir ağrı var."),
  ("throat", "boğaz.", "I have a sore throat.", "Boğazım ağrıyor."),
  ("lip", "dudak.", "My lips are dry.", "Dudaklarım kurumuş."),
  ("tongue", "dil.", "Show me your tongue.", "Dilini göster."),
