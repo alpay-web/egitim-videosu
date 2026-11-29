@@ -6,8 +6,15 @@ from parti2_a import Y, SIRA
 from parti3_a import _a2
 
 
+import csv as _csv
+# B1 düzeyine gelen dinleyici A1–A2 çekirdek kelimelerini bilir (genel dizinin A1–A2 dersleri bunları kapsadı).
+_A1A2 = sorted({r["word"].strip().lower() for r in _csv.DictReader(open("/home/claude/kaynak/ox/data/oxford_5000.csv", encoding="utf-8"))
+                if r["cefr"] in ("a1", "a2")})
+
+
 def _gb1(no, *a, **k):
     d = _a2(no, *a, **k)
+    d["yapi"]["bilinen"] = list(d["yapi"].get("bilinen", [])) + _A1A2
     d.update({"id": f"B1G-{no:02d}", "seviye": "B1", "seviye_ad": "Genel İngilizce, B1 seviyesi", "kaynak": "Oxford 3000 · B1", "ilk_hiz": 0.95})
     return d
 
