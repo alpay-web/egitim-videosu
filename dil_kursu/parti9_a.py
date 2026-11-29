@@ -12,7 +12,7 @@ _a2(74, "Sahne ve ekran", "Diziler, oyunlar ve şimdiye kadarki en iyi deneyimle
  ("scene", "sahne.", "The last scene made me cry.", "Son sahne beni ağlattı."),
  ("character", "karakter.", "Who is your favourite character?", "En sevdiğin karakter kim?"),
  ("perform", "sahnelemek, performans sergilemek.", "The band performed three new songs.", "Grup üç yeni şarkı seslendirdi."),
- ("star", "yıldız; başrol oyuncusu.", "She's the star of the show.", "Gösterinin yıldızı o."),
+ ("star", "yıldız; başrol oyuncusu.", "She's the star of the show.", "Programın yıldızı o."),
  ("series", "dizi.", "Have you seen the new series?", "Yeni diziyi izledin mi?"),
  ("review", "eleştiri yazısı; değerlendirme.", "The film got great reviews.", "Film harika eleştiriler aldı."),
  ("fan", "hayran.", "I'm a big fan of his music.", "Müziğinin büyük bir hayranıyım."),
