@@ -1,0 +1,69 @@
+{
+"baslik": "dil kursu parti 11 düzeltme",
+"telaffuz": {
+"A1": "a bir",
+"A2": "a iki",
+"B1": "be bir",
+"B2": "be iki",
+"C1": "ce bir",
+"IELTS": "ayelts",
+"YDS": "ye de se",
+"Green": "Grin",
+"Kate": "Keyt",
+"Scrum": "Skram",
+"podcast'inden": "podkestinden",
+"Mr Brown": "Mister Braun",
+"Jack": "Cek",
+"Tom'un": "Tomun"
+},
+"sahneler": [
+{
+"baslik": "c1",
+"tur": "metin",
+"metin": "Türkçesi şöyle: vida, cıvata.",
+"anlatim": "Türkçesi şöyle: vida, cıvata."
+},
+{
+"baslik": "c2",
+"tur": "metin",
+"metin": "kır evi, küçük ev.",
+"anlatim": "kır evi, küçük ev."
+},
+{
+"baslik": "c3",
+"tur": "metin",
+"metin": "dikkati dağıtan şey.",
+"anlatim": "dikkati dağıtan şey."
+},
+{
+"baslik": "c4",
+"tur": "metin",
+"metin": "dahil olmak üzere.",
+"anlatim": "dahil olmak üzere."
+},
+{
+"baslik": "c5",
+"tur": "metin",
+"metin": "sabit fiyatlı menü.",
+"anlatim": "sabit fiyatlı menü."
+},
+{
+"baslik": "c6",
+"tur": "metin",
+"metin": "anadil, birinin ilk dili.",
+"anlatim": "anadil, birinin ilk dili."
+},
+{
+"baslik": "c7",
+"tur": "metin",
+"metin": "Ana dilim Türkçe.",
+"anlatim": "Ana dilim Türkçe."
+},
+{
+"baslik": "c8",
+"tur": "metin",
+"metin": "Türkçesi şöyle: kelime bilgisi.",
+"anlatim": "Türkçesi şöyle: kelime bilgisi."
+}
+]
+}

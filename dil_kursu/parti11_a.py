@@ -359,7 +359,7 @@ _gb1(19, "Keşif yolculukları", "Keşifler, yönler ve beklenen ama gerçekleş
  ("worldwide", "dünya çapında.", "The film was a worldwide success.", "Film dünya çapında bir başarıydı."),
  ("located", "konumlanmış, bulunan.", "The hotel is located near the beach.", "Otel kumsalın yakınında bulunuyor."),
  ("attraction", "ilgi çekici yer, cazibe.", "The castle is the main tourist attraction.", "Kale ana turistik mekân."),
- ("cottage", "kulübe, kır evi.", "We rented a cottage in the countryside.", "Kırsalda bir kır evi kiraladık."),
+ ("cottage", "kır evi, küçük ev.", "We rented a cottage in the countryside.", "Kırsalda bir kır evi kiraladık."),
  ("outdoor", "açık hava.", "I love outdoor activities.", "Açık hava etkinliklerini çok severim."),
 ], Y([
   "T|Bugünkü yapı: beklenen ya da planlanan ama gerçekleşmeyen şeyler.",
@@ -527,7 +527,7 @@ _ON = {
  "B1G-13": [("break in", "zorla girmek."), ("severely", "ağır biçimde."), ("overnight", "gece boyunca.")],
  "B1G-14": [("crowd", "kalabalık."), ("post", "direk."), ("gap", "boşluk.")],
  "B1G-15": [("whirling dervish", "semazen."), ("Persian", "Farsça."), ("copper", "bakır."), ("sculptor", "heykeltıraş.")],
- "B1G-16": [("screw", "vida."), ("sink", "lavabo."), ("sew", "dikmek."), ("drain", "gider.")],
+ "B1G-16": [("screw", "vida, cıvata."), ("sink", "lavabo."), ("sew", "dikmek."), ("drain", "gider.")],
  "B1G-17": [("kindness", "iyilik, şefkat."), ("cholesterol", "kolesterol.")],
  "B1G-18": [("magnet", "mıknatıs."), ("cautious", "temkinli."), ("radiation", "radyasyon.")],
  "B1G-19": [("pony", "midilli."), ("hut", "kulübe."), ("summit", "zirve."), ("queue", "kuyruk.")],
