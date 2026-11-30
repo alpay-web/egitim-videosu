@@ -1,0 +1,45 @@
+{
+"baslik": "dil kursu parti 12 düzeltme",
+"telaffuz": {
+"A1": "a bir",
+"A2": "a iki",
+"B1": "be bir",
+"B2": "be iki",
+"C1": "ce bir",
+"IELTS": "ayelts",
+"YDS": "ye de se",
+"Green": "Grin",
+"Kate": "Keyt",
+"Scrum": "Skram",
+"podcast'inden": "podkestinden",
+"Mr Brown": "Mister Braun",
+"Jack": "Cek",
+"Tom'un": "Tomun"
+},
+"sahneler": [
+{
+"baslik": "c1",
+"tur": "metin",
+"metin": "olur olmaz, tam o anda.",
+"anlatim": "olur olmaz, tam o anda."
+},
+{
+"baslik": "c2",
+"tur": "metin",
+"metin": "o zamandan beri.",
+"anlatim": "o zamandan beri."
+},
+{
+"baslik": "c3",
+"tur": "metin",
+"metin": "lisanslı takım, işletme hakkı.",
+"anlatim": "lisanslı takım, işletme hakkı."
+},
+{
+"baslik": "c4",
+"tur": "metin",
+"metin": "Takım ligin en eski takımlarından biri.",
+"anlatim": "Takım ligin en eski takımlarından biri."
+}
+]
+}
