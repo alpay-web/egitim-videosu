@@ -506,7 +506,7 @@ _gb2(12, "Zaman ve derece", "Derece ve sıklık bildiren zarflar ve olumsuz zarf
  ("closely", "yakından, dikkatle.", "Watch closely.", "Dikkatle izle."),
  ("widely", "yaygın olarak.", "English is widely spoken.", "İngilizce yaygın olarak konuşulur."),
  ("largely", "büyük ölçüde.", "The project was largely successful.", "Proje büyük ölçüde başarılıydı."),
- ("relatively", "görece, nispeten.", "The test was relatively easy.", "Sınav görece kolaydı."),
+ ("relatively", "görece, nispeten.", "The test was relatively easy.", "Sınav nispeten kolaydı."),
  ("entirely", "tamamen.", "I entirely agree.", "Tamamen katılıyorum."),
  ("fully", "tamamen, tam olarak.", "The hotel is fully booked.", "Otel tamamen dolu."),
  ("truly", "gerçekten.", "It was a truly amazing experience.", "Gerçekten muhteşem bir deneyimdi."),
@@ -542,7 +542,7 @@ _gb2(12, "Zaman ve derece", "Derece ve sıklık bildiren zarflar ve olumsuz zarf
 ]
 
 _ON = {
- "B2G-01": [("maintenance", "bakım."), ("guilty", "suçlu."), ("DNA", "DNA.")],
+ "B2G-01": [("maintenance", "bakım."), ("guilty", "suçlu."), ("DNA", "kalıtım molekülü.")],
  "B2G-02": [("strait", "boğaz."), ("navy", "donanma."), ("peninsula", "yarımada."), ("peak", "zirve.")],
  "B2G-03": [("signature", "imza."), ("progressive", "ilerici."), ("appointed", "atanmış.")],
  "B2G-04": [("side effect", "yan etki."), ("survival rate", "hayatta kalma oranı.")],
@@ -553,7 +553,7 @@ _ON = {
  "B2G-09": [("cooling system", "soğutma sistemi."), ("spare part", "yedek parça."), ("backup", "yedek.")],
  "B2G-10": [("studio", "stüdyo."), ("viewing", "izleme."), ("storytelling", "hikâye anlatımı.")],
  "B2G-11": [("helicopter", "helikopter."), ("civilian", "sivil."), ("wounded", "yaralı.")],
- "B2G-12": [("landscape", "manzara, peyzaj."), ("geothermal", "jeotermal."), ("plate", "levha."), ("Iceland", "İzlanda."), ("erupt", "püskürmek.")],
+ "B2G-12": [("landscape", "manzara, peyzaj."), ("geothermal", "yer altı ısısıyla ilgili."), ("plate", "tabaka."), ("Iceland", "İzlanda."), ("erupt", "püskürmek.")],
 }
 _K = {}
 for _d in A2:

@@ -1,0 +1,267 @@
+{
+"baslik": "dil kursu parti 13 düzeltme",
+"telaffuz": {
+"A1": "a bir",
+"A2": "a iki",
+"B1": "be bir",
+"B2": "be iki",
+"C1": "ce bir",
+"IELTS": "ayelts",
+"YDS": "ye de se",
+"Green": "Grin",
+"Kate": "Keyt",
+"Scrum": "Skram",
+"podcast'inden": "podkestinden",
+"Mr Brown": "Mister Braun",
+"Jack": "Cek",
+"Tom'un": "Tomun"
+},
+"sahneler": [
+{
+"baslik": "c1",
+"tur": "metin",
+"metin": "Hiç kanıtın var mı?",
+"anlatim": "Hiç kanıtın var mı?"
+},
+{
+"baslik": "c2",
+"tur": "metin",
+"metin": "Türkçesi şöyle: kalıtım molekülü.",
+"anlatim": "Türkçesi şöyle: kalıtım molekülü."
+},
+{
+"baslik": "c3",
+"tur": "metin",
+"metin": "Polisin şüpheliye karşı ne kanıtı var?",
+"anlatim": "Polisin şüpheliye karşı ne kanıtı var?"
+},
+{
+"baslik": "c4",
+"tur": "metin",
+"metin": "Türkçesi şöyle: muhafazakâr.",
+"anlatim": "Türkçesi şöyle: muhafazakâr."
+},
+{
+"baslik": "c5",
+"tur": "metin",
+"metin": "Muhafazakâr görüşleri var.",
+"anlatim": "Muhafazakâr görüşleri var."
+},
+{
+"baslik": "c6",
+"tur": "metin",
+"metin": "Genellikle şu edatla süre bildirilir:",
+"anlatim": "Genellikle şu edatla süre bildirilir:"
+},
+{
+"baslik": "c7",
+"tur": "metin",
+"metin": "Yardım etmeye istekli misin?",
+"anlatim": "Yardım etmeye istekli misin?"
+},
+{
+"baslik": "c8",
+"tur": "metin",
+"metin": "Sınav nispeten kolaydı.",
+"anlatim": "Sınav nispeten kolaydı."
+},
+{
+"baslik": "c9",
+"tur": "metin",
+"metin": "yer altı ısısıyla ilgili.",
+"anlatim": "yer altı ısısıyla ilgili."
+},
+{
+"baslik": "c10",
+"tur": "metin",
+"metin": "Türkçesi şöyle: tabaka.",
+"anlatim": "Türkçesi şöyle: tabaka."
+},
+{
+"baslik": "c11",
+"tur": "metin",
+"metin": "sona erdirmek, iptal etmek.",
+"anlatim": "sona erdirmek, iptal etmek."
+},
+{
+"baslik": "c12",
+"tur": "metin",
+"metin": "Sözleşme iptal edildi.",
+"anlatim": "Sözleşme iptal edildi."
+},
+{
+"baslik": "c13",
+"tur": "metin",
+"metin": "bir şeyin olasılığı.",
+"anlatim": "bir şeyin olasılığı."
+},
+{
+"baslik": "c14",
+"tur": "metin",
+"metin": "Konu: sanal gerçeklik ile tıp eğitimi.",
+"anlatim": "Konu: sanal gerçeklik ile tıp eğitimi."
+},
+{
+"baslik": "c15",
+"tur": "metin",
+"metin": "Tedarikçi zamanında teslim edemeyince şirket anlaşmayı iptal etmeye karar vermiş.",
+"anlatim": "Tedarikçi zamanında teslim edemeyince şirket anlaşmayı iptal etmeye karar vermiş."
+},
+{
+"baslik": "c16",
+"tur": "metin",
+"metin": "Önce araştırma ve sonuçlarla ilgili kalıplar.",
+"anlatim": "Önce araştırma ve sonuçlarla ilgili kalıplar."
+},
+{
+"baslik": "c17",
+"tur": "metin",
+"metin": "Şimdi iş ve dikkat ile ilgili kalıplar.",
+"anlatim": "Şimdi iş ve dikkat ile ilgili kalıplar."
+},
+{
+"baslik": "c18",
+"tur": "metin",
+"metin": "Son grup: önlem, rol ve kavrayış kalıpları.",
+"anlatim": "Son grup: önlem, rol ve kavrayış kalıpları."
+},
+{
+"baslik": "c19",
+"tur": "metin",
+"metin": "Almak anlamındaki fiille kullanılır.",
+"anlatim": "Almak anlamındaki fiille kullanılır."
+},
+{
+"baslik": "c20",
+"tur": "metin",
+"metin": "Kalıplara dikkat edin.",
+"anlatim": "Kalıplara dikkat edin."
+},
+{
+"baslik": "c21",
+"tur": "metin",
+"metin": "Ders: Sık kullanılan kalıplar.",
+"anlatim": "Ders: Sık kullanılan kalıplar."
+},
+{
+"baslik": "c22",
+"tur": "metin",
+"metin": "Her riski bir risk matrisine yerleştiriyoruz.",
+"anlatim": "Her riski bir risk matrisine yerleştiriyoruz."
+},
+{
+"baslik": "c23",
+"tur": "metin",
+"metin": "olasılık planı, yedek plan.",
+"anlatim": "olasılık planı, yedek plan."
+},
+{
+"baslik": "c24",
+"tur": "metin",
+"metin": "Bir yedek planımız var mı?",
+"anlatim": "Bir yedek planımız var mı?"
+},
+{
+"baslik": "c25",
+"tur": "metin",
+"metin": "Tek bir tedarikçiye bağımlılık riskini bildirin, olasılığını ve etkisini söyleyin, bir yedek plan önerin.",
+"anlatim": "Tek bir tedarikçiye bağımlılık riskini bildirin, olasılığını ve etkisini söyleyin, bir yedek plan önerin."
+},
+{
+"baslik": "c26",
+"tur": "metin",
+"metin": "Cilt bakım ürünleri çok popüler.",
+"anlatim": "Cilt bakım ürünleri çok popüler."
+},
+{
+"baslik": "c27",
+"tur": "metin",
+"metin": "asimilasyon, kültürün içinde erime.",
+"anlatim": "asimilasyon, kültürün içinde erime."
+},
+{
+"baslik": "c28",
+"tur": "metin",
+"metin": "Üç eşzamanlı oturum vardı.",
+"anlatim": "Üç eşzamanlı oturum vardı."
+},
+{
+"baslik": "c29",
+"tur": "metin",
+"metin": "bir şeyle sınırlı.",
+"anlatim": "bir şeyle sınırlı."
+},
+{
+"baslik": "c30",
+"tur": "metin",
+"metin": "her ne kadar, olsa da.",
+"anlatim": "her ne kadar, olsa da."
+},
+{
+"baslik": "c31",
+"tur": "metin",
+"metin": "ne olursa olsun, dikkate almadan.",
+"anlatim": "ne olursa olsun, dikkate almadan."
+},
+{
+"baslik": "c32",
+"tur": "metin",
+"metin": "Türkçesi şöyle: iskonto oranı.",
+"anlatim": "Türkçesi şöyle: iskonto oranı."
+},
+{
+"baslik": "c33",
+"tur": "metin",
+"metin": "bir şey için gerekçe sunmak.",
+"anlatim": "bir şey için gerekçe sunmak."
+},
+{
+"baslik": "c34",
+"tur": "metin",
+"metin": "Siber suç hızla artıyor.",
+"anlatim": "Siber suç hızla artıyor."
+},
+{
+"baslik": "c35",
+"tur": "metin",
+"metin": "Türkçesi şöyle: aracılık yapmak.",
+"anlatim": "Türkçesi şöyle: aracılık yapmak."
+},
+{
+"baslik": "c36",
+"tur": "metin",
+"metin": "Bir hakim iki taraf arasında aracılık yaptı.",
+"anlatim": "Bir hakim iki taraf arasında aracılık yaptı."
+},
+{
+"baslik": "c37",
+"tur": "metin",
+"metin": "en az düzeyde, çok az.",
+"anlatim": "en az düzeyde, çok az."
+},
+{
+"baslik": "c38",
+"tur": "metin",
+"metin": "bir şeye zaman ayırmak.",
+"anlatim": "bir şeye zaman ayırmak."
+},
+{
+"baslik": "c39",
+"tur": "metin",
+"metin": "bir şeyin ayrılmaz bir parçası.",
+"anlatim": "bir şeyin ayrılmaz bir parçası."
+},
+{
+"baslik": "c40",
+"tur": "metin",
+"metin": "bir şeyin doğasında olan.",
+"anlatim": "bir şeyin doğasında olan."
+},
+{
+"baslik": "c41",
+"tur": "metin",
+"metin": "Konu: aracılık ve anlaşmazlıkların çözümü.",
+"anlatim": "Konu: aracılık ve anlaşmazlıkların çözümü."
+}
+]
+}
