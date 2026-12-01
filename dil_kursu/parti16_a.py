@@ -528,7 +528,7 @@ _ON = {
  "B2G-43": [("hieroglyphs", "hiyeroglifler."), ("script", "yazı sistemi."), ("illegally", "yasa dışı yoldan.")],
  "B2G-44": [("share", "hisse."), ("return", "getiri."), ("household", "hane.")],
  "B2G-45": [("squat", "çömelme hareketi."), ("sole", "taban."), ("gravity", "yer çekimi."), ("bone mass", "kemik kütlesi.")],
- "B2G-46": [("vineyard", "bağ."), ("voice command", "sesli komut."), ("grant", "hibe.")],
+ "B2G-46": [("vineyard", "üzüm bağı."), ("voice command", "sesli komut."), ("grant", "hibe.")],
  "B2G-47": [("seize", "el koymak."), ("ingredient", "bileşen."), ("forgery", "sahtecilik.")],
  "B2G-48": [("hopeless", "umutsuz."), ("accessible", "erişilebilir."), ("wheelchair basketball", "tekerlekli sandalye basketbolu.")],
 }

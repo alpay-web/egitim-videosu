@@ -1,0 +1,117 @@
+{
+"baslik": "dil kursu parti 16 düzeltme",
+"telaffuz": {
+"A1": "a bir",
+"A2": "a iki",
+"B1": "be bir",
+"B2": "be iki",
+"C1": "ce bir",
+"IELTS": "ayelts",
+"YDS": "ye de se",
+"Green": "Grin",
+"Kate": "Keyt",
+"Scrum": "Skram",
+"podcast'inden": "podkestinden",
+"Mr Brown": "Mister Braun",
+"Jack": "Cek",
+"Tom'un": "Tomun"
+},
+"sahneler": [
+{
+"baslik": "c1",
+"tur": "metin",
+"metin": "Sınıra asker gönderildi.",
+"anlatim": "Sınıra asker gönderildi."
+},
+{
+"baslik": "c2",
+"tur": "metin",
+"metin": "Türkçesi şöyle: tütün.",
+"anlatim": "Türkçesi şöyle: tütün."
+},
+{
+"baslik": "c3",
+"tur": "metin",
+"metin": "Türkçesi şöyle: düzine.",
+"anlatim": "Türkçesi şöyle: düzine."
+},
+{
+"baslik": "c4",
+"tur": "metin",
+"metin": "Toplamı hesaplayabilir misin?",
+"anlatim": "Toplamı hesaplayabilir misin?"
+},
+{
+"baslik": "c5",
+"tur": "metin",
+"metin": "Yeni uygulama gelecek ay piyasaya çıkmaya hazırlanıyor.",
+"anlatim": "Yeni uygulama gelecek ay piyasaya çıkmaya hazırlanıyor."
+},
+{
+"baslik": "c6",
+"tur": "metin",
+"metin": "Türkçesi şöyle: üzüm bağı.",
+"anlatim": "Türkçesi şöyle: üzüm bağı."
+},
+{
+"baslik": "c7",
+"tur": "metin",
+"metin": "Gümrük memurları her yıl ne ele geçiriyor?",
+"anlatim": "Gümrük memurları her yıl ne ele geçiriyor?"
+},
+{
+"baslik": "c8",
+"tur": "metin",
+"metin": "Giyilebilir cihazlar etkinliğinizi izliyor.",
+"anlatim": "Giyilebilir cihazlar etkinliğinizi izliyor."
+},
+{
+"baslik": "c9",
+"tur": "metin",
+"metin": "Akıllı saatim mesajlarımı gösteriyor.",
+"anlatim": "Akıllı saatim mesajlarımı gösteriyor."
+},
+{
+"baslik": "c10",
+"tur": "metin",
+"metin": "Nabız ölçer beni uyardı.",
+"anlatim": "Nabız ölçer beni uyardı."
+},
+{
+"baslik": "c11",
+"tur": "metin",
+"metin": "Türkçesi şöyle: varoluşçuluk.",
+"anlatim": "Türkçesi şöyle: varoluşçuluk."
+},
+{
+"baslik": "c12",
+"tur": "metin",
+"metin": "Nihai hedefimiz atığı azaltmak.",
+"anlatim": "Nihai hedefimiz atığı azaltmak."
+},
+{
+"baslik": "c13",
+"tur": "metin",
+"metin": "bir şeyin farkında olmak.",
+"anlatim": "bir şeyin farkında olmak."
+},
+{
+"baslik": "c14",
+"tur": "metin",
+"metin": "bir şeye maruz kalmak.",
+"anlatim": "bir şeye maruz kalmak."
+},
+{
+"baslik": "c15",
+"tur": "metin",
+"metin": "Yeni yasa herkesi etkileyecek.",
+"anlatim": "Yeni yasa herkesi etkileyecek."
+},
+{
+"baslik": "c16",
+"tur": "metin",
+"metin": "belli bir tutara varan para cezası.",
+"anlatim": "belli bir tutara varan para cezası."
+}
+]
+}
