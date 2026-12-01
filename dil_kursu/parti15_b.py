@@ -22,7 +22,7 @@ ders("BA-32", "BA", "BABOK v3 kavramları · İş İngilizcesi", 32, "İş anali
  K("year on year", "geçen yılın aynı dönemine göre.", "Sales grew twelve per cent year on year.", "Satışlar geçen yılın aynı dönemine göre yüzde on iki arttı."),
  K("variance", "sapma, fark.", "There's a large variance between plan and actual.", "Plan ile gerçekleşen arasında büyük bir sapma var."),
  K("cascade", "kademeli olarak aşağı indirmek.", "The goals are cascaded to every team.", "Hedefler her ekibe kademeli olarak indiriliyor."),
- ], [P("What gets measured gets managed.", "Ölçülen şey yönetilir."), P("on track", "yolunda, planlandığı gibi."),
+ ], [P("What gets measured gets managed.", "Neyi ölçersen onu yönetirsin."), P("on track", "yolunda, planlandığı gibi."),
      P("off track", "plandan sapmış."), P("move the needle", "gözle görülür fark yaratmak.")],
  "Şimdi bir finans şirketinde dijital satış ekibinin üç aylık hedef toplantısını dinleyeceksiniz.",
  ["HEAD|Let's review our objectives and key results for the quarter. Our north star metric is the number of active digital customers.", "BA|We're at forty-two thousand, up eighteen per cent year on year. At this run rate, we'll reach fifty thousand by December.",
