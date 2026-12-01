@@ -94,7 +94,7 @@ _gb2(14, "Spor ve rekabet", "Şampiyonalar, rakipler ve cümleleri kısaltan fii
 
 # ------------------------------------------------------------------ B2G-15
 _gb2(15, "Servet ve şans", "Zenginlik, piyango, müzayede ve iki şeyin birlikte artıp azalması.", ["bm_lewis", "bf_emma"], "af_heart", "am_michael", [
- ("wealth", "servet, zenginlik.", "He made his wealth in property.", "Servetini emlaktan yaptı."),
+ ("wealth", "servet, zenginlik.", "He made his wealth in property.", "Servetini gayrimenkulden yaptı."),
  ("wealthy", "varlıklı, zengin.", "She comes from a wealthy family.", "Varlıklı bir aileden geliyor."),
  ("fortune", "servet; talih.", "The house cost a fortune.", "Ev bir servete mal oldu."),
  ("lottery", "piyango.", "He won the lottery.", "Piyangoyu kazandı."),
@@ -452,7 +452,7 @@ _gb2(23, "Kıyılar ve keşif gezileri", "Uçurumlar, mağaralar, kıyılar ve b
  ("shore", "kıyı.", "We walked along the shore.", "Kıyı boyunca yürüdük."),
  ("slope", "yokuş, yamaç.", "The village is on a steep slope.", "Köy dik bir yamaçta."),
  ("steep", "dik.", "The path is very steep.", "Patika çok dik."),
- ("shallow", "sığ.", "The water is shallow here.", "Su burada sığ."),
+ ("shallow", "sığ, derin olmayan.", "The water is shallow here.", "Su burada sığ."),
  ("tropical", "tropik.", "They went to a tropical island.", "Tropik bir adaya gittiler."),
  ("exotic", "egzotik.", "The market sells exotic fruit.", "Pazar egzotik meyveler satıyor."),
  ("wander", "dolaşmak, gezinmek.", "We wandered around the old town.", "Eski şehirde dolaştık."),
