@@ -511,16 +511,18 @@ from parti14_a import A2 as _A2n
 from parti14_b import B as _Bn
 from parti15_a import A2 as _A2o
 from parti15_b import B as _Bo
+from parti16_a import A2 as _A2p
+from parti16_b import B as _Bp
 PILOT = list(DERSLER)
-DERSLER = PILOT + _A1 + _B + _A1b + _Bb + _A2c + _Bc + _A2d + _Bd + _A2e + _Be + _A2f + _Bf + _A2g + _Bg + _A2h + _Bh + _A2i + _Bi + _A2j + _Bj + _A2k + _Bk + _A2l + _Bl + _A2m + _Bm + _A2n + _Bn + _A2o + _Bo
+DERSLER = PILOT + _A1 + _B + _A1b + _Bb + _A2c + _Bc + _A2d + _Bd + _A2e + _Be + _A2f + _Bf + _A2g + _Bg + _A2h + _Bh + _A2i + _Bi + _A2j + _Bj + _A2k + _Bk + _A2l + _Bl + _A2m + _Bm + _A2n + _Bn + _A2o + _Bo + _A2p + _Bp
 _ID = {d["id"]: d for d in DERSLER}
 for _d in _A2c + _Bc + _A2d + _Bd + [_ID["A2-01"]]:
     _d["isinma_adet"] = 5
 DIZILER = {
-    "genel": ["A1-01"] + [d["id"] for d in _A1 + _A1b] + ["A2-01"] + [d["id"] for d in _A2c + _A2d + _A2e + _A2f + _A2g + _A2h + _A2i + _A2j + _A2k + _A2l + _A2m + _A2n + _A2o],
+    "genel": ["A1-01"] + [d["id"] for d in _A1 + _A1b] + ["A2-01"] + [d["id"] for d in _A2c + _A2d + _A2e + _A2f + _A2g + _A2h + _A2i + _A2j + _A2k + _A2l + _A2m + _A2n + _A2o + _A2p],
     "sinav_is": ["B1-01", "B2-01", "C1-01", "AWL-01", "YDS-01", "BA-01",
                  "AWL-02", "YDS-02", "BA-02", "B1-02", "B2-02", "C1-02",
-                 "AWL-03", "YDS-03", "BA-03", "B1-03", "B2-03", "C1-03", "AWL-04"] + [d["id"] for d in _Bb + _Bc + _Bd + _Be + _Bf + _Bg + _Bh + _Bi + _Bj + _Bk + _Bl + _Bm + _Bn + _Bo],
+                 "AWL-03", "YDS-03", "BA-03", "B1-03", "B2-03", "C1-03", "AWL-04"] + [d["id"] for d in _Bb + _Bc + _Bd + _Be + _Bf + _Bg + _Bh + _Bi + _Bj + _Bk + _Bl + _Bm + _Bn + _Bo + _Bp],
 }
 
 

@@ -1,0 +1,5649 @@
+{
+"baslik": "dil kursu parti 16 kadın ses",
+"telaffuz": {
+"A1": "a bir",
+"A2": "a iki",
+"B1": "be bir",
+"B2": "be iki",
+"C1": "ce bir",
+"IELTS": "ayelts",
+"YDS": "ye de se",
+"Green": "Grin",
+"Kate": "Keyt",
+"Scrum": "Skram",
+"podcast'inden": "podkestinden",
+"Mr Brown": "Mister Braun",
+"Jack": "Cek",
+"Tom'un": "Tomun"
+},
+"sahneler": [
+{
+"baslik": "c1",
+"tur": "metin",
+"metin": "Bu ders, Genel İngilizce, B2 seviyesi, otuz yedinci ders.",
+"anlatim": "Bu ders, Genel İngilizce, B2 seviyesi, otuz yedinci ders."
+},
+{
+"baslik": "c2",
+"tur": "metin",
+"metin": "Konu: Yerleşimciler, koloniler, istilalar ve geçmişten bakınca geleceği anlatmak.",
+"anlatim": "Konu: Yerleşimciler, koloniler, istilalar ve geçmişten bakınca geleceği anlatmak."
+},
+{
+"baslik": "c3",
+"tur": "metin",
+"metin": "Türkçesi şöyle: göç, göçmenlik.",
+"anlatim": "Türkçesi şöyle: göç, göçmenlik."
+},
+{
+"baslik": "c4",
+"tur": "metin",
+"metin": "Göç şehri değiştirdi.",
+"anlatim": "Göç şehri değiştirdi."
+},
+{
+"baslik": "c5",
+"tur": "metin",
+"metin": "Türkçesi şöyle: yerleşmek.",
+"anlatim": "Türkçesi şöyle: yerleşmek."
+},
+{
+"baslik": "c6",
+"tur": "metin",
+"metin": "1923'te İzmir'e yerleştiler.",
+"anlatim": "1923'te İzmir'e yerleştiler."
+},
+{
+"baslik": "c7",
+"tur": "metin",
+"metin": "Türkçesi şöyle: yerleşimci.",
+"anlatim": "Türkçesi şöyle: yerleşimci."
+},
+{
+"baslik": "c8",
+"tur": "metin",
+"metin": "İlk yerleşimciler tekneyle geldi.",
+"anlatim": "İlk yerleşimciler tekneyle geldi."
+},
+{
+"baslik": "c9",
+"tur": "metin",
+"metin": "Türkçesi şöyle: koloni, sömürge.",
+"anlatim": "Türkçesi şöyle: koloni, sömürge."
+},
+{
+"baslik": "c10",
+"tur": "metin",
+"metin": "Avustralya bir İngiliz sömürgesiydi.",
+"anlatim": "Avustralya bir İngiliz sömürgesiydi."
+},
+{
+"baslik": "c11",
+"tur": "metin",
+"metin": "Türkçesi şöyle: istila etmek.",
+"anlatim": "Türkçesi şöyle: istila etmek."
+},
+{
+"baslik": "c12",
+"tur": "metin",
+"metin": "Ordu adayı istila etti.",
+"anlatim": "Ordu adayı istila etti."
+},
+{
+"baslik": "c13",
+"tur": "metin",
+"metin": "Türkçesi şöyle: istila.",
+"anlatim": "Türkçesi şöyle: istila."
+},
+{
+"baslik": "c14",
+"tur": "metin",
+"metin": "İstila başarısız oldu.",
+"anlatim": "İstila başarısız oldu."
+},
+{
+"baslik": "c15",
+"tur": "metin",
+"metin": "Türkçesi şöyle: köken.",
+"anlatim": "Türkçesi şöyle: köken."
+},
+{
+"baslik": "c16",
+"tur": "metin",
+"metin": "Bu kelimenin kökeni ne?",
+"anlatim": "Bu kelimenin kökeni ne?"
+},
+{
+"baslik": "c17",
+"tur": "metin",
+"metin": "Türkçesi şöyle: miras almak.",
+"anlatim": "Türkçesi şöyle: miras almak."
+},
+{
+"baslik": "c18",
+"tur": "metin",
+"metin": "Büyükannesinden bir ev miras aldı.",
+"anlatim": "Büyükannesinden bir ev miras aldı."
+},
+{
+"baslik": "c19",
+"tur": "metin",
+"metin": "Türkçesi şöyle: kurucu.",
+"anlatim": "Türkçesi şöyle: kurucu."
+},
+{
+"baslik": "c20",
+"tur": "metin",
+"metin": "Şirketin kurucusu o.",
+"anlatim": "Şirketin kurucusu o."
+},
+{
+"baslik": "c21",
+"tur": "metin",
+"metin": "Türkçesi şöyle: asker, birlik.",
+"anlatim": "Türkçesi şöyle: asker, birlik."
+},
+{
+"baslik": "c22",
+"tur": "metin",
+"metin": "Sınıra asker gönderildi.",
+"anlatim": "Sınıra asker gönderildi."
+},
+{
+"baslik": "c23",
+"tur": "metin",
+"metin": "Türkçesi şöyle: birleştirmek, birleşmek.",
+"anlatim": "Türkçesi şöyle: birleştirmek, birleşmek."
+},
+{
+"baslik": "c24",
+"tur": "metin",
+"metin": "İki krallık birleşti.",
+"anlatim": "İki krallık birleşti."
+},
+{
+"baslik": "c25",
+"tur": "metin",
+"metin": "Türkçesi şöyle: savunma.",
+"anlatim": "Türkçesi şöyle: savunma."
+},
+{
+"baslik": "c26",
+"tur": "metin",
+"metin": "Şehir surları savunma için inşa edildi.",
+"anlatim": "Şehir surları savunma için inşa edildi."
+},
+{
+"baslik": "c27",
+"tur": "metin",
+"metin": "Bugünkü yapı: geçmişten bakınca sonradan olacak şeyleri anlatmak.",
+"anlatim": "Bugünkü yapı: geçmişten bakınca sonradan olacak şeyleri anlatmak."
+},
+{
+"baslik": "c28",
+"tur": "metin",
+"metin": "Bir hikâye anlatırken, o zaman henüz bilinmeyen ama sonra gerçekleşen bir şeyi anlatmak için şu yapı kullanılır:",
+"anlatim": "Bir hikâye anlatırken, o zaman henüz bilinmeyen ama sonra gerçekleşen bir şeyi anlatmak için şu yapı kullanılır:"
+},
+{
+"baslik": "c29",
+"tur": "metin",
+"metin": "Olumsuzu, bir şeyin bir daha hiç olmadığını anlatır:",
+"anlatim": "Olumsuzu, bir şeyin bir daha hiç olmadığını anlatır:"
+},
+{
+"baslik": "c30",
+"tur": "metin",
+"metin": "Köyden gelen çocuk ünlü bir yazar olacaktı.",
+"anlatim": "Köyden gelen çocuk ünlü bir yazar olacaktı."
+},
+{
+"baslik": "c31",
+"tur": "metin",
+"metin": "Ayrıldıklarında köylerini bir daha hiç göremeyeceklerdi.",
+"anlatim": "Ayrıldıklarında köylerini bir daha hiç göremeyeceklerdi."
+},
+{
+"baslik": "c32",
+"tur": "metin",
+"metin": "Bu küçük dükkân sonradan büyük bir şirket olacaktı.",
+"anlatim": "Bu küçük dükkân sonradan büyük bir şirket olacaktı."
+},
+{
+"baslik": "c33",
+"tur": "metin",
+"metin": "O yolculuk hayatını değiştirecekti.",
+"anlatim": "O yolculuk hayatını değiştirecekti."
+},
+{
+"baslik": "c34",
+"tur": "metin",
+"metin": "Şimdi bir ailenin göç hikâyesini anlatan kısa bir metin dinleyeceksiniz.",
+"anlatim": "Şimdi bir ailenin göç hikâyesini anlatan kısa bir metin dinleyeceksiniz."
+},
+{
+"baslik": "c35",
+"tur": "metin",
+"metin": "Türkçesi şöyle: nüfus mübadelesi.",
+"anlatim": "Türkçesi şöyle: nüfus mübadelesi."
+},
+{
+"baslik": "c36",
+"tur": "metin",
+"metin": "Türkçesi şöyle: tütün.",
+"anlatim": "Türkçesi şöyle: tütün."
+},
+{
+"baslik": "c37",
+"tur": "metin",
+"metin": "Türkçesi şöyle: yeni gelen.",
+"anlatim": "Türkçesi şöyle: yeni gelen."
+},
+{
+"baslik": "c38",
+"tur": "metin",
+"metin": "Aile Türkiye'ye ne zaman geldi?",
+"anlatim": "Aile Türkiye'ye ne zaman geldi?"
+},
+{
+"baslik": "c39",
+"tur": "metin",
+"metin": "Aile nereye yerleşti?",
+"anlatim": "Aile nereye yerleşti?"
+},
+{
+"baslik": "c40",
+"tur": "metin",
+"metin": "Büyük dede sonradan ne olacaktı?",
+"anlatim": "Büyük dede sonradan ne olacaktı?"
+},
+{
+"baslik": "c41",
+"tur": "metin",
+"metin": "Ailenizin ya da tanıdığınız birinin geçmişini anlatın ve sonradan olacak bir şeyi bugünkü yapıyla söyleyin.",
+"anlatim": "Ailenizin ya da tanıdığınız birinin geçmişini anlatın ve sonradan olacak bir şeyi bugünkü yapıyla söyleyin."
+},
+{
+"baslik": "c42",
+"tur": "metin",
+"metin": "Ders: Göç ve yerleşim.",
+"anlatim": "Ders: Göç ve yerleşim."
+},
+{
+"baslik": "c43",
+"tur": "metin",
+"metin": "Bu ders, Genel İngilizce, B2 seviyesi, otuz sekizinci ders.",
+"anlatim": "Bu ders, Genel İngilizce, B2 seviyesi, otuz sekizinci ders."
+},
+{
+"baslik": "c44",
+"tur": "metin",
+"metin": "Konu: Baharatlar, ölçüler, market alışverişi ve miktar bildiren kalıplar.",
+"anlatim": "Konu: Baharatlar, ölçüler, market alışverişi ve miktar bildiren kalıplar."
+},
+{
+"baslik": "c45",
+"tur": "metin",
+"metin": "Türkçesi şöyle: baharat.",
+"anlatim": "Türkçesi şöyle: baharat."
+},
+{
+"baslik": "c46",
+"tur": "metin",
+"metin": "Bu yemeğin daha çok baharata ihtiyacı var.",
+"anlatim": "Bu yemeğin daha çok baharata ihtiyacı var."
+},
+{
+"baslik": "c47",
+"tur": "metin",
+"metin": "Türkçesi şöyle: doğramak.",
+"anlatim": "Türkçesi şöyle: doğramak."
+},
+{
+"baslik": "c48",
+"tur": "metin",
+"metin": "Soğanları ince ince doğrayın.",
+"anlatim": "Soğanları ince ince doğrayın."
+},
+{
+"baslik": "c49",
+"tur": "metin",
+"metin": "bakkal, market; gıda ürünleri.",
+"anlatim": "bakkal, market; gıda ürünleri."
+},
+{
+"baslik": "c50",
+"tur": "metin",
+"metin": "Eve dönerken biraz market alışverişi yaparım.",
+"anlatim": "Eve dönerken biraz market alışverişi yaparım."
+},
+{
+"baslik": "c51",
+"tur": "metin",
+"metin": "Bir litre su ekleyin.",
+"anlatim": "Bir litre su ekleyin."
+},
+{
+"baslik": "c52",
+"tur": "metin",
+"metin": "Türkçesi şöyle: sepet.",
+"anlatim": "Türkçesi şöyle: sepet."
+},
+{
+"baslik": "c53",
+"tur": "metin",
+"metin": "Sepetini meyveyle doldurdu.",
+"anlatim": "Sepetini meyveyle doldurdu."
+},
+{
+"baslik": "c54",
+"tur": "metin",
+"metin": "Türkçesi şöyle: düzine.",
+"anlatim": "Türkçesi şöyle: düzine."
+},
+{
+"baslik": "c55",
+"tur": "metin",
+"metin": "Bir düzine yumurta aldım.",
+"anlatim": "Bir düzine yumurta aldım."
+},
+{
+"baslik": "c56",
+"tur": "metin",
+"metin": "acı (tat); kırgın.",
+"anlatim": "acı (tat); kırgın."
+},
+{
+"baslik": "c57",
+"tur": "metin",
+"metin": "Kahvenin tadı acı.",
+"anlatim": "Kahvenin tadı acı."
+},
+{
+"baslik": "c58",
+"tur": "metin",
+"metin": "Ellerim baldan yapış yapış.",
+"anlatim": "Ellerim baldan yapış yapış."
+},
+{
+"baslik": "c59",
+"tur": "metin",
+"metin": "Türkçesi şöyle: sade.",
+"anlatim": "Türkçesi şöyle: sade."
+},
+{
+"baslik": "c60",
+"tur": "metin",
+"metin": "Sade yoğurdu tercih ederim.",
+"anlatim": "Sade yoğurdu tercih ederim."
+},
+{
+"baslik": "c61",
+"tur": "metin",
+"metin": "Türkçesi şöyle: demet; salkım.",
+"anlatim": "Türkçesi şöyle: demet; salkım."
+},
+{
+"baslik": "c62",
+"tur": "metin",
+"metin": "Bir demet maydanoz al.",
+"anlatim": "Bir demet maydanoz al."
+},
+{
+"baslik": "c63",
+"tur": "metin",
+"metin": "Türkçesi şöyle: sarmak, paketlemek.",
+"anlatim": "Türkçesi şöyle: sarmak, paketlemek."
+},
+{
+"baslik": "c64",
+"tur": "metin",
+"metin": "Hamuru streç filme sarın.",
+"anlatim": "Hamuru streç filme sarın."
+},
+{
+"baslik": "c65",
+"tur": "metin",
+"metin": "Türkçesi şöyle: karışık.",
+"anlatim": "Türkçesi şöyle: karışık."
+},
+{
+"baslik": "c66",
+"tur": "metin",
+"metin": "Karışık salata yedik.",
+"anlatim": "Karışık salata yedik."
+},
+{
+"baslik": "c67",
+"tur": "metin",
+"metin": "Bugünkü yapı: sayılamayan şeyleri ölçmek.",
+"anlatim": "Bugünkü yapı: sayılamayan şeyleri ölçmek."
+},
+{
+"baslik": "c68",
+"tur": "metin",
+"metin": "Sayılamayan isimleri saymak için önlerine bir ölçü kelimesi ve şu edat gelir:",
+"anlatim": "Sayılamayan isimleri saymak için önlerine bir ölçü kelimesi ve şu edat gelir:"
+},
+{
+"baslik": "c69",
+"tur": "metin",
+"metin": "Bir tutam tuz ve iki dilim limon ekleyin.",
+"anlatim": "Bir tutam tuz ve iki dilim limon ekleyin."
+},
+{
+"baslik": "c70",
+"tur": "metin",
+"metin": "Bir demet maydanoz ve bir somun ekmek alabilir misin?",
+"anlatim": "Bir demet maydanoz ve bir somun ekmek alabilir misin?"
+},
+{
+"baslik": "c71",
+"tur": "metin",
+"metin": "Bir kaşık şeker koy.",
+"anlatim": "Bir kaşık şeker koy."
+},
+{
+"baslik": "c72",
+"tur": "metin",
+"metin": "Bir kalıp çikolata yedim.",
+"anlatim": "Bir kalıp çikolata yedim."
+},
+{
+"baslik": "c73",
+"tur": "metin",
+"metin": "Şimdi bir aşçının mercimek çorbası tarifini anlattığı kısa bir program dinleyeceksiniz.",
+"anlatim": "Şimdi bir aşçının mercimek çorbası tarifini anlattığı kısa bir program dinleyeceksiniz."
+},
+{
+"baslik": "c74",
+"tur": "metin",
+"metin": "Türkçesi şöyle: mercimek.",
+"anlatim": "Türkçesi şöyle: mercimek."
+},
+{
+"baslik": "c75",
+"tur": "metin",
+"metin": "Türkçesi şöyle: domates salçası.",
+"anlatim": "Türkçesi şöyle: domates salçası."
+},
+{
+"baslik": "c76",
+"tur": "metin",
+"metin": "Türkçesi şöyle: blenderdan geçirmek.",
+"anlatim": "Türkçesi şöyle: blenderdan geçirmek."
+},
+{
+"baslik": "c77",
+"tur": "metin",
+"metin": "Türkçesi şöyle: yaprak sarması.",
+"anlatim": "Türkçesi şöyle: yaprak sarması."
+},
+{
+"baslik": "c78",
+"tur": "metin",
+"metin": "Çorba ne kadar sürede hazır oluyor?",
+"anlatim": "Çorba ne kadar sürede hazır oluyor?"
+},
+{
+"baslik": "c79",
+"tur": "metin",
+"metin": "Hangi baharatlar ekleniyor?",
+"anlatim": "Hangi baharatlar ekleniyor?"
+},
+{
+"baslik": "c80",
+"tur": "metin",
+"metin": "Çorba fazla koyu olursa ne yapmalı?",
+"anlatim": "Çorba fazla koyu olursa ne yapmalı?"
+},
+{
+"baslik": "c81",
+"tur": "metin",
+"metin": "Sevdiğiniz basit bir yemeğin tarifini, ölçü kalıplarıyla İngilizce anlatın.",
+"anlatim": "Sevdiğiniz basit bir yemeğin tarifini, ölçü kalıplarıyla İngilizce anlatın."
+},
+{
+"baslik": "c82",
+"tur": "metin",
+"metin": "Bu ders, Genel İngilizce, B2 seviyesi, otuz dokuzuncu ders.",
+"anlatim": "Bu ders, Genel İngilizce, B2 seviyesi, otuz dokuzuncu ders."
+},
+{
+"baslik": "c83",
+"tur": "metin",
+"metin": "Konu: Psikoloji, kafa karışıklığı, motivasyon ve birinin davranışı hakkında yorum yapmak.",
+"anlatim": "Konu: Psikoloji, kafa karışıklığı, motivasyon ve birinin davranışı hakkında yorum yapmak."
+},
+{
+"baslik": "c84",
+"tur": "metin",
+"metin": "Türkçesi şöyle: psikolog.",
+"anlatim": "Türkçesi şöyle: psikolog."
+},
+{
+"baslik": "c85",
+"tur": "metin",
+"metin": "Bir psikoloğa gidiyor.",
+"anlatim": "Bir psikoloğa gidiyor."
+},
+{
+"baslik": "c86",
+"tur": "metin",
+"metin": "Türkçesi şöyle: psikolojik.",
+"anlatim": "Türkçesi şöyle: psikolojik."
+},
+{
+"baslik": "c87",
+"tur": "metin",
+"metin": "Stres psikolojik sorunlara yol açabilir.",
+"anlatim": "Stres psikolojik sorunlara yol açabilir."
+},
+{
+"baslik": "c88",
+"tur": "metin",
+"metin": "Türkçesi şöyle: bilinçli, farkında.",
+"anlatim": "Türkçesi şöyle: bilinçli, farkında."
+},
+{
+"baslik": "c89",
+"tur": "metin",
+"metin": "Değişmek için bilinçli bir karar verdim.",
+"anlatim": "Değişmek için bilinçli bir karar verdim."
+},
+{
+"baslik": "c90",
+"tur": "metin",
+"metin": "Türkçesi şöyle: bilinçsiz; baygın.",
+"anlatim": "Türkçesi şöyle: bilinçsiz; baygın."
+},
+{
+"baslik": "c91",
+"tur": "metin",
+"metin": "Kazadan sonra baygındı.",
+"anlatim": "Kazadan sonra baygındı."
+},
+{
+"baslik": "c92",
+"tur": "metin",
+"metin": "Türkçesi şöyle: karışıklık.",
+"anlatim": "Türkçesi şöyle: karışıklık."
+},
+{
+"baslik": "c93",
+"tur": "metin",
+"metin": "Saat konusunda biraz karışıklık oldu.",
+"anlatim": "Saat konusunda biraz karışıklık oldu."
+},
+{
+"baslik": "c94",
+"tur": "metin",
+"metin": "Türkçesi şöyle: kafa karıştırıcı.",
+"anlatim": "Türkçesi şöyle: kafa karıştırıcı."
+},
+{
+"baslik": "c95",
+"tur": "metin",
+"metin": "Talimatlar kafa karıştırıcı.",
+"anlatim": "Talimatlar kafa karıştırıcı."
+},
+{
+"baslik": "c96",
+"tur": "metin",
+"metin": "ikna olmuş, emin.",
+"anlatim": "ikna olmuş, emin."
+},
+{
+"baslik": "c97",
+"tur": "metin",
+"metin": "Onun haklı olduğuna eminim.",
+"anlatim": "Onun haklı olduğuna eminim."
+},
+{
+"baslik": "c98",
+"tur": "metin",
+"metin": "Türkçesi şöyle: inandırıcı.",
+"anlatim": "Türkçesi şöyle: inandırıcı."
+},
+{
+"baslik": "c99",
+"tur": "metin",
+"metin": "Türkçesi şöyle: Argümanı inandırıcıydı.",
+"anlatim": "Türkçesi şöyle: Argümanı inandırıcıydı."
+},
+{
+"baslik": "c100",
+"tur": "metin",
+"metin": "Türkçesi şöyle: coşku, heves.",
+"anlatim": "Türkçesi şöyle: coşku, heves."
+},
+{
+"baslik": "c101",
+"tur": "metin",
+"metin": "İşe büyük bir hevesle başladı.",
+"anlatim": "İşe büyük bir hevesle başladı."
+},
+{
+"baslik": "c102",
+"tur": "metin",
+"metin": "Türkçesi şöyle: Motivasyonumu kaybettim.",
+"anlatim": "Türkçesi şöyle: Motivasyonumu kaybettim."
+},
+{
+"baslik": "c103",
+"tur": "metin",
+"metin": "Türkçesi şöyle: gerginlik.",
+"anlatim": "Türkçesi şöyle: gerginlik."
+},
+{
+"baslik": "c104",
+"tur": "metin",
+"metin": "Ofiste çok gerginlik var.",
+"anlatim": "Ofiste çok gerginlik var."
+},
+{
+"baslik": "c105",
+"tur": "metin",
+"metin": "Stresle nasıl başa çıkıyorsun?",
+"anlatim": "Stresle nasıl başa çıkıyorsun?"
+},
+{
+"baslik": "c106",
+"tur": "metin",
+"metin": "Bugünkü yapı: birinin davranışı hakkında yorum yapmak.",
+"anlatim": "Bugünkü yapı: birinin davranışı hakkında yorum yapmak."
+},
+{
+"baslik": "c107",
+"tur": "metin",
+"metin": "Birinin bir davranışını değerlendirmek için şu kalıp kullanılır:",
+"anlatim": "Birinin bir davranışını değerlendirmek için şu kalıp kullanılır:"
+},
+{
+"baslik": "c108",
+"tur": "metin",
+"metin": "Bir şeyin kendisini değerlendirmek için ise şu edat kullanılır:",
+"anlatim": "Bir şeyin kendisini değerlendirmek için ise şu edat kullanılır:"
+},
+{
+"baslik": "c109",
+"tur": "metin",
+"metin": "Bana yardım etmen çok naziksti.",
+"anlatim": "Bana yardım etmen çok naziksti."
+},
+{
+"baslik": "c110",
+"tur": "metin",
+"metin": "Doğum gününü unutmam aptallıktı.",
+"anlatim": "Doğum gününü unutmam aptallıktı."
+},
+{
+"baslik": "c111",
+"tur": "metin",
+"metin": "Benim için konsantre olmak zor.",
+"anlatim": "Benim için konsantre olmak zor."
+},
+{
+"baslik": "c112",
+"tur": "metin",
+"metin": "Kimseye söylemeden gitmesi bencilceydi.",
+"anlatim": "Kimseye söylemeden gitmesi bencilceydi."
+},
+{
+"baslik": "c113",
+"tur": "metin",
+"metin": "Şimdi motivasyon üzerine bir psikologla yapılan söyleşiden kısa bir bölüm dinleyeceksiniz.",
+"anlatim": "Şimdi motivasyon üzerine bir psikologla yapılan söyleşiden kısa bir bölüm dinleyeceksiniz."
+},
+{
+"baslik": "c114",
+"tur": "metin",
+"metin": "Türkçesi şöyle: direnmek.",
+"anlatim": "Türkçesi şöyle: direnmek."
+},
+{
+"baslik": "c115",
+"tur": "metin",
+"metin": "Türkçesi şöyle: turp.",
+"anlatim": "Türkçesi şöyle: turp."
+},
+{
+"baslik": "c116",
+"tur": "metin",
+"metin": "Türkçesi şöyle: çevre, ortam.",
+"anlatim": "Türkçesi şöyle: çevre, ortam."
+},
+{
+"baslik": "c117",
+"tur": "metin",
+"metin": "Psikoloğa göre motivasyon neden azalıyor?",
+"anlatim": "Psikoloğa göre motivasyon neden azalıyor?"
+},
+{
+"baslik": "c118",
+"tur": "metin",
+"metin": "Bilinçsiz alışkanlıkları değiştirmek için ne yapmalı?",
+"anlatim": "Bilinçsiz alışkanlıkları değiştirmek için ne yapmalı?"
+},
+{
+"baslik": "c119",
+"tur": "metin",
+"metin": "Büyük hedeflerle nasıl başa çıkılmalı?",
+"anlatim": "Büyük hedeflerle nasıl başa çıkılmalı?"
+},
+{
+"baslik": "c120",
+"tur": "metin",
+"metin": "Son zamanlarda birinin sizin için yaptığı bir şeyi ya da sizin yaptığınız bir hatayı, bugünkü kalıpla İngilizce yorumlayın.",
+"anlatim": "Son zamanlarda birinin sizin için yaptığı bir şeyi ya da sizin yaptığınız bir hatayı, bugünkü kalıpla İngilizce yorumlayın."
+},
+{
+"baslik": "c121",
+"tur": "metin",
+"metin": "Ders: Zihin ve motivasyon.",
+"anlatim": "Ders: Zihin ve motivasyon."
+},
+{
+"baslik": "c122",
+"tur": "metin",
+"metin": "Bu ders, Genel İngilizce, B2 seviyesi, kırkıncı ders.",
+"anlatim": "Bu ders, Genel İngilizce, B2 seviyesi, kırkıncı ders."
+},
+{
+"baslik": "c123",
+"tur": "metin",
+"metin": "Konu: Yayın kuruluşları, gazetecilik, yayınevleri ve bir şeyin nedenini vurgulamak.",
+"anlatim": "Konu: Yayın kuruluşları, gazetecilik, yayınevleri ve bir şeyin nedenini vurgulamak."
+},
+{
+"baslik": "c124",
+"tur": "metin",
+"metin": "yayın kuruluşu; yayıncı.",
+"anlatim": "yayın kuruluşu; yayıncı."
+},
+{
+"baslik": "c125",
+"tur": "metin",
+"metin": "BBC bir kamu yayın kuruluşudur.",
+"anlatim": "BBC bir kamu yayın kuruluşudur."
+},
+{
+"baslik": "c126",
+"tur": "metin",
+"metin": "Türkçesi şöyle: gazetecilik.",
+"anlatim": "Türkçesi şöyle: gazetecilik."
+},
+{
+"baslik": "c127",
+"tur": "metin",
+"metin": "Türkçesi şöyle: Gazetecilik okudu.",
+"anlatim": "Türkçesi şöyle: Gazetecilik okudu."
+},
+{
+"baslik": "c128",
+"tur": "metin",
+"metin": "Türkçesi şöyle: yayıncılık.",
+"anlatim": "Türkçesi şöyle: yayıncılık."
+},
+{
+"baslik": "c129",
+"tur": "metin",
+"metin": "Yayıncılık sektöründe çalışıyor.",
+"anlatim": "Yayıncılık sektöründe çalışıyor."
+},
+{
+"baslik": "c130",
+"tur": "metin",
+"metin": "forum, tartışma ortamı.",
+"anlatim": "forum, tartışma ortamı."
+},
+{
+"baslik": "c131",
+"tur": "metin",
+"metin": "Soruyu çevrimiçi bir forumda sordum.",
+"anlatim": "Soruyu çevrimiçi bir forumda sordum."
+},
+{
+"baslik": "c132",
+"tur": "metin",
+"metin": "Türkçesi şöyle: broşür.",
+"anlatim": "Türkçesi şöyle: broşür."
+},
+{
+"baslik": "c133",
+"tur": "metin",
+"metin": "Sokakta broşür dağıttılar.",
+"anlatim": "Sokakta broşür dağıttılar."
+},
+{
+"baslik": "c134",
+"tur": "metin",
+"metin": "Türkçesi şöyle: mürekkep.",
+"anlatim": "Türkçesi şöyle: mürekkep."
+},
+{
+"baslik": "c135",
+"tur": "metin",
+"metin": "Yazıcının mürekkebi bitti.",
+"anlatim": "Yazıcının mürekkebi bitti."
+},
+{
+"baslik": "c136",
+"tur": "metin",
+"metin": "grafik; çarpıcı, ayrıntılı.",
+"anlatim": "grafik; çarpıcı, ayrıntılı."
+},
+{
+"baslik": "c137",
+"tur": "metin",
+"metin": "Rapor grafik tasarımlar içeriyor.",
+"anlatim": "Rapor grafik tasarımlar içeriyor."
+},
+{
+"baslik": "c138",
+"tur": "metin",
+"metin": "kısa video, klip.",
+"anlatim": "kısa video, klip."
+},
+{
+"baslik": "c139",
+"tur": "metin",
+"metin": "İnternetteki kısa videoyu gördün mü?",
+"anlatim": "İnternetteki kısa videoyu gördün mü?"
+},
+{
+"baslik": "c140",
+"tur": "metin",
+"metin": "Türkçesi şöyle: mercek, objektif.",
+"anlatim": "Türkçesi şöyle: mercek, objektif."
+},
+{
+"baslik": "c141",
+"tur": "metin",
+"metin": "Fotoğraf makinesinin güçlü bir objektifi var.",
+"anlatim": "Fotoğraf makinesinin güçlü bir objektifi var."
+},
+{
+"baslik": "c142",
+"tur": "metin",
+"metin": "Türkçesi şöyle: ışıklandırma.",
+"anlatim": "Türkçesi şöyle: ışıklandırma."
+},
+{
+"baslik": "c143",
+"tur": "metin",
+"metin": "Stüdyodaki ışıklandırma mükemmel.",
+"anlatim": "Stüdyodaki ışıklandırma mükemmel."
+},
+{
+"baslik": "c144",
+"tur": "metin",
+"metin": "Buraya imzanıza ihtiyacımız var.",
+"anlatim": "Buraya imzanıza ihtiyacımız var."
+},
+{
+"baslik": "c145",
+"tur": "metin",
+"metin": "Türkçesi şöyle: bilgi (gündelik).",
+"anlatim": "Türkçesi şöyle: bilgi (gündelik)."
+},
+{
+"baslik": "c146",
+"tur": "metin",
+"metin": "Daha fazla bilgi için web sitemizi ziyaret edin.",
+"anlatim": "Daha fazla bilgi için web sitemizi ziyaret edin."
+},
+{
+"baslik": "c147",
+"tur": "metin",
+"metin": "Bugünkü yapı: bir şeyin nedenini vurgulamak.",
+"anlatim": "Bugünkü yapı: bir şeyin nedenini vurgulamak."
+},
+{
+"baslik": "c148",
+"tur": "metin",
+"metin": "Nedeni öne çıkarmak için cümle şu kalıpla kurulur:",
+"anlatim": "Nedeni öne çıkarmak için cümle şu kalıpla kurulur:"
+},
+{
+"baslik": "c149",
+"tur": "metin",
+"metin": "Gündelik konuşmada kısaltılabilir:",
+"anlatim": "Gündelik konuşmada kısaltılabilir:"
+},
+{
+"baslik": "c150",
+"tur": "metin",
+"metin": "Erken ayrılmamın nedeni yorgun olmamdı.",
+"anlatim": "Erken ayrılmamın nedeni yorgun olmamdı."
+},
+{
+"baslik": "c151",
+"tur": "metin",
+"metin": "İnsanların bu kanalı izlemesinin nedeni ona güvenmeleri.",
+"anlatim": "İnsanların bu kanalı izlemesinin nedeni ona güvenmeleri."
+},
+{
+"baslik": "c152",
+"tur": "metin",
+"metin": "Türkçesi şöyle: Gazeteler küçülüyor.",
+"anlatim": "Türkçesi şöyle: Gazeteler küçülüyor."
+},
+{
+"baslik": "c153",
+"tur": "metin",
+"metin": "Bu yüzden pek çok gazeteci iş değiştiriyor.",
+"anlatim": "Bu yüzden pek çok gazeteci iş değiştiriyor."
+},
+{
+"baslik": "c154",
+"tur": "metin",
+"metin": "Geç kalmamın nedeni trenin iptal edilmesiydi.",
+"anlatim": "Geç kalmamın nedeni trenin iptal edilmesiydi."
+},
+{
+"baslik": "c155",
+"tur": "metin",
+"metin": "Şimdi yayıncılığın değişen dünyasını anlatan kısa bir radyo programı dinleyeceksiniz.",
+"anlatim": "Şimdi yayıncılığın değişen dünyasını anlatan kısa bir radyo programı dinleyeceksiniz."
+},
+{
+"baslik": "c156",
+"tur": "metin",
+"metin": "Türkçesi şöyle: keşiş.",
+"anlatim": "Türkçesi şöyle: keşiş."
+},
+{
+"baslik": "c157",
+"tur": "metin",
+"metin": "Türkçesi şöyle: kampanyacı.",
+"anlatim": "Türkçesi şöyle: kampanyacı."
+},
+{
+"baslik": "c158",
+"tur": "metin",
+"metin": "Türkçesi şöyle: kitap fuarı.",
+"anlatim": "Türkçesi şöyle: kitap fuarı."
+},
+{
+"baslik": "c159",
+"tur": "metin",
+"metin": "Pek çok yerel gazete neden kapandı?",
+"anlatim": "Pek çok yerel gazete neden kapandı?"
+},
+{
+"baslik": "c160",
+"tur": "metin",
+"metin": "Gençler neyi tercih ediyor?",
+"anlatim": "Gençler neyi tercih ediyor?"
+},
+{
+"baslik": "c161",
+"tur": "metin",
+"metin": "Seçimlerde kampanyacılar hâlâ ne yapıyor?",
+"anlatim": "Seçimlerde kampanyacılar hâlâ ne yapıyor?"
+},
+{
+"baslik": "c162",
+"tur": "metin",
+"metin": "Bir alışkanlığınızın ya da kararınızın nedenini, bugünkü kalıpla İngilizce açıklayın.",
+"anlatim": "Bir alışkanlığınızın ya da kararınızın nedenini, bugünkü kalıpla İngilizce açıklayın."
+},
+{
+"baslik": "c163",
+"tur": "metin",
+"metin": "Ders: Yayıncılık ve medya.",
+"anlatim": "Ders: Yayıncılık ve medya."
+},
+{
+"baslik": "c164",
+"tur": "metin",
+"metin": "Bu ders, Genel İngilizce, B2 seviyesi, kırk birinci ders.",
+"anlatim": "Bu ders, Genel İngilizce, B2 seviyesi, kırk birinci ders."
+},
+{
+"baslik": "c165",
+"tur": "metin",
+"metin": "Konu: İş anlaşmazlıkları, kısıtlamalar ve resmî öneri bildiren yapılar.",
+"anlatim": "Konu: İş anlaşmazlıkları, kısıtlamalar ve resmî öneri bildiren yapılar."
+},
+{
+"baslik": "c166",
+"tur": "metin",
+"metin": "Türkçesi şöyle: grev; vurmak.",
+"anlatim": "Türkçesi şöyle: grev; vurmak."
+},
+{
+"baslik": "c167",
+"tur": "metin",
+"metin": "İşçiler greve gitti.",
+"anlatim": "İşçiler greve gitti."
+},
+{
+"baslik": "c168",
+"tur": "metin",
+"metin": "Türkçesi şöyle: müzakere.",
+"anlatim": "Türkçesi şöyle: müzakere."
+},
+{
+"baslik": "c169",
+"tur": "metin",
+"metin": "Müzakereler üç hafta sürdü.",
+"anlatim": "Müzakereler üç hafta sürdü."
+},
+{
+"baslik": "c170",
+"tur": "metin",
+"metin": "Türkçesi şöyle: anlaşmazlık.",
+"anlatim": "Türkçesi şöyle: anlaşmazlık."
+},
+{
+"baslik": "c171",
+"tur": "metin",
+"metin": "Ücret konusunda bir anlaşmazlık vardı.",
+"anlatim": "Ücret konusunda bir anlaşmazlık vardı."
+},
+{
+"baslik": "c172",
+"tur": "metin",
+"metin": "Türkçesi şöyle: yükümlülük.",
+"anlatim": "Türkçesi şöyle: yükümlülük."
+},
+{
+"baslik": "c173",
+"tur": "metin",
+"metin": "İşverenlerin çalışanları güvende tutma yükümlülüğü var.",
+"anlatim": "İşverenlerin çalışanları güvende tutma yükümlülüğü var."
+},
+{
+"baslik": "c174",
+"tur": "metin",
+"metin": "Türkçesi şöyle: kısıtlama.",
+"anlatim": "Türkçesi şöyle: kısıtlama."
+},
+{
+"baslik": "c175",
+"tur": "metin",
+"metin": "Fazla mesaiye kısıtlamalar var.",
+"anlatim": "Fazla mesaiye kısıtlamalar var."
+},
+{
+"baslik": "c176",
+"tur": "metin",
+"metin": "Türkçesi şöyle: karşı çıkmak.",
+"anlatim": "Türkçesi şöyle: karşı çıkmak."
+},
+{
+"baslik": "c177",
+"tur": "metin",
+"metin": "Sendika plana karşı çıkıyor.",
+"anlatim": "Sendika plana karşı çıkıyor."
+},
+{
+"baslik": "c178",
+"tur": "metin",
+"metin": "Çalışanların çoğu değişikliklere karşı.",
+"anlatim": "Çalışanların çoğu değişikliklere karşı."
+},
+{
+"baslik": "c179",
+"tur": "metin",
+"metin": "Türkçesi şöyle: ısrar etmek.",
+"anlatim": "Türkçesi şöyle: ısrar etmek."
+},
+{
+"baslik": "c180",
+"tur": "metin",
+"metin": "Haklı olduğunda ısrar etti.",
+"anlatim": "Haklı olduğunda ısrar etti."
+},
+{
+"baslik": "c181",
+"tur": "metin",
+"metin": "ısrarla tavsiye etmek, çağrıda bulunmak.",
+"anlatim": "ısrarla tavsiye etmek, çağrıda bulunmak."
+},
+{
+"baslik": "c182",
+"tur": "metin",
+"metin": "Doktorlar insanlara egzersiz yapma çağrısında bulunuyor.",
+"anlatim": "Doktorlar insanlara egzersiz yapma çağrısında bulunuyor."
+},
+{
+"baslik": "c183",
+"tur": "metin",
+"metin": "Türkçesi şöyle: kırmak, gücendirmek.",
+"anlatim": "Türkçesi şöyle: kırmak, gücendirmek."
+},
+{
+"baslik": "c184",
+"tur": "metin",
+"metin": "Seni kırmak istemedim.",
+"anlatim": "Seni kırmak istemedim."
+},
+{
+"baslik": "c185",
+"tur": "metin",
+"metin": "Türkçesi şöyle: kırıcı, saldırgan.",
+"anlatim": "Türkçesi şöyle: kırıcı, saldırgan."
+},
+{
+"baslik": "c186",
+"tur": "metin",
+"metin": "Türkçesi şöyle: Yorumları kırıcıydı.",
+"anlatim": "Türkçesi şöyle: Yorumları kırıcıydı."
+},
+{
+"baslik": "c187",
+"tur": "metin",
+"metin": "Türkçesi şöyle: suç; gücenme.",
+"anlatim": "Türkçesi şöyle: suç; gücenme."
+},
+{
+"baslik": "c188",
+"tur": "metin",
+"metin": "Ehliyetsiz araba kullanmak suçtur.",
+"anlatim": "Ehliyetsiz araba kullanmak suçtur."
+},
+{
+"baslik": "c189",
+"tur": "metin",
+"metin": "Bugünkü yapı: resmî öneri ve taleplerde fiilin yalın hâli.",
+"anlatim": "Bugünkü yapı: resmî öneri ve taleplerde fiilin yalın hâli."
+},
+{
+"baslik": "c190",
+"tur": "metin",
+"metin": "Şu fiillerden sonra gelen cümlede, özne tekil olsa bile fiil yalın kalır:",
+"anlatim": "Şu fiillerden sonra gelen cümlede, özne tekil olsa bile fiil yalın kalır:"
+},
+{
+"baslik": "c191",
+"tur": "metin",
+"metin": "Bu kalıp resmîdir.",
+"anlatim": "Bu kalıp resmîdir."
+},
+{
+"baslik": "c192",
+"tur": "metin",
+"metin": "Gündelik dilde şu da kullanılır:",
+"anlatim": "Gündelik dilde şu da kullanılır:"
+},
+{
+"baslik": "c193",
+"tur": "metin",
+"metin": "Sendika şirketin ücretleri artırmasını talep etti.",
+"anlatim": "Sendika şirketin ücretleri artırmasını talep etti."
+},
+{
+"baslik": "c194",
+"tur": "metin",
+"metin": "Önce müdürle konuşmasını öneririm.",
+"anlatim": "Önce müdürle konuşmasını öneririm."
+},
+{
+"baslik": "c195",
+"tur": "metin",
+"metin": "Doktor her gün yürümesini tavsiye etti.",
+"anlatim": "Doktor her gün yürümesini tavsiye etti."
+},
+{
+"baslik": "c196",
+"tur": "metin",
+"metin": "Herkesin toplantıya katılmasında ısrar ettiler.",
+"anlatim": "Herkesin toplantıya katılmasında ısrar ettiler."
+},
+{
+"baslik": "c197",
+"tur": "metin",
+"metin": "Şimdi hemşirelerin grevini anlatan bir haberden kısa bir bölüm dinleyeceksiniz.",
+"anlatim": "Şimdi hemşirelerin grevini anlatan bir haberden kısa bir bölüm dinleyeceksiniz."
+},
+{
+"baslik": "c198",
+"tur": "metin",
+"metin": "Türkçesi şöyle: tekstil.",
+"anlatim": "Türkçesi şöyle: tekstil."
+},
+{
+"baslik": "c199",
+"tur": "metin",
+"metin": "Türkçesi şöyle: cezai.",
+"anlatim": "Türkçesi şöyle: cezai."
+},
+{
+"baslik": "c200",
+"tur": "metin",
+"metin": "Grevin asıl nedeni ne?",
+"anlatim": "Grevin asıl nedeni ne?"
+},
+{
+"baslik": "c201",
+"tur": "metin",
+"metin": "Sendika ne talep etti?",
+"anlatim": "Sendika ne talep etti?"
+},
+{
+"baslik": "c202",
+"tur": "metin",
+"metin": "Arabulucu ne önerdi?",
+"anlatim": "Arabulucu ne önerdi?"
+},
+{
+"baslik": "c203",
+"tur": "metin",
+"metin": "İş yerinizde bir sorunu çözmek için resmî önerilerde bulunun.",
+"anlatim": "İş yerinizde bir sorunu çözmek için resmî önerilerde bulunun."
+},
+{
+"baslik": "c204",
+"tur": "metin",
+"metin": "Bugünkü yapıyı kullanın.",
+"anlatim": "Bugünkü yapıyı kullanın."
+},
+{
+"baslik": "c205",
+"tur": "metin",
+"metin": "Ders: Grev ve uzlaşma.",
+"anlatim": "Ders: Grev ve uzlaşma."
+},
+{
+"baslik": "c206",
+"tur": "metin",
+"metin": "Bu ders, Genel İngilizce, B2 seviyesi, kırk ikinci ders.",
+"anlatim": "Bu ders, Genel İngilizce, B2 seviyesi, kırk ikinci ders."
+},
+{
+"baslik": "c207",
+"tur": "metin",
+"metin": "Konu: Kumaşlar, mobilyalar, şekiller ve bir şeyin biri için fazla ya da yeterli olması.",
+"anlatim": "Konu: Kumaşlar, mobilyalar, şekiller ve bir şeyin biri için fazla ya da yeterli olması."
+},
+{
+"baslik": "c208",
+"tur": "metin",
+"metin": "konfor, rahatlık; teselli.",
+"anlatim": "konfor, rahatlık; teselli."
+},
+{
+"baslik": "c209",
+"tur": "metin",
+"metin": "Rahat bir şekilde dinlenmeyi severim.",
+"anlatim": "Rahat bir şekilde dinlenmeyi severim."
+},
+{
+"baslik": "c210",
+"tur": "metin",
+"metin": "Türkçesi şöyle: kolaylık, uygunluk.",
+"anlatim": "Türkçesi şöyle: kolaylık, uygunluk."
+},
+{
+"baslik": "c211",
+"tur": "metin",
+"metin": "Daireyi kolaylığı için seçtik.",
+"anlatim": "Daireyi kolaylığı için seçtik."
+},
+{
+"baslik": "c212",
+"tur": "metin",
+"metin": "Battaniyeye ihtiyacın var mı?",
+"anlatim": "Battaniyeye ihtiyacın var mı?"
+},
+{
+"baslik": "c213",
+"tur": "metin",
+"metin": "Türkçesi şöyle: tesis, olanak.",
+"anlatim": "Türkçesi şöyle: tesis, olanak."
+},
+{
+"baslik": "c214",
+"tur": "metin",
+"metin": "Otelin harika olanakları var.",
+"anlatim": "Otelin harika olanakları var."
+},
+{
+"baslik": "c215",
+"tur": "metin",
+"metin": "Türkçesi şöyle: kumaş.",
+"anlatim": "Türkçesi şöyle: kumaş."
+},
+{
+"baslik": "c216",
+"tur": "metin",
+"metin": "Bu kumaş çok yumuşak.",
+"anlatim": "Bu kumaş çok yumuşak."
+},
+{
+"baslik": "c217",
+"tur": "metin",
+"metin": "Türkçesi şöyle: ipek.",
+"anlatim": "Türkçesi şöyle: ipek."
+},
+{
+"baslik": "c218",
+"tur": "metin",
+"metin": "İpek bir eşarp taktı.",
+"anlatim": "İpek bir eşarp taktı."
+},
+{
+"baslik": "c219",
+"tur": "metin",
+"metin": "Türkçesi şöyle: zarif, şık.",
+"anlatim": "Türkçesi şöyle: zarif, şık."
+},
+{
+"baslik": "c220",
+"tur": "metin",
+"metin": "Oda sade ama şık.",
+"anlatim": "Oda sade ama şık."
+},
+{
+"baslik": "c221",
+"tur": "metin",
+"metin": "Türkçesi şöyle: renkli, rengârenk.",
+"anlatim": "Türkçesi şöyle: renkli, rengârenk."
+},
+{
+"baslik": "c222",
+"tur": "metin",
+"metin": "Minderler çok rengârenk.",
+"anlatim": "Minderler çok rengârenk."
+},
+{
+"baslik": "c223",
+"tur": "metin",
+"metin": "Türkçesi şöyle: kavisli.",
+"anlatim": "Türkçesi şöyle: kavisli."
+},
+{
+"baslik": "c224",
+"tur": "metin",
+"metin": "Kanepenin kavisli bir arkalığı var.",
+"anlatim": "Kanepenin kavisli bir arkalığı var."
+},
+{
+"baslik": "c225",
+"tur": "metin",
+"metin": "Türkçesi şöyle: şeklinde.",
+"anlatim": "Türkçesi şöyle: şeklinde."
+},
+{
+"baslik": "c226",
+"tur": "metin",
+"metin": "Kalp şeklinde bir ayna aldık.",
+"anlatim": "Kalp şeklinde bir ayna aldık."
+},
+{
+"baslik": "c227",
+"tur": "metin",
+"metin": "içi boş, oyuk.",
+"anlatim": "içi boş, oyuk."
+},
+{
+"baslik": "c228",
+"tur": "metin",
+"metin": "Duvarın içi boş gibi ses veriyor.",
+"anlatim": "Duvarın içi boş gibi ses veriyor."
+},
+{
+"baslik": "c229",
+"tur": "metin",
+"metin": "Türkçesi şöyle: dikey.",
+"anlatim": "Türkçesi şöyle: dikey."
+},
+{
+"baslik": "c230",
+"tur": "metin",
+"metin": "Duvar kâğıdında dikey çizgiler var.",
+"anlatim": "Duvar kâğıdında dikey çizgiler var."
+},
+{
+"baslik": "c231",
+"tur": "metin",
+"metin": "Bugünkü yapı: bir şeyin biri için fazla ya da yeterli olduğunu söylemek.",
+"anlatim": "Bugünkü yapı: bir şeyin biri için fazla ya da yeterli olduğunu söylemek."
+},
+{
+"baslik": "c232",
+"tur": "metin",
+"metin": "Şu kalıplarda kişi edatla eklenir, ardından mastar gelir:",
+"anlatim": "Şu kalıplarda kişi edatla eklenir, ardından mastar gelir:"
+},
+{
+"baslik": "c233",
+"tur": "metin",
+"metin": "Kanepe benim taşıyamayacağım kadar ağır.",
+"anlatim": "Kanepe benim taşıyamayacağım kadar ağır."
+},
+{
+"baslik": "c234",
+"tur": "metin",
+"metin": "Boş oda içinde çalışabileceğimiz kadar büyük.",
+"anlatim": "Boş oda içinde çalışabileceğimiz kadar büyük."
+},
+{
+"baslik": "c235",
+"tur": "metin",
+"metin": "Halı çocukların üstünde oynaması için yeterince yumuşak.",
+"anlatim": "Halı çocukların üstünde oynaması için yeterince yumuşak."
+},
+{
+"baslik": "c236",
+"tur": "metin",
+"metin": "Talimatlar benim anlamam için fazla karışık.",
+"anlatim": "Talimatlar benim anlamam için fazla karışık."
+},
+{
+"baslik": "c237",
+"tur": "metin",
+"metin": "Şimdi bir iç mimarın evleri daha rahat hâle getirmek için verdiği tavsiyeleri dinleyeceksiniz.",
+"anlatim": "Şimdi bir iç mimarın evleri daha rahat hâle getirmek için verdiği tavsiyeleri dinleyeceksiniz."
+},
+{
+"baslik": "c238",
+"tur": "metin",
+"metin": "Türkçesi şöyle: sıcacık, rahat.",
+"anlatim": "Türkçesi şöyle: sıcacık, rahat."
+},
+{
+"baslik": "c239",
+"tur": "metin",
+"metin": "dübel, bağlantı parçası.",
+"anlatim": "dübel, bağlantı parçası."
+},
+{
+"baslik": "c240",
+"tur": "metin",
+"metin": "Türkçesi şöyle: çatı terası.",
+"anlatim": "Türkçesi şöyle: çatı terası."
+},
+{
+"baslik": "c241",
+"tur": "metin",
+"metin": "Doğal kumaşlara örnek neler?",
+"anlatim": "Doğal kumaşlara örnek neler?"
+},
+{
+"baslik": "c242",
+"tur": "metin",
+"metin": "Tavanlar alçaksa ne kullanmalı?",
+"anlatim": "Tavanlar alçaksa ne kullanmalı?"
+},
+{
+"baslik": "c243",
+"tur": "metin",
+"metin": "Duvarın içi boş gibi ses verirse ne gerekir?",
+"anlatim": "Duvarın içi boş gibi ses verirse ne gerekir?"
+},
+{
+"baslik": "c244",
+"tur": "metin",
+"metin": "Evinizdeki bir eşyayı ya da odayı, bugünkü kalıplarla İngilizce anlatın.",
+"anlatim": "Evinizdeki bir eşyayı ya da odayı, bugünkü kalıplarla İngilizce anlatın."
+},
+{
+"baslik": "c245",
+"tur": "metin",
+"metin": "Ders: Ev ve konfor.",
+"anlatim": "Ders: Ev ve konfor."
+},
+{
+"baslik": "c246",
+"tur": "metin",
+"metin": "Bu ders, Genel İngilizce, B2 seviyesi, kırk üçüncü ders.",
+"anlatim": "Bu ders, Genel İngilizce, B2 seviyesi, kırk üçüncü ders."
+},
+{
+"baslik": "c247",
+"tur": "metin",
+"metin": "Konu: Tarihçiler, kalıntılar, saraylar ve edilgen fiilimsiyle başlayan cümleler.",
+"anlatim": "Konu: Tarihçiler, kalıntılar, saraylar ve edilgen fiilimsiyle başlayan cümleler."
+},
+{
+"baslik": "c248",
+"tur": "metin",
+"metin": "Türkçesi şöyle: tarihçi.",
+"anlatim": "Türkçesi şöyle: tarihçi."
+},
+{
+"baslik": "c249",
+"tur": "metin",
+"metin": "Tarihçiler tarih konusunda anlaşamıyor.",
+"anlatim": "Tarihçiler tarih konusunda anlaşamıyor."
+},
+{
+"baslik": "c250",
+"tur": "metin",
+"metin": "Türkçesi şöyle: parça, kırıntı.",
+"anlatim": "Türkçesi şöyle: parça, kırıntı."
+},
+{
+"baslik": "c251",
+"tur": "metin",
+"metin": "Çanak çömlek parçaları buldular.",
+"anlatim": "Çanak çömlek parçaları buldular."
+},
+{
+"baslik": "c252",
+"tur": "metin",
+"metin": "Türkçesi şöyle: varoluş, mevcudiyet.",
+"anlatim": "Türkçesi şöyle: varoluş, mevcudiyet."
+},
+{
+"baslik": "c253",
+"tur": "metin",
+"metin": "Kimse şehrin varlığından haberdar değildi.",
+"anlatim": "Kimse şehrin varlığından haberdar değildi."
+},
+{
+"baslik": "c254",
+"tur": "metin",
+"metin": "Türkçesi şöyle: eski, önceki.",
+"anlatim": "Türkçesi şöyle: eski, önceki."
+},
+{
+"baslik": "c255",
+"tur": "metin",
+"metin": "O eski bir asker.",
+"anlatim": "O eski bir asker."
+},
+{
+"baslik": "c256",
+"tur": "metin",
+"metin": "Türkçesi şöyle: eskiden, önceden.",
+"anlatim": "Türkçesi şöyle: eskiden, önceden."
+},
+{
+"baslik": "c257",
+"tur": "metin",
+"metin": "Müze eskiden bir saraydı.",
+"anlatim": "Müze eskiden bir saraydı."
+},
+{
+"baslik": "c258",
+"tur": "metin",
+"metin": "lord, efendi, bey.",
+"anlatim": "lord, efendi, bey."
+},
+{
+"baslik": "c259",
+"tur": "metin",
+"metin": "Bey kalede yaşıyordu.",
+"anlatim": "Bey kalede yaşıyordu."
+},
+{
+"baslik": "c260",
+"tur": "metin",
+"metin": "Türkçesi şöyle: köle.",
+"anlatim": "Türkçesi şöyle: köle."
+},
+{
+"baslik": "c261",
+"tur": "metin",
+"metin": "Piramitler köleler tarafından inşa edilmedi.",
+"anlatim": "Piramitler köleler tarafından inşa edilmedi."
+},
+{
+"baslik": "c262",
+"tur": "metin",
+"metin": "Türkçesi şöyle: büyük, görkemli.",
+"anlatim": "Türkçesi şöyle: büyük, görkemli."
+},
+{
+"baslik": "c263",
+"tur": "metin",
+"metin": "Görkemli bir evde yaşıyorlardı.",
+"anlatim": "Görkemli bir evde yaşıyorlardı."
+},
+{
+"baslik": "c264",
+"tur": "metin",
+"metin": "Türkçesi şöyle: kazmak; kazı.",
+"anlatim": "Türkçesi şöyle: kazmak; kazı."
+},
+{
+"baslik": "c265",
+"tur": "metin",
+"metin": "Arkeologlar nehrin yakınında kazı yapıyor.",
+"anlatim": "Arkeologlar nehrin yakınında kazı yapıyor."
+},
+{
+"baslik": "c266",
+"tur": "metin",
+"metin": "Türkçesi şöyle: avcılık, av.",
+"anlatim": "Türkçesi şöyle: avcılık, av."
+},
+{
+"baslik": "c267",
+"tur": "metin",
+"metin": "Orta Çağ'da avcılık yaygındı.",
+"anlatim": "Orta Çağ'da avcılık yaygındı."
+},
+{
+"baslik": "c268",
+"tur": "metin",
+"metin": "Türkçesi şöyle: harabe; mahvetmek.",
+"anlatim": "Türkçesi şöyle: harabe; mahvetmek."
+},
+{
+"baslik": "c269",
+"tur": "metin",
+"metin": "Eski bir kalenin harabelerini ziyaret ettik.",
+"anlatim": "Eski bir kalenin harabelerini ziyaret ettik."
+},
+{
+"baslik": "c270",
+"tur": "metin",
+"metin": "Türkçesi şöyle: Adını hatırlayamıyorum.",
+"anlatim": "Türkçesi şöyle: Adını hatırlayamıyorum."
+},
+{
+"baslik": "c271",
+"tur": "metin",
+"metin": "Bugünkü yapı: edilgen fiilimsiyle başlayan cümleler.",
+"anlatim": "Bugünkü yapı: edilgen fiilimsiyle başlayan cümleler."
+},
+{
+"baslik": "c272",
+"tur": "metin",
+"metin": "Edilgen bir cümle, fiilin üçüncü hâliyle kısaltılarak başa alınabilir:",
+"anlatim": "Edilgen bir cümle, fiilin üçüncü hâliyle kısaltılarak başa alınabilir:"
+},
+{
+"baslik": "c273",
+"tur": "metin",
+"metin": "Uzun hâli şöyledir:",
+"anlatim": "Uzun hâli şöyledir:"
+},
+{
+"baslik": "c274",
+"tur": "metin",
+"metin": "1500'de inşa edilen saray şimdi bir müze.",
+"anlatim": "1500'de inşa edilen saray şimdi bir müze."
+},
+{
+"baslik": "c275",
+"tur": "metin",
+"metin": "Bir depremle yıkılan şehir yüzyıllarca unutuldu.",
+"anlatim": "Bir depremle yıkılan şehir yüzyıllarca unutuldu."
+},
+{
+"baslik": "c276",
+"tur": "metin",
+"metin": "Otuz dile çevrilen kitap dünya çapında ünlü oldu.",
+"anlatim": "Otuz dile çevrilen kitap dünya çapında ünlü oldu."
+},
+{
+"baslik": "c277",
+"tur": "metin",
+"metin": "Bir çiftçi tarafından bulunan hazine şimdi Ankara'da.",
+"anlatim": "Bir çiftçi tarafından bulunan hazine şimdi Ankara'da."
+},
+{
+"baslik": "c278",
+"tur": "metin",
+"metin": "Şimdi Truva antik kentinin keşfini anlatan bir belgeselden kısa bir bölüm dinleyeceksiniz.",
+"anlatim": "Şimdi Truva antik kentinin keşfini anlatan bir belgeselden kısa bir bölüm dinleyeceksiniz."
+},
+{
+"baslik": "c279",
+"tur": "metin",
+"metin": "Türkçesi şöyle: hiyeroglifler.",
+"anlatim": "Türkçesi şöyle: hiyeroglifler."
+},
+{
+"baslik": "c280",
+"tur": "metin",
+"metin": "Türkçesi şöyle: yazı sistemi.",
+"anlatim": "Türkçesi şöyle: yazı sistemi."
+},
+{
+"baslik": "c281",
+"tur": "metin",
+"metin": "yasa dışı yoldan.",
+"anlatim": "yasa dışı yoldan."
+},
+{
+"baslik": "c282",
+"tur": "metin",
+"metin": "Schliemann nerede kazı yaptı?",
+"anlatim": "Schliemann nerede kazı yaptı?"
+},
+{
+"baslik": "c283",
+"tur": "metin",
+"metin": "Kaç şehir buldu?",
+"anlatim": "Kaç şehir buldu?"
+},
+{
+"baslik": "c284",
+"tur": "metin",
+"metin": "Yeni müze ne zaman açıldı?",
+"anlatim": "Yeni müze ne zaman açıldı?"
+},
+{
+"baslik": "c285",
+"tur": "metin",
+"metin": "Bildiğiniz tarihî bir yeri, bugünkü yapıyla başlayan cümlelerle İngilizce anlatın.",
+"anlatim": "Bildiğiniz tarihî bir yeri, bugünkü yapıyla başlayan cümlelerle İngilizce anlatın."
+},
+{
+"baslik": "c286",
+"tur": "metin",
+"metin": "Ders: Tarihin izinde.",
+"anlatim": "Ders: Tarihin izinde."
+},
+{
+"baslik": "c287",
+"tur": "metin",
+"metin": "Bu ders, Genel İngilizce, B2 seviyesi, kırk dördüncü ders.",
+"anlatim": "Bu ders, Genel İngilizce, B2 seviyesi, kırk dördüncü ders."
+},
+{
+"baslik": "c288",
+"tur": "metin",
+"metin": "Konu: Muhasebe, yatırım, oranlar ve bir bütünün bölümlerini anlatmak.",
+"anlatim": "Konu: Muhasebe, yatırım, oranlar ve bir bütünün bölümlerini anlatmak."
+},
+{
+"baslik": "c289",
+"tur": "metin",
+"metin": "Muhasebecimiz vergi formlarını hazırlıyor.",
+"anlatim": "Muhasebecimiz vergi formlarını hazırlıyor."
+},
+{
+"baslik": "c290",
+"tur": "metin",
+"metin": "Türkçesi şöyle: ekonomist.",
+"anlatim": "Türkçesi şöyle: ekonomist."
+},
+{
+"baslik": "c291",
+"tur": "metin",
+"metin": "Ekonomistler daha yavaş büyüme bekliyor.",
+"anlatim": "Ekonomistler daha yavaş büyüme bekliyor."
+},
+{
+"baslik": "c292",
+"tur": "metin",
+"metin": "Türkçesi şöyle: ekonomi bilimi.",
+"anlatim": "Türkçesi şöyle: ekonomi bilimi."
+},
+{
+"baslik": "c293",
+"tur": "metin",
+"metin": "Üniversitede ekonomi okudu.",
+"anlatim": "Üniversitede ekonomi okudu."
+},
+{
+"baslik": "c294",
+"tur": "metin",
+"metin": "Yatırımcılar piyasa konusunda endişeli.",
+"anlatim": "Yatırımcılar piyasa konusunda endişeli."
+},
+{
+"baslik": "c295",
+"tur": "metin",
+"metin": "Türkçesi şöyle: makul.",
+"anlatim": "Türkçesi şöyle: makul."
+},
+{
+"baslik": "c296",
+"tur": "metin",
+"metin": "Türkçesi şöyle: Fiyat makul.",
+"anlatim": "Türkçesi şöyle: Fiyat makul."
+},
+{
+"baslik": "c297",
+"tur": "metin",
+"metin": "aşağı yukarı, kabaca.",
+"anlatim": "aşağı yukarı, kabaca."
+},
+{
+"baslik": "c298",
+"tur": "metin",
+"metin": "Aşağı yukarı bin lira tutuyor.",
+"anlatim": "Aşağı yukarı bin lira tutuyor."
+},
+{
+"baslik": "c299",
+"tur": "metin",
+"metin": "küçük bir kısım; kesir.",
+"anlatim": "küçük bir kısım; kesir."
+},
+{
+"baslik": "c300",
+"tur": "metin",
+"metin": "İnsanların yalnızca küçük bir kısmı cevap verdi.",
+"anlatim": "İnsanların yalnızca küçük bir kısmı cevap verdi."
+},
+{
+"baslik": "c301",
+"tur": "metin",
+"metin": "Türkçesi şöyle: çarpmak; çoğalmak.",
+"anlatim": "Türkçesi şöyle: çarpmak; çoğalmak."
+},
+{
+"baslik": "c302",
+"tur": "metin",
+"metin": "Fiyatı on ikiyle çarp.",
+"anlatim": "Fiyatı on ikiyle çarp."
+},
+{
+"baslik": "c303",
+"tur": "metin",
+"metin": "Toplamı hesaplayabilir misin?",
+"anlatim": "Toplamı hesaplayabilir misin?"
+},
+{
+"baslik": "c304",
+"tur": "metin",
+"metin": "Türkçesi şöyle: sıralamak; derece.",
+"anlatim": "Türkçesi şöyle: sıralamak; derece."
+},
+{
+"baslik": "c305",
+"tur": "metin",
+"metin": "Üniversite ilk elli arasında sıralanıyor.",
+"anlatim": "Üniversite ilk elli arasında sıralanıyor."
+},
+{
+"baslik": "c306",
+"tur": "metin",
+"metin": "Türkçesi şöyle: riskli.",
+"anlatim": "Türkçesi şöyle: riskli."
+},
+{
+"baslik": "c307",
+"tur": "metin",
+"metin": "Riskli bir yatırım.",
+"anlatim": "Riskli bir yatırım."
+},
+{
+"baslik": "c308",
+"tur": "metin",
+"metin": "Türkçesi şöyle: haftalık.",
+"anlatim": "Türkçesi şöyle: haftalık."
+},
+{
+"baslik": "c309",
+"tur": "metin",
+"metin": "Haftalık bütçe yapıyorum.",
+"anlatim": "Haftalık bütçe yapıyorum."
+},
+{
+"baslik": "c310",
+"tur": "metin",
+"metin": "Bugünkü yapı: bir bütünün bölümlerini anlatmak.",
+"anlatim": "Bugünkü yapı: bir bütünün bölümlerini anlatmak."
+},
+{
+"baslik": "c311",
+"tur": "metin",
+"metin": "Belirli bir grubun bir kısmından söz ederken şu edat kullanılır:",
+"anlatim": "Belirli bir grubun bir kısmından söz ederken şu edat kullanılır:"
+},
+{
+"baslik": "c312",
+"tur": "metin",
+"metin": "Genel olarak konuşurken bu edat kullanılmaz:",
+"anlatim": "Genel olarak konuşurken bu edat kullanılmaz:"
+},
+{
+"baslik": "c313",
+"tur": "metin",
+"metin": "İki şey için şu kelimeler kullanılır:",
+"anlatim": "İki şey için şu kelimeler kullanılır:"
+},
+{
+"baslik": "c314",
+"tur": "metin",
+"metin": "Arkadaşlarımın çoğunun haftalık bir bütçesi var.",
+"anlatim": "Arkadaşlarımın çoğunun haftalık bir bütçesi var."
+},
+{
+"baslik": "c315",
+"tur": "metin",
+"metin": "Yatırımcıların hiçbiri çöküşü beklemiyordu.",
+"anlatim": "Yatırımcıların hiçbiri çöküşü beklemiyordu."
+},
+{
+"baslik": "c316",
+"tur": "metin",
+"metin": "Paranın yarısını biriktirdim.",
+"anlatim": "Paranın yarısını biriktirdim."
+},
+{
+"baslik": "c317",
+"tur": "metin",
+"metin": "İki teklifin hiçbiri makul değil.",
+"anlatim": "İki teklifin hiçbiri makul değil."
+},
+{
+"baslik": "c318",
+"tur": "metin",
+"metin": "Şimdi kişisel finans üzerine bir radyo programından kısa bir bölüm dinleyeceksiniz.",
+"anlatim": "Şimdi kişisel finans üzerine bir radyo programından kısa bir bölüm dinleyeceksiniz."
+},
+{
+"baslik": "c319",
+"tur": "metin",
+"metin": "Türkçesi şöyle: hisse.",
+"anlatim": "Türkçesi şöyle: hisse."
+},
+{
+"baslik": "c320",
+"tur": "metin",
+"metin": "Türkçesi şöyle: getiri.",
+"anlatim": "Türkçesi şöyle: getiri."
+},
+{
+"baslik": "c321",
+"tur": "metin",
+"metin": "Türkçesi şöyle: hane.",
+"anlatim": "Türkçesi şöyle: hane."
+},
+{
+"baslik": "c322",
+"tur": "metin",
+"metin": "Önerilen tasarruf oranı ne?",
+"anlatim": "Önerilen tasarruf oranı ne?"
+},
+{
+"baslik": "c323",
+"tur": "metin",
+"metin": "Bir alışkanlığın yıllık maliyetini nasıl hesaplarız?",
+"anlatim": "Bir alışkanlığın yıllık maliyetini nasıl hesaplarız?"
+},
+{
+"baslik": "c324",
+"tur": "metin",
+"metin": "Profesyonel yatırımcılar ne yapar?",
+"anlatim": "Profesyonel yatırımcılar ne yapar?"
+},
+{
+"baslik": "c325",
+"tur": "metin",
+"metin": "Arkadaşlarınızın ya da iş arkadaşlarınızın alışkanlıklarını, bugünkü kalıplarla İngilizce anlatın.",
+"anlatim": "Arkadaşlarınızın ya da iş arkadaşlarınızın alışkanlıklarını, bugünkü kalıplarla İngilizce anlatın."
+},
+{
+"baslik": "c326",
+"tur": "metin",
+"metin": "Ders: Rakamlarla ekonomi.",
+"anlatim": "Ders: Rakamlarla ekonomi."
+},
+{
+"baslik": "c327",
+"tur": "metin",
+"metin": "Bu ders, Genel İngilizce, B2 seviyesi, kırk beşinci ders.",
+"anlatim": "Bu ders, Genel İngilizce, B2 seviyesi, kırk beşinci ders."
+},
+{
+"baslik": "c328",
+"tur": "metin",
+"metin": "Konu: Kas gücü, kaymalar, düşüşler ve bir şeyi belli bir durumda tutmak.",
+"anlatim": "Konu: Kas gücü, kaymalar, düşüşler ve bir şeyi belli bir durumda tutmak."
+},
+{
+"baslik": "c329",
+"tur": "metin",
+"metin": "Türkçesi şöyle: artırmak, desteklemek.",
+"anlatim": "Türkçesi şöyle: artırmak, desteklemek."
+},
+{
+"baslik": "c330",
+"tur": "metin",
+"metin": "Egzersiz ruh hâlinizi yükseltir.",
+"anlatim": "Egzersiz ruh hâlinizi yükseltir."
+},
+{
+"baslik": "c331",
+"tur": "metin",
+"metin": "Türkçesi şöyle: güçlendirmek.",
+"anlatim": "Türkçesi şöyle: güçlendirmek."
+},
+{
+"baslik": "c332",
+"tur": "metin",
+"metin": "Bu egzersizler sırtınızı güçlendirir.",
+"anlatim": "Bu egzersizler sırtınızı güçlendirir."
+},
+{
+"baslik": "c333",
+"tur": "metin",
+"metin": "Türkçesi şöyle: zayıflık.",
+"anlatim": "Türkçesi şöyle: zayıflık."
+},
+{
+"baslik": "c334",
+"tur": "metin",
+"metin": "Herkesin güçlü ve zayıf yanları vardır.",
+"anlatim": "Herkesin güçlü ve zayıf yanları vardır."
+},
+{
+"baslik": "c335",
+"tur": "metin",
+"metin": "Türkçesi şöyle: sabit, dengeli.",
+"anlatim": "Türkçesi şöyle: sabit, dengeli."
+},
+{
+"baslik": "c336",
+"tur": "metin",
+"metin": "Sabit bir tempo koruyun.",
+"anlatim": "Sabit bir tempo koruyun."
+},
+{
+"baslik": "c337",
+"tur": "metin",
+"metin": "Türkçesi şöyle: sıkıca, kararlılıkla.",
+"anlatim": "Türkçesi şöyle: sıkıca, kararlılıkla."
+},
+{
+"baslik": "c338",
+"tur": "metin",
+"metin": "Tırabzanı sıkıca tutun.",
+"anlatim": "Tırabzanı sıkıca tutun."
+},
+{
+"baslik": "c339",
+"tur": "metin",
+"metin": "Türkçesi şöyle: kaymak.",
+"anlatim": "Türkçesi şöyle: kaymak."
+},
+{
+"baslik": "c340",
+"tur": "metin",
+"metin": "Dikkat et, kayabilirsin.",
+"anlatim": "Dikkat et, kayabilirsin."
+},
+{
+"baslik": "c341",
+"tur": "metin",
+"metin": "Türkçesi şöyle: kaymak; kaydırak.",
+"anlatim": "Türkçesi şöyle: kaymak; kaydırak."
+},
+{
+"baslik": "c342",
+"tur": "metin",
+"metin": "Çocuklar tepeden kaydı.",
+"anlatim": "Çocuklar tepeden kaydı."
+},
+{
+"baslik": "c343",
+"tur": "metin",
+"metin": "su üstünde durmak, süzülmek.",
+"anlatim": "su üstünde durmak, süzülmek."
+},
+{
+"baslik": "c344",
+"tur": "metin",
+"metin": "Tahta suyun üstünde durur.",
+"anlatim": "Tahta suyun üstünde durur."
+},
+{
+"baslik": "c345",
+"tur": "metin",
+"metin": "Hızlı bir ilerleme oldu.",
+"anlatim": "Hızlı bir ilerleme oldu."
+},
+{
+"baslik": "c346",
+"tur": "metin",
+"metin": "Türkçesi şöyle: hızla.",
+"anlatim": "Türkçesi şöyle: hızla."
+},
+{
+"baslik": "c347",
+"tur": "metin",
+"metin": "Nüfus hızla artıyor.",
+"anlatim": "Nüfus hızla artıyor."
+},
+{
+"baslik": "c348",
+"tur": "metin",
+"metin": "Türkçesi şöyle: yukarıya doğru.",
+"anlatim": "Türkçesi şöyle: yukarıya doğru."
+},
+{
+"baslik": "c349",
+"tur": "metin",
+"metin": "Türkçesi şöyle: Yukarıya bakın.",
+"anlatim": "Türkçesi şöyle: Yukarıya bakın."
+},
+{
+"baslik": "c350",
+"tur": "metin",
+"metin": "Türkçesi şöyle: aşağıya doğru.",
+"anlatim": "Türkçesi şöyle: aşağıya doğru."
+},
+{
+"baslik": "c351",
+"tur": "metin",
+"metin": "Patika plaja doğru aşağı iniyor.",
+"anlatim": "Patika plaja doğru aşağı iniyor."
+},
+{
+"baslik": "c352",
+"tur": "metin",
+"metin": "Bugünkü yapı: bir şeyi belli bir durumda tutmak.",
+"anlatim": "Bugünkü yapı: bir şeyi belli bir durumda tutmak."
+},
+{
+"baslik": "c353",
+"tur": "metin",
+"metin": "Bazı fiillerden sonra nesne ve bir sıfat gelir:",
+"anlatim": "Bazı fiillerden sonra nesne ve bir sıfat gelir:"
+},
+{
+"baslik": "c354",
+"tur": "metin",
+"metin": "Sırtınızı düz, omuzlarınızı gevşek tutun.",
+"anlatim": "Sırtınızı düz, omuzlarınızı gevşek tutun."
+},
+{
+"baslik": "c355",
+"tur": "metin",
+"metin": "Düzenli egzersiz kaslarınızı güçlendirir.",
+"anlatim": "Düzenli egzersiz kaslarınızı güçlendirir."
+},
+{
+"baslik": "c356",
+"tur": "metin",
+"metin": "Pencereyi açık bırak.",
+"anlatim": "Pencereyi açık bırak."
+},
+{
+"baslik": "c357",
+"tur": "metin",
+"metin": "Bu haber beni çok mutlu etti.",
+"anlatim": "Bu haber beni çok mutlu etti."
+},
+{
+"baslik": "c358",
+"tur": "metin",
+"metin": "Şimdi bir fizyoterapistin denge ve güç egzersizleri hakkındaki tavsiyelerini dinleyeceksiniz.",
+"anlatim": "Şimdi bir fizyoterapistin denge ve güç egzersizleri hakkındaki tavsiyelerini dinleyeceksiniz."
+},
+{
+"baslik": "c359",
+"tur": "metin",
+"metin": "Türkçesi şöyle: çömelme hareketi.",
+"anlatim": "Türkçesi şöyle: çömelme hareketi."
+},
+{
+"baslik": "c360",
+"tur": "metin",
+"metin": "Türkçesi şöyle: taban.",
+"anlatim": "Türkçesi şöyle: taban."
+},
+{
+"baslik": "c361",
+"tur": "metin",
+"metin": "Türkçesi şöyle: yer çekimi.",
+"anlatim": "Türkçesi şöyle: yer çekimi."
+},
+{
+"baslik": "c362",
+"tur": "metin",
+"metin": "Türkçesi şöyle: kemik kütlesi.",
+"anlatim": "Türkçesi şöyle: kemik kütlesi."
+},
+{
+"baslik": "c363",
+"tur": "metin",
+"metin": "Kırk yaşından sonra ne oluyor?",
+"anlatim": "Kırk yaşından sonra ne oluyor?"
+},
+{
+"baslik": "c364",
+"tur": "metin",
+"metin": "Denge egzersizinde ne kadar sabit durmalı?",
+"anlatim": "Denge egzersizinde ne kadar sabit durmalı?"
+},
+{
+"baslik": "c365",
+"tur": "metin",
+"metin": "Yüzmek neden faydalı?",
+"anlatim": "Yüzmek neden faydalı?"
+},
+{
+"baslik": "c366",
+"tur": "metin",
+"metin": "Bir egzersizi ya da bir işi nasıl yapacağını birine, bugünkü fiillerle İngilizce anlatın.",
+"anlatim": "Bir egzersizi ya da bir işi nasıl yapacağını birine, bugünkü fiillerle İngilizce anlatın."
+},
+{
+"baslik": "c367",
+"tur": "metin",
+"metin": "Ders: Güç ve denge.",
+"anlatim": "Ders: Güç ve denge."
+},
+{
+"baslik": "c368",
+"tur": "metin",
+"metin": "Bu ders, Genel İngilizce, B2 seviyesi, kırk altıncı ders.",
+"anlatim": "Bu ders, Genel İngilizce, B2 seviyesi, kırk altıncı ders."
+},
+{
+"baslik": "c369",
+"tur": "metin",
+"metin": "Konu: Girişimciler, yenilikçi ürünler ve gelecekte olması beklenen şeyler.",
+"anlatim": "Konu: Girişimciler, yenilikçi ürünler ve gelecekte olması beklenen şeyler."
+},
+{
+"baslik": "c370",
+"tur": "metin",
+"metin": "Türkçesi şöyle: girişimci.",
+"anlatim": "Türkçesi şöyle: girişimci."
+},
+{
+"baslik": "c371",
+"tur": "metin",
+"metin": "Genç bir girişimci.",
+"anlatim": "Genç bir girişimci."
+},
+{
+"baslik": "c372",
+"tur": "metin",
+"metin": "Türkçesi şöyle: yenilikçi.",
+"anlatim": "Türkçesi şöyle: yenilikçi."
+},
+{
+"baslik": "c373",
+"tur": "metin",
+"metin": "Şirket çok yenilikçi.",
+"anlatim": "Şirket çok yenilikçi."
+},
+{
+"baslik": "c374",
+"tur": "metin",
+"metin": "gelişmiş, karmaşık; sofistike.",
+"anlatim": "gelişmiş, karmaşık; sofistike."
+},
+{
+"baslik": "c375",
+"tur": "metin",
+"metin": "Gelişmiş bir yazılım kullanıyor.",
+"anlatim": "Gelişmiş bir yazılım kullanıyor."
+},
+{
+"baslik": "c376",
+"tur": "metin",
+"metin": "Türkçesi şöyle: mekanik.",
+"anlatim": "Türkçesi şöyle: mekanik."
+},
+{
+"baslik": "c377",
+"tur": "metin",
+"metin": "Arabanın mekanik bir sorunu vardı.",
+"anlatim": "Arabanın mekanik bir sorunu vardı."
+},
+{
+"baslik": "c378",
+"tur": "metin",
+"metin": "Türkçesi şöyle: etkinleştirmek.",
+"anlatim": "Türkçesi şöyle: etkinleştirmek."
+},
+{
+"baslik": "c379",
+"tur": "metin",
+"metin": "Kullanmadan önce kartınızı etkinleştirin.",
+"anlatim": "Kullanmadan önce kartınızı etkinleştirin."
+},
+{
+"baslik": "c380",
+"tur": "metin",
+"metin": "yakalamak; ele geçirmek.",
+"anlatim": "yakalamak; ele geçirmek."
+},
+{
+"baslik": "c381",
+"tur": "metin",
+"metin": "Kamera her ayrıntıyı yakalıyor.",
+"anlatim": "Kamera her ayrıntıyı yakalıyor."
+},
+{
+"baslik": "c382",
+"tur": "metin",
+"metin": "Türkçesi şöyle: etkileşim.",
+"anlatim": "Türkçesi şöyle: etkileşim."
+},
+{
+"baslik": "c383",
+"tur": "metin",
+"metin": "Uygulama kullanıcı etkileşimini izliyor.",
+"anlatim": "Uygulama kullanıcı etkileşimini izliyor."
+},
+{
+"baslik": "c384",
+"tur": "metin",
+"metin": "Türkçesi şöyle: kullanım.",
+"anlatim": "Türkçesi şöyle: kullanım."
+},
+{
+"baslik": "c385",
+"tur": "metin",
+"metin": "Mobil kullanım hızla arttı.",
+"anlatim": "Mobil kullanım hızla arttı."
+},
+{
+"baslik": "c386",
+"tur": "metin",
+"metin": "Türkçesi şöyle: uzatmak, genişletmek.",
+"anlatim": "Türkçesi şöyle: uzatmak, genişletmek."
+},
+{
+"baslik": "c387",
+"tur": "metin",
+"metin": "Son teslim tarihini uzattık.",
+"anlatim": "Son teslim tarihini uzattık."
+},
+{
+"baslik": "c388",
+"tur": "metin",
+"metin": "Türkçesi şöyle: uzatma; ek.",
+"anlatim": "Türkçesi şöyle: uzatma; ek."
+},
+{
+"baslik": "c389",
+"tur": "metin",
+"metin": "Süre uzatması istedim.",
+"anlatim": "Süre uzatması istedim."
+},
+{
+"baslik": "c390",
+"tur": "metin",
+"metin": "yeni, yakın zamanda.",
+"anlatim": "yeni, yakın zamanda."
+},
+{
+"baslik": "c391",
+"tur": "metin",
+"metin": "Yeni açılan dükkân kalabalık.",
+"anlatim": "Yeni açılan dükkân kalabalık."
+},
+{
+"baslik": "c392",
+"tur": "metin",
+"metin": "Sonuçlar umut verici.",
+"anlatim": "Sonuçlar umut verici."
+},
+{
+"baslik": "c393",
+"tur": "metin",
+"metin": "Bugünkü yapı: gelecekte olması beklenen ya da planlanan şeyler.",
+"anlatim": "Bugünkü yapı: gelecekte olması beklenen ya da planlanan şeyler."
+},
+{
+"baslik": "c394",
+"tur": "metin",
+"metin": "Bir şeyin olmak üzere olduğunu ya da planlandığını haberlerde anlatmak için:",
+"anlatim": "Bir şeyin olmak üzere olduğunu ya da planlandığını haberlerde anlatmak için:"
+},
+{
+"baslik": "c395",
+"tur": "metin",
+"metin": "Bir şeyin beklendiğini söylemek için:",
+"anlatim": "Bir şeyin beklendiğini söylemek için:"
+},
+{
+"baslik": "c396",
+"tur": "metin",
+"metin": "Şirket Berlin'de yeni bir ofis açmaya hazırlanıyor.",
+"anlatim": "Şirket Berlin'de yeni bir ofis açmaya hazırlanıyor."
+},
+{
+"baslik": "c397",
+"tur": "metin",
+"metin": "Satışların gelecek yıl ikiye katlanması bekleniyor.",
+"anlatim": "Satışların gelecek yıl ikiye katlanması bekleniyor."
+},
+{
+"baslik": "c398",
+"tur": "metin",
+"metin": "Yeni uygulama gelecek ay piyasaya çıkmaya hazırlanıyor.",
+"anlatim": "Yeni uygulama gelecek ay piyasaya çıkmaya hazırlanıyor."
+},
+{
+"baslik": "c399",
+"tur": "metin",
+"metin": "Fiyatların yükselmesi bekleniyor.",
+"anlatim": "Fiyatların yükselmesi bekleniyor."
+},
+{
+"baslik": "c400",
+"tur": "metin",
+"metin": "Şimdi genç bir girişimcinin hikâyesini anlatan kısa bir iş haberini dinleyeceksiniz.",
+"anlatim": "Şimdi genç bir girişimcinin hikâyesini anlatan kısa bir iş haberini dinleyeceksiniz."
+},
+{
+"baslik": "c401",
+"tur": "metin",
+"metin": "Türkçesi şöyle: bağ.",
+"anlatim": "Türkçesi şöyle: bağ."
+},
+{
+"baslik": "c402",
+"tur": "metin",
+"metin": "Türkçesi şöyle: sesli komut.",
+"anlatim": "Türkçesi şöyle: sesli komut."
+},
+{
+"baslik": "c403",
+"tur": "metin",
+"metin": "Elif'in fikri neydi?",
+"anlatim": "Elif'in fikri neydi?"
+},
+{
+"baslik": "c404",
+"tur": "metin",
+"metin": "Çiftçiler su kullanımını ne kadar azalttı?",
+"anlatim": "Çiftçiler su kullanımını ne kadar azalttı?"
+},
+{
+"baslik": "c405",
+"tur": "metin",
+"metin": "Şirket ne yapmaya hazırlanıyor?",
+"anlatim": "Şirket ne yapmaya hazırlanıyor?"
+},
+{
+"baslik": "c406",
+"tur": "metin",
+"metin": "Şirketinizde ya da şehrinizde gelecekte olması beklenen değişiklikleri, bugünkü kalıplarla İngilizce anlatın.",
+"anlatim": "Şirketinizde ya da şehrinizde gelecekte olması beklenen değişiklikleri, bugünkü kalıplarla İngilizce anlatın."
+},
+{
+"baslik": "c407",
+"tur": "metin",
+"metin": "Ders: Girişimcilik ve yenilik.",
+"anlatim": "Ders: Girişimcilik ve yenilik."
+},
+{
+"baslik": "c408",
+"tur": "metin",
+"metin": "Bu ders, Genel İngilizce, B2 seviyesi, kırk yedinci ders.",
+"anlatim": "Bu ders, Genel İngilizce, B2 seviyesi, kırk yedinci ders."
+},
+{
+"baslik": "c409",
+"tur": "metin",
+"metin": "Konu: Dürüstlük, sahtecilik, izinler ve resmî zorunluluk bildiren yapılar.",
+"anlatim": "Konu: Dürüstlük, sahtecilik, izinler ve resmî zorunluluk bildiren yapılar."
+},
+{
+"baslik": "c410",
+"tur": "metin",
+"metin": "ahlaki; ders, öğüt.",
+"anlatim": "ahlaki; ders, öğüt."
+},
+{
+"baslik": "c411",
+"tur": "metin",
+"metin": "Bu ahlaki bir soru.",
+"anlatim": "Bu ahlaki bir soru."
+},
+{
+"baslik": "c412",
+"tur": "metin",
+"metin": "sahtekâr, dürüst olmayan.",
+"anlatim": "sahtekâr, dürüst olmayan."
+},
+{
+"baslik": "c413",
+"tur": "metin",
+"metin": "Parayı tutmak dürüstlük olmaz.",
+"anlatim": "Parayı tutmak dürüstlük olmaz."
+},
+{
+"baslik": "c414",
+"tur": "metin",
+"metin": "Türkçesi şöyle: gerçek, hakiki.",
+"anlatim": "Türkçesi şöyle: gerçek, hakiki."
+},
+{
+"baslik": "c415",
+"tur": "metin",
+"metin": "Bu hakiki deri bir çanta mı?",
+"anlatim": "Bu hakiki deri bir çanta mı?"
+},
+{
+"baslik": "c416",
+"tur": "metin",
+"metin": "Türkçesi şöyle: sahte.",
+"anlatim": "Türkçesi şöyle: sahte."
+},
+{
+"baslik": "c417",
+"tur": "metin",
+"metin": "Türkçesi şöyle: Pasaport sahteydi.",
+"anlatim": "Türkçesi şöyle: Pasaport sahteydi."
+},
+{
+"baslik": "c418",
+"tur": "metin",
+"metin": "Türkçesi şöyle: muhakeme; yargı.",
+"anlatim": "Türkçesi şöyle: muhakeme; yargı."
+},
+{
+"baslik": "c419",
+"tur": "metin",
+"metin": "Türkçesi şöyle: Muhakemene güveniyorum.",
+"anlatim": "Türkçesi şöyle: Muhakemene güveniyorum."
+},
+{
+"baslik": "c420",
+"tur": "metin",
+"metin": "itaat etmek, uymak.",
+"anlatim": "itaat etmek, uymak."
+},
+{
+"baslik": "c421",
+"tur": "metin",
+"metin": "Sürücüler hız sınırına uymalı.",
+"anlatim": "Sürücüler hız sınırına uymalı."
+},
+{
+"baslik": "c422",
+"tur": "metin",
+"metin": "izin vermek; izin belgesi.",
+"anlatim": "izin vermek; izin belgesi."
+},
+{
+"baslik": "c423",
+"tur": "metin",
+"metin": "Buraya park etmek için izin belgesi gerekir.",
+"anlatim": "Buraya park etmek için izin belgesi gerekir."
+},
+{
+"baslik": "c424",
+"tur": "metin",
+"metin": "yemin etmek; küfretmek.",
+"anlatim": "yemin etmek; küfretmek."
+},
+{
+"baslik": "c425",
+"tur": "metin",
+"metin": "Yemin ederim onu ben almadım.",
+"anlatim": "Yemin ederim onu ben almadım."
+},
+{
+"baslik": "c426",
+"tur": "metin",
+"metin": "Türkçesi şöyle: müfettiş, denetçi.",
+"anlatim": "Türkçesi şöyle: müfettiş, denetçi."
+},
+{
+"baslik": "c427",
+"tur": "metin",
+"metin": "Bir güvenlik denetçisi fabrikayı ziyaret etti.",
+"anlatim": "Bir güvenlik denetçisi fabrikayı ziyaret etti."
+},
+{
+"baslik": "c428",
+"tur": "metin",
+"metin": "Kayıtlar cuma günü kapanıyor.",
+"anlatim": "Kayıtlar cuma günü kapanıyor."
+},
+{
+"baslik": "c429",
+"tur": "metin",
+"metin": "Lütfen kimliğinizi gösterin.",
+"anlatim": "Lütfen kimliğinizi gösterin."
+},
+{
+"baslik": "c430",
+"tur": "metin",
+"metin": "Bugünkü yapı: resmî zorunluluk, izin ve yasak.",
+"anlatim": "Bugünkü yapı: resmî zorunluluk, izin ve yasak."
+},
+{
+"baslik": "c431",
+"tur": "metin",
+"metin": "Kurallarda ve resmî belgelerde şu kalıplar kullanılır:",
+"anlatim": "Kurallarda ve resmî belgelerde şu kalıplar kullanılır:"
+},
+{
+"baslik": "c432",
+"tur": "metin",
+"metin": "Bütün ziyaretçilerin resepsiyonda kimlik göstermesi zorunlu.",
+"anlatim": "Bütün ziyaretçilerin resepsiyonda kimlik göstermesi zorunlu."
+},
+{
+"baslik": "c433",
+"tur": "metin",
+"metin": "Yolcuların uçakta sigara içmesine izin verilmez.",
+"anlatim": "Yolcuların uçakta sigara içmesine izin verilmez."
+},
+{
+"baslik": "c434",
+"tur": "metin",
+"metin": "İşverenler kayıt tutmakla yükümlüdür.",
+"anlatim": "İşverenler kayıt tutmakla yükümlüdür."
+},
+{
+"baslik": "c435",
+"tur": "metin",
+"metin": "Öğrencilerin sınavda telefon kullanması yasaktır.",
+"anlatim": "Öğrencilerin sınavda telefon kullanması yasaktır."
+},
+{
+"baslik": "c436",
+"tur": "metin",
+"metin": "Şimdi sahte ürünler üzerine bir radyo haberinden kısa bir bölüm dinleyeceksiniz.",
+"anlatim": "Şimdi sahte ürünler üzerine bir radyo haberinden kısa bir bölüm dinleyeceksiniz."
+},
+{
+"baslik": "c437",
+"tur": "metin",
+"metin": "Türkçesi şöyle: el koymak.",
+"anlatim": "Türkçesi şöyle: el koymak."
+},
+{
+"baslik": "c438",
+"tur": "metin",
+"metin": "Türkçesi şöyle: bileşen.",
+"anlatim": "Türkçesi şöyle: bileşen."
+},
+{
+"baslik": "c439",
+"tur": "metin",
+"metin": "Türkçesi şöyle: sahtecilik.",
+"anlatim": "Türkçesi şöyle: sahtecilik."
+},
+{
+"baslik": "c440",
+"tur": "metin",
+"metin": "Gümrük memurları her yıl ne ele geçiriyor?",
+"anlatim": "Gümrük memurları her yıl ne ele geçiriyor?"
+},
+{
+"baslik": "c441",
+"tur": "metin",
+"metin": "Sahte ürünlerin kârı neyi destekleyebilir?",
+"anlatim": "Sahte ürünlerin kârı neyi destekleyebilir?"
+},
+{
+"baslik": "c442",
+"tur": "metin",
+"metin": "Bazı platformlar satıcılardan ne istiyor?",
+"anlatim": "Bazı platformlar satıcılardan ne istiyor?"
+},
+{
+"baslik": "c443",
+"tur": "metin",
+"metin": "İş yerinizdeki ya da okulunuzdaki kuralları, bugünkü resmî kalıplarla İngilizce anlatın.",
+"anlatim": "İş yerinizdeki ya da okulunuzdaki kuralları, bugünkü resmî kalıplarla İngilizce anlatın."
+},
+{
+"baslik": "c444",
+"tur": "metin",
+"metin": "Ders: Kurallar ve ahlak.",
+"anlatim": "Ders: Kurallar ve ahlak."
+},
+{
+"baslik": "c445",
+"tur": "metin",
+"metin": "Bu ders, Genel İngilizce, B2 seviyesi, kırk sekizinci ders.",
+"anlatim": "Bu ders, Genel İngilizce, B2 seviyesi, kırk sekizinci ders."
+},
+{
+"baslik": "c446",
+"tur": "metin",
+"metin": "Konu: Gerçekçi ve iyimser bakış, engeller ve bir şeyin var olabileceğini ya da olmuş olabileceğini söylemek.",
+"anlatim": "Konu: Gerçekçi ve iyimser bakış, engeller ve bir şeyin var olabileceğini ya da olmuş olabileceğini söylemek."
+},
+{
+"baslik": "c447",
+"tur": "metin",
+"metin": "Türkçesi şöyle: iyimser.",
+"anlatim": "Türkçesi şöyle: iyimser."
+},
+{
+"baslik": "c448",
+"tur": "metin",
+"metin": "Gelecek konusunda iyimserim.",
+"anlatim": "Gelecek konusunda iyimserim."
+},
+{
+"baslik": "c449",
+"tur": "metin",
+"metin": "Türkçesi şöyle: gerçekçi.",
+"anlatim": "Türkçesi şöyle: gerçekçi."
+},
+{
+"baslik": "c450",
+"tur": "metin",
+"metin": "Hedeflerin konusunda gerçekçi ol.",
+"anlatim": "Hedeflerin konusunda gerçekçi ol."
+},
+{
+"baslik": "c451",
+"tur": "metin",
+"metin": "Türkçesi şöyle: tahmin edilebilir.",
+"anlatim": "Türkçesi şöyle: tahmin edilebilir."
+},
+{
+"baslik": "c452",
+"tur": "metin",
+"metin": "Son tahmin edilebilirdi.",
+"anlatim": "Son tahmin edilebilirdi."
+},
+{
+"baslik": "c453",
+"tur": "metin",
+"metin": "Türkçesi şöyle: beklenmedik.",
+"anlatim": "Türkçesi şöyle: beklenmedik."
+},
+{
+"baslik": "c454",
+"tur": "metin",
+"metin": "Beklenmedik bir ziyaretçimiz oldu.",
+"anlatim": "Beklenmedik bir ziyaretçimiz oldu."
+},
+{
+"baslik": "c455",
+"tur": "metin",
+"metin": "Geç kalması muhtemel.",
+"anlatim": "Geç kalması muhtemel."
+},
+{
+"baslik": "c456",
+"tur": "metin",
+"metin": "Türkçesi şöyle: potansiyel olarak.",
+"anlatim": "Türkçesi şöyle: potansiyel olarak."
+},
+{
+"baslik": "c457",
+"tur": "metin",
+"metin": "Bu potansiyel olarak tehlikeli.",
+"anlatim": "Bu potansiyel olarak tehlikeli."
+},
+{
+"baslik": "c458",
+"tur": "metin",
+"metin": "Endişelenme eğilimi var.",
+"anlatim": "Endişelenme eğilimi var."
+},
+{
+"baslik": "c459",
+"tur": "metin",
+"metin": "Türkçesi şöyle: ilham vermek.",
+"anlatim": "Türkçesi şöyle: ilham vermek."
+},
+{
+"baslik": "c460",
+"tur": "metin",
+"metin": "Hikâyesi bana ilham verdi.",
+"anlatim": "Hikâyesi bana ilham verdi."
+},
+{
+"baslik": "c461",
+"tur": "metin",
+"metin": "Türkçesi şöyle: hayal gücü.",
+"anlatim": "Türkçesi şöyle: hayal gücü."
+},
+{
+"baslik": "c462",
+"tur": "metin",
+"metin": "Çocukların büyük bir hayal gücü vardır.",
+"anlatim": "Çocukların büyük bir hayal gücü vardır."
+},
+{
+"baslik": "c463",
+"tur": "metin",
+"metin": "gerçekleştirmek, yerine getirmek.",
+"anlatim": "gerçekleştirmek, yerine getirmek."
+},
+{
+"baslik": "c464",
+"tur": "metin",
+"metin": "Türkçesi şöyle: Hayalini gerçekleştirdi.",
+"anlatim": "Türkçesi şöyle: Hayalini gerçekleştirdi."
+},
+{
+"baslik": "c465",
+"tur": "metin",
+"metin": "Türkçesi şöyle: üstesinden gelmek.",
+"anlatim": "Türkçesi şöyle: üstesinden gelmek."
+},
+{
+"baslik": "c466",
+"tur": "metin",
+"metin": "Pek çok zorluğun üstesinden geldi.",
+"anlatim": "Pek çok zorluğun üstesinden geldi."
+},
+{
+"baslik": "c467",
+"tur": "metin",
+"metin": "Para asıl engel.",
+"anlatim": "Para asıl engel."
+},
+{
+"baslik": "c468",
+"tur": "metin",
+"metin": "Bugünkü yapı: bir şeyin var olabileceğini ya da var olmuş olabileceğini söylemek.",
+"anlatim": "Bugünkü yapı: bir şeyin var olabileceğini ya da var olmuş olabileceğini söylemek."
+},
+{
+"baslik": "c469",
+"tur": "metin",
+"metin": "Şu yapıda kipler, var olmak anlamındaki kalıpla birleşir:",
+"anlatim": "Şu yapıda kipler, var olmak anlamındaki kalıpla birleşir:"
+},
+{
+"baslik": "c470",
+"tur": "metin",
+"metin": "Türkçesi şöyle: Pes etme.",
+"anlatim": "Türkçesi şöyle: Pes etme."
+},
+{
+"baslik": "c471",
+"tur": "metin",
+"metin": "Mutlaka bir çözüm vardır.",
+"anlatim": "Mutlaka bir çözüm vardır."
+},
+{
+"baslik": "c472",
+"tur": "metin",
+"metin": "Hesaplamada bir hata olmuş olabilir.",
+"anlatim": "Hesaplamada bir hata olmuş olabilir."
+},
+{
+"baslik": "c473",
+"tur": "metin",
+"metin": "Yolda mutlaka engeller olacak.",
+"anlatim": "Yolda mutlaka engeller olacak."
+},
+{
+"baslik": "c474",
+"tur": "metin",
+"metin": "Dün gece bir fırtına olmuş olmalı.",
+"anlatim": "Dün gece bir fırtına olmuş olmalı."
+},
+{
+"baslik": "c475",
+"tur": "metin",
+"metin": "Şimdi engellerin üstesinden gelen bir sporcunun hikâyesini anlatan kısa bir metin dinleyeceksiniz.",
+"anlatim": "Şimdi engellerin üstesinden gelen bir sporcunun hikâyesini anlatan kısa bir metin dinleyeceksiniz."
+},
+{
+"baslik": "c476",
+"tur": "metin",
+"metin": "Türkçesi şöyle: umutsuz.",
+"anlatim": "Türkçesi şöyle: umutsuz."
+},
+{
+"baslik": "c477",
+"tur": "metin",
+"metin": "Türkçesi şöyle: erişilebilir.",
+"anlatim": "Türkçesi şöyle: erişilebilir."
+},
+{
+"baslik": "c478",
+"tur": "metin",
+"metin": "tekerlekli sandalye basketbolu.",
+"anlatim": "tekerlekli sandalye basketbolu."
+},
+{
+"baslik": "c479",
+"tur": "metin",
+"metin": "Deniz on dokuz yaşındayken ne oldu?",
+"anlatim": "Deniz on dokuz yaşındayken ne oldu?"
+},
+{
+"baslik": "c480",
+"tur": "metin",
+"metin": "Ona ne ilham verdi?",
+"anlatim": "Ona ne ilham verdi?"
+},
+{
+"baslik": "c481",
+"tur": "metin",
+"metin": "Nerede antrenman yaptı?",
+"anlatim": "Nerede antrenman yaptı?"
+},
+{
+"baslik": "c482",
+"tur": "metin",
+"metin": "Karşılaştığınız bir sorun hakkında, bugünkü yapılarla tahminlerde bulunun ve umutlu bir şey söyleyin.",
+"anlatim": "Karşılaştığınız bir sorun hakkında, bugünkü yapılarla tahminlerde bulunun ve umutlu bir şey söyleyin."
+},
+{
+"baslik": "c483",
+"tur": "metin",
+"metin": "Ders: Gelecek ve umut.",
+"anlatim": "Ders: Gelecek ve umut."
+},
+{
+"baslik": "c484",
+"tur": "metin",
+"metin": "Bu ders, B1 seviyesi, otuz dördüncü ders.",
+"anlatim": "Bu ders, B1 seviyesi, otuz dördüncü ders."
+},
+{
+"baslik": "c485",
+"tur": "metin",
+"metin": "Konu: Tatilde araba kiralamak, sigorta ve yakıt kuralları.",
+"anlatim": "Konu: Tatilde araba kiralamak, sigorta ve yakıt kuralları."
+},
+{
+"baslik": "c486",
+"tur": "metin",
+"metin": "Türkçesi şöyle: araç kiralama.",
+"anlatim": "Türkçesi şöyle: araç kiralama."
+},
+{
+"baslik": "c487",
+"tur": "metin",
+"metin": "Erken ayırtırsanız araç kiralama daha ucuz.",
+"anlatim": "Erken ayırtırsanız araç kiralama daha ucuz."
+},
+{
+"baslik": "c488",
+"tur": "metin",
+"metin": "sürücü belgesi, ehliyet.",
+"anlatim": "sürücü belgesi, ehliyet."
+},
+{
+"baslik": "c489",
+"tur": "metin",
+"metin": "Ehliyetinizi görebilir miyim?",
+"anlatim": "Ehliyetinizi görebilir miyim?"
+},
+{
+"baslik": "c490",
+"tur": "metin",
+"metin": "Teslim alma noktası havalimanında.",
+"anlatim": "Teslim alma noktası havalimanında."
+},
+{
+"baslik": "c491",
+"tur": "metin",
+"metin": "teslim etme, bırakma.",
+"anlatim": "teslim etme, bırakma."
+},
+{
+"baslik": "c492",
+"tur": "metin",
+"metin": "Teslim noktası şehir merkezinde.",
+"anlatim": "Teslim noktası şehir merkezinde."
+},
+{
+"baslik": "c493",
+"tur": "metin",
+"metin": "tek yön kiralama.",
+"anlatim": "tek yön kiralama."
+},
+{
+"baslik": "c494",
+"tur": "metin",
+"metin": "Tek yön kiralama ek ücretli.",
+"anlatim": "Tek yön kiralama ek ücretli."
+},
+{
+"baslik": "c495",
+"tur": "metin",
+"metin": "Türkçesi şöyle: dolu depo.",
+"anlatim": "Türkçesi şöyle: dolu depo."
+},
+{
+"baslik": "c496",
+"tur": "metin",
+"metin": "Arabayı dolu depoyla iade edin.",
+"anlatim": "Arabayı dolu depoyla iade edin."
+},
+{
+"baslik": "c497",
+"tur": "metin",
+"metin": "Türkçesi şöyle: yakıt politikası.",
+"anlatim": "Türkçesi şöyle: yakıt politikası."
+},
+{
+"baslik": "c498",
+"tur": "metin",
+"metin": "Yakıt politikası nedir?",
+"anlatim": "Yakıt politikası nedir?"
+},
+{
+"baslik": "c499",
+"tur": "metin",
+"metin": "Türkçesi şöyle: sınırsız kilometre.",
+"anlatim": "Türkçesi şöyle: sınırsız kilometre."
+},
+{
+"baslik": "c500",
+"tur": "metin",
+"metin": "Fiyata sınırsız kilometre dahil.",
+"anlatim": "Fiyata sınırsız kilometre dahil."
+},
+{
+"baslik": "c501",
+"tur": "metin",
+"metin": "Türkçesi şöyle: muafiyet tutarı.",
+"anlatim": "Türkçesi şöyle: muafiyet tutarı."
+},
+{
+"baslik": "c502",
+"tur": "metin",
+"metin": "Muafiyet tutarı beş yüz avro.",
+"anlatim": "Muafiyet tutarı beş yüz avro."
+},
+{
+"baslik": "c503",
+"tur": "metin",
+"metin": "yol yardım hizmeti.",
+"anlatim": "yol yardım hizmeti."
+},
+{
+"baslik": "c504",
+"tur": "metin",
+"metin": "Yol yardımı dahil mi?",
+"anlatim": "Yol yardımı dahil mi?"
+},
+{
+"baslik": "c505",
+"tur": "metin",
+"metin": "Türkçesi şöyle: navigasyon cihazı.",
+"anlatim": "Türkçesi şöyle: navigasyon cihazı."
+},
+{
+"baslik": "c506",
+"tur": "metin",
+"metin": "Navigasyon cihazına ihtiyacınız var mı?",
+"anlatim": "Navigasyon cihazına ihtiyacınız var mı?"
+},
+{
+"baslik": "c507",
+"tur": "metin",
+"metin": "Türkçesi şöyle: çocuk koltuğu.",
+"anlatim": "Türkçesi şöyle: çocuk koltuğu."
+},
+{
+"baslik": "c508",
+"tur": "metin",
+"metin": "Oğlumuz için bir çocuk koltuğuna ihtiyacımız var.",
+"anlatim": "Oğlumuz için bir çocuk koltuğuna ihtiyacımız var."
+},
+{
+"baslik": "c509",
+"tur": "metin",
+"metin": "İnternetten araba ayırttım.",
+"anlatim": "İnternetten araba ayırttım."
+},
+{
+"baslik": "c510",
+"tur": "metin",
+"metin": "Sigorta dahil mi?",
+"anlatim": "Sigorta dahil mi?"
+},
+{
+"baslik": "c511",
+"tur": "metin",
+"metin": "Arabayı nereye iade ediyorum?",
+"anlatim": "Arabayı nereye iade ediyorum?"
+},
+{
+"baslik": "c512",
+"tur": "metin",
+"metin": "Kapıda bir çizik var.",
+"anlatim": "Kapıda bir çizik var."
+},
+{
+"baslik": "c513",
+"tur": "metin",
+"metin": "Bir turist havalimanında araba kiralıyor.",
+"anlatim": "Bir turist havalimanında araba kiralıyor."
+},
+{
+"baslik": "c514",
+"tur": "metin",
+"metin": "Kiralama şirketi arabayı dolu depoyla iade etmemi istedi.",
+"anlatim": "Kiralama şirketi arabayı dolu depoyla iade etmemi istedi."
+},
+{
+"baslik": "c515",
+"tur": "metin",
+"metin": "Ders: Araç kiralama.",
+"anlatim": "Ders: Araç kiralama."
+},
+{
+"baslik": "c516",
+"tur": "metin",
+"metin": "Bu ders, B2 seviyesi, otuz dördüncü ders.",
+"anlatim": "Bu ders, B2 seviyesi, otuz dördüncü ders."
+},
+{
+"baslik": "c517",
+"tur": "metin",
+"metin": "Konu: Nesli tükenen türler, koruma alanları ve doğayı yeniden yabanileştirme.",
+"anlatim": "Konu: Nesli tükenen türler, koruma alanları ve doğayı yeniden yabanileştirme."
+},
+{
+"baslik": "c518",
+"tur": "metin",
+"metin": "Türkçesi şöyle: biyolojik çeşitlilik.",
+"anlatim": "Türkçesi şöyle: biyolojik çeşitlilik."
+},
+{
+"baslik": "c519",
+"tur": "metin",
+"metin": "Biyolojik çeşitlilik dünya genelinde azalıyor.",
+"anlatim": "Biyolojik çeşitlilik dünya genelinde azalıyor."
+},
+{
+"baslik": "c520",
+"tur": "metin",
+"metin": "Türkçesi şöyle: ekosistem.",
+"anlatim": "Türkçesi şöyle: ekosistem."
+},
+{
+"baslik": "c521",
+"tur": "metin",
+"metin": "Kurtlar ekosistem için önemlidir.",
+"anlatim": "Kurtlar ekosistem için önemlidir."
+},
+{
+"baslik": "c522",
+"tur": "metin",
+"metin": "nesli tehlikedeki tür.",
+"anlatim": "nesli tehlikedeki tür."
+},
+{
+"baslik": "c523",
+"tur": "metin",
+"metin": "Kaplan nesli tehlikedeki bir türdür.",
+"anlatim": "Kaplan nesli tehlikedeki bir türdür."
+},
+{
+"baslik": "c524",
+"tur": "metin",
+"metin": "Türkçesi şöyle: neslin tükenmesi.",
+"anlatim": "Türkçesi şöyle: neslin tükenmesi."
+},
+{
+"baslik": "c525",
+"tur": "metin",
+"metin": "Pek çok tür yok olma tehlikesiyle karşı karşıya.",
+"anlatim": "Pek çok tür yok olma tehlikesiyle karşı karşıya."
+},
+{
+"baslik": "c526",
+"tur": "metin",
+"metin": "Türkçesi şöyle: kilit tür.",
+"anlatim": "Türkçesi şöyle: kilit tür."
+},
+{
+"baslik": "c527",
+"tur": "metin",
+"metin": "Kunduzlar kilit bir türdür.",
+"anlatim": "Kunduzlar kilit bir türdür."
+},
+{
+"baslik": "c528",
+"tur": "metin",
+"metin": "Türkçesi şöyle: istilacı tür.",
+"anlatim": "Türkçesi şöyle: istilacı tür."
+},
+{
+"baslik": "c529",
+"tur": "metin",
+"metin": "İstilacı türler yerel yaban hayatını yok edebilir.",
+"anlatim": "İstilacı türler yerel yaban hayatını yok edebilir."
+},
+{
+"baslik": "c530",
+"tur": "metin",
+"metin": "doğa koruma alanı.",
+"anlatim": "doğa koruma alanı."
+},
+{
+"baslik": "c531",
+"tur": "metin",
+"metin": "Bir doğa koruma alanından geçtik.",
+"anlatim": "Bir doğa koruma alanından geçtik."
+},
+{
+"baslik": "c532",
+"tur": "metin",
+"metin": "yaban hayatı geçiş koridoru.",
+"anlatim": "yaban hayatı geçiş koridoru."
+},
+{
+"baslik": "c533",
+"tur": "metin",
+"metin": "Köprü yaban hayatı geçiş koridoru işlevi görüyor.",
+"anlatim": "Köprü yaban hayatı geçiş koridoru işlevi görüyor."
+},
+{
+"baslik": "c534",
+"tur": "metin",
+"metin": "Türkçesi şöyle: yeniden yabanileştirme.",
+"anlatim": "Türkçesi şöyle: yeniden yabanileştirme."
+},
+{
+"baslik": "c535",
+"tur": "metin",
+"metin": "Yeniden yabanileştirme doğal süreçleri geri getiriyor.",
+"anlatim": "Yeniden yabanileştirme doğal süreçleri geri getiriyor."
+},
+{
+"baslik": "c536",
+"tur": "metin",
+"metin": "tutsak ortamda üretme.",
+"anlatim": "tutsak ortamda üretme."
+},
+{
+"baslik": "c537",
+"tur": "metin",
+"metin": "Tutsak ortamda üretme türü kurtardı.",
+"anlatim": "Tutsak ortamda üretme türü kurtardı."
+},
+{
+"baslik": "c538",
+"tur": "metin",
+"metin": "Türkçesi şöyle: tohum bankası.",
+"anlatim": "Türkçesi şöyle: tohum bankası."
+},
+{
+"baslik": "c539",
+"tur": "metin",
+"metin": "Tohum bankası milyonlarca tohum saklıyor.",
+"anlatim": "Tohum bankası milyonlarca tohum saklıyor."
+},
+{
+"baslik": "c540",
+"tur": "metin",
+"metin": "Türkçesi şöyle: doğa korumacı.",
+"anlatim": "Türkçesi şöyle: doğa korumacı."
+},
+{
+"baslik": "c541",
+"tur": "metin",
+"metin": "Doğa korumacılar yeni yol konusunda endişeli.",
+"anlatim": "Doğa korumacılar yeni yol konusunda endişeli."
+},
+{
+"baslik": "c542",
+"tur": "metin",
+"metin": "Türkçesi şöyle: doğanın dengesi.",
+"anlatim": "Türkçesi şöyle: doğanın dengesi."
+},
+{
+"baslik": "c543",
+"tur": "metin",
+"metin": "yok olmanın eşiğinden dönmek.",
+"anlatim": "yok olmanın eşiğinden dönmek."
+},
+{
+"baslik": "c544",
+"tur": "metin",
+"metin": "Türkçesi şöyle: iz bırakma.",
+"anlatim": "Türkçesi şöyle: iz bırakma."
+},
+{
+"baslik": "c545",
+"tur": "metin",
+"metin": "insan ile yaban hayatı çatışması.",
+"anlatim": "insan ile yaban hayatı çatışması."
+},
+{
+"baslik": "c546",
+"tur": "metin",
+"metin": "Şimdi doğa koruma üzerine bir radyo programından kısa bir bölüm dinleyeceksiniz.",
+"anlatim": "Şimdi doğa koruma üzerine bir radyo programından kısa bir bölüm dinleyeceksiniz."
+},
+{
+"baslik": "c547",
+"tur": "metin",
+"metin": "Hayvanat bahçelerindeki bir üretme programı sayesinde hayvan kurtarılmış ve sonra doğaya geri bırakılmış.",
+"anlatim": "Hayvanat bahçelerindeki bir üretme programı sayesinde hayvan kurtarılmış ve sonra doğaya geri bırakılmış."
+},
+{
+"baslik": "c548",
+"tur": "metin",
+"metin": "Ders: Doğa koruma.",
+"anlatim": "Ders: Doğa koruma."
+},
+{
+"baslik": "c549",
+"tur": "metin",
+"metin": "Bu ders, C1 seviyesi, otuz dördüncü ders.",
+"anlatim": "Bu ders, C1 seviyesi, otuz dördüncü ders."
+},
+{
+"baslik": "c550",
+"tur": "metin",
+"metin": "Konu: Masumiyet karinesi, ispat yükü, jüri ve adli hatalar.",
+"anlatim": "Konu: Masumiyet karinesi, ispat yükü, jüri ve adli hatalar."
+},
+{
+"baslik": "c551",
+"tur": "metin",
+"metin": "IELTS okuma metinlerinde ve hukuk tartışmalarında sık çıkar.",
+"anlatim": "IELTS okuma metinlerinde ve hukuk tartışmalarında sık çıkar."
+},
+{
+"baslik": "c552",
+"tur": "metin",
+"metin": "Türkçesi şöyle: masumiyet karinesi.",
+"anlatim": "Türkçesi şöyle: masumiyet karinesi."
+},
+{
+"baslik": "c553",
+"tur": "metin",
+"metin": "Herkesin masumiyet karinesinden yararlanma hakkı vardır.",
+"anlatim": "Herkesin masumiyet karinesinden yararlanma hakkı vardır."
+},
+{
+"baslik": "c554",
+"tur": "metin",
+"metin": "İspat yükü iddia makamındadır.",
+"anlatim": "İspat yükü iddia makamındadır."
+},
+{
+"baslik": "c555",
+"tur": "metin",
+"metin": "Türkçesi şöyle: sanık; davalı.",
+"anlatim": "Türkçesi şöyle: sanık; davalı."
+},
+{
+"baslik": "c556",
+"tur": "metin",
+"metin": "Sanık suçlamaları reddetti.",
+"anlatim": "Sanık suçlamaları reddetti."
+},
+{
+"baslik": "c557",
+"tur": "metin",
+"metin": "Türkçesi şöyle: davacı.",
+"anlatim": "Türkçesi şöyle: davacı."
+},
+{
+"baslik": "c558",
+"tur": "metin",
+"metin": "Davacı tazminat istedi.",
+"anlatim": "Davacı tazminat istedi."
+},
+{
+"baslik": "c559",
+"tur": "metin",
+"metin": "Türkçesi şöyle: tanıklık, ifade.",
+"anlatim": "Türkçesi şöyle: tanıklık, ifade."
+},
+{
+"baslik": "c560",
+"tur": "metin",
+"metin": "Onun ifadesi çok önemliydi.",
+"anlatim": "Onun ifadesi çok önemliydi."
+},
+{
+"baslik": "c561",
+"tur": "metin",
+"metin": "Türkçesi şöyle: çapraz sorgu.",
+"anlatim": "Türkçesi şöyle: çapraz sorgu."
+},
+{
+"baslik": "c562",
+"tur": "metin",
+"metin": "Tanık çapraz sorguda hikâyesini değiştirdi.",
+"anlatim": "Tanık çapraz sorguda hikâyesini değiştirdi."
+},
+{
+"baslik": "c563",
+"tur": "metin",
+"metin": "Türkçesi şöyle: jüri görevi.",
+"anlatim": "Türkçesi şöyle: jüri görevi."
+},
+{
+"baslik": "c564",
+"tur": "metin",
+"metin": "Jüri görevine çağrıldı.",
+"anlatim": "Jüri görevine çağrıldı."
+},
+{
+"baslik": "c565",
+"tur": "metin",
+"metin": "Türkçesi şöyle: beraat.",
+"anlatim": "Türkçesi şöyle: beraat."
+},
+{
+"baslik": "c566",
+"tur": "metin",
+"metin": "Dava beraatla sonuçlandı.",
+"anlatim": "Dava beraatla sonuçlandı."
+},
+{
+"baslik": "c567",
+"tur": "metin",
+"metin": "itiraf karşılığı ceza indirimi anlaşması.",
+"anlatim": "itiraf karşılığı ceza indirimi anlaşması."
+},
+{
+"baslik": "c568",
+"tur": "metin",
+"metin": "Ceza indirimi anlaşmasını kabul etti.",
+"anlatim": "Ceza indirimi anlaşmasını kabul etti."
+},
+{
+"baslik": "c569",
+"tur": "metin",
+"metin": "Türkçesi şöyle: istinaf mahkemesi.",
+"anlatim": "Türkçesi şöyle: istinaf mahkemesi."
+},
+{
+"baslik": "c570",
+"tur": "metin",
+"metin": "Dava istinaf mahkemesine gitti.",
+"anlatim": "Dava istinaf mahkemesine gitti."
+},
+{
+"baslik": "c571",
+"tur": "metin",
+"metin": "Türkçesi şöyle: adli yardım.",
+"anlatim": "Türkçesi şöyle: adli yardım."
+},
+{
+"baslik": "c572",
+"tur": "metin",
+"metin": "Düşük gelirliler adli yardım alabilir.",
+"anlatim": "Düşük gelirliler adli yardım alabilir."
+},
+{
+"baslik": "c573",
+"tur": "metin",
+"metin": "Türkçesi şöyle: adli hata.",
+"anlatim": "Türkçesi şöyle: adli hata."
+},
+{
+"baslik": "c574",
+"tur": "metin",
+"metin": "Korkunç bir adli hataydı.",
+"anlatim": "Korkunç bir adli hataydı."
+},
+{
+"baslik": "c575",
+"tur": "metin",
+"metin": "Türkçesi şöyle: adil yargılanma.",
+"anlatim": "Türkçesi şöyle: adil yargılanma."
+},
+{
+"baslik": "c576",
+"tur": "metin",
+"metin": "makul şüphenin ötesinde.",
+"anlatim": "makul şüphenin ötesinde."
+},
+{
+"baslik": "c577",
+"tur": "metin",
+"metin": "geciken adalet, adalet değildir.",
+"anlatim": "geciken adalet, adalet değildir."
+},
+{
+"baslik": "c578",
+"tur": "metin",
+"metin": "Şimdi adalet sistemi üzerine bir panel tartışmasından kısa bir bölüm dinleyeceksiniz.",
+"anlatim": "Şimdi adalet sistemi üzerine bir panel tartışmasından kısa bir bölüm dinleyeceksiniz."
+},
+{
+"baslik": "c579",
+"tur": "metin",
+"metin": "Masumiyet karinesi gereğince şüpheli masum olduğunu kanıtlamak zorunda değildir.",
+"anlatim": "Masumiyet karinesi gereğince şüpheli masum olduğunu kanıtlamak zorunda değildir."
+},
+{
+"baslik": "c580",
+"tur": "metin",
+"metin": "Ders: Adalet sistemi.",
+"anlatim": "Ders: Adalet sistemi."
+},
+{
+"baslik": "c581",
+"tur": "metin",
+"metin": "Bu ders, IELTS ve YDS akademik kelime dizisi, otuz beşinci ders.",
+"anlatim": "Bu ders, IELTS ve YDS akademik kelime dizisi, otuz beşinci ders."
+},
+{
+"baslik": "c582",
+"tur": "metin",
+"metin": "Konu: Katkıda bulunmak, aşama, proje ve düzenlemek gibi akademik metinlerde en sık geçen kelimeler.",
+"anlatim": "Konu: Katkıda bulunmak, aşama, proje ve düzenlemek gibi akademik metinlerde en sık geçen kelimeler."
+},
+{
+"baslik": "c583",
+"tur": "metin",
+"metin": "Enstitü 1990'da kuruldu.",
+"anlatim": "Enstitü 1990'da kuruldu."
+},
+{
+"baslik": "c584",
+"tur": "metin",
+"metin": "Türkçesi şöyle: katkıda bulunmak.",
+"anlatim": "Türkçesi şöyle: katkıda bulunmak."
+},
+{
+"baslik": "c585",
+"tur": "metin",
+"metin": "Herkes projeye katkıda bulundu.",
+"anlatim": "Herkes projeye katkıda bulundu."
+},
+{
+"baslik": "c586",
+"tur": "metin",
+"metin": "Türkçesi şöyle: güvenmek, dayanmak.",
+"anlatim": "Türkçesi şöyle: güvenmek, dayanmak."
+},
+{
+"baslik": "c587",
+"tur": "metin",
+"metin": "Toplu taşımaya güveniyoruz.",
+"anlatim": "Toplu taşımaya güveniyoruz."
+},
+{
+"baslik": "c588",
+"tur": "metin",
+"metin": "Türkçesi şöyle: aşama, evre.",
+"anlatim": "Türkçesi şöyle: aşama, evre."
+},
+{
+"baslik": "c589",
+"tur": "metin",
+"metin": "İlk aşama tamamlandı.",
+"anlatim": "İlk aşama tamamlandı."
+},
+{
+"baslik": "c590",
+"tur": "metin",
+"metin": "Önceden deneyim gerekmiyor.",
+"anlatim": "Önceden deneyim gerekmiyor."
+},
+{
+"baslik": "c591",
+"tur": "metin",
+"metin": "proje; tahmin etmek.",
+"anlatim": "proje; tahmin etmek."
+},
+{
+"baslik": "c592",
+"tur": "metin",
+"metin": "Satışların artması öngörülüyor.",
+"anlatim": "Satışların artması öngörülüyor."
+},
+{
+"baslik": "c593",
+"tur": "metin",
+"metin": "Türkçesi şöyle: toplam, miktar.",
+"anlatim": "Türkçesi şöyle: toplam, miktar."
+},
+{
+"baslik": "c594",
+"tur": "metin",
+"metin": "Büyük bir para ödediler.",
+"anlatim": "Büyük bir para ödediler."
+},
+{
+"baslik": "c595",
+"tur": "metin",
+"metin": "Yarın için üçüncü bölümü okuyun.",
+"anlatim": "Yarın için üçüncü bölümü okuyun."
+},
+{
+"baslik": "c596",
+"tur": "metin",
+"metin": "Metni dikkatlice okuyun.",
+"anlatim": "Metni dikkatlice okuyun."
+},
+{
+"baslik": "c597",
+"tur": "metin",
+"metin": "Türkçesi şöyle: enstitü; başlatmak.",
+"anlatim": "Türkçesi şöyle: enstitü; başlatmak."
+},
+{
+"baslik": "c598",
+"tur": "metin",
+"metin": "Bir araştırma enstitüsünde çalışıyor.",
+"anlatim": "Bir araştırma enstitüsünde çalışıyor."
+},
+{
+"baslik": "c599",
+"tur": "metin",
+"metin": "Türkçesi şöyle: düzenlemek, denetlemek.",
+"anlatim": "Türkçesi şöyle: düzenlemek, denetlemek."
+},
+{
+"baslik": "c600",
+"tur": "metin",
+"metin": "Hükümet bankaları denetliyor.",
+"anlatim": "Hükümet bankaları denetliyor."
+},
+{
+"baslik": "c601",
+"tur": "metin",
+"metin": "göç etmek, başka ülkeye yerleşmek.",
+"anlatim": "göç etmek, başka ülkeye yerleşmek."
+},
+{
+"baslik": "c602",
+"tur": "metin",
+"metin": "Kanada'ya göç ettiler.",
+"anlatim": "Kanada'ya göç ettiler."
+},
+{
+"baslik": "c603",
+"tur": "metin",
+"metin": "değerli bir katkı.",
+"anlatim": "değerli bir katkı."
+},
+{
+"baslik": "c604",
+"tur": "metin",
+"metin": "Türkçesi şöyle: ilk aşamada.",
+"anlatim": "Türkçesi şöyle: ilk aşamada."
+},
+{
+"baslik": "c605",
+"tur": "metin",
+"metin": "toplu para, götürü ödeme.",
+"anlatim": "toplu para, götürü ödeme."
+},
+{
+"baslik": "c606",
+"tur": "metin",
+"metin": "Türkçesi şöyle: araştırma enstitüsü.",
+"anlatim": "Türkçesi şöyle: araştırma enstitüsü."
+},
+{
+"baslik": "c607",
+"tur": "metin",
+"metin": "Konu: göçmenlerin ekonomiye katkısı.",
+"anlatim": "Konu: göçmenlerin ekonomiye katkısı."
+},
+{
+"baslik": "c608",
+"tur": "metin",
+"metin": "Komite beş farklı ülkeden uzmanlar tarafından kuruldu.",
+"anlatim": "Komite beş farklı ülkeden uzmanlar tarafından kuruldu."
+},
+{
+"baslik": "c609",
+"tur": "metin",
+"metin": "Ders: Akademik kelimeler 35: katkı ve aşamalar.",
+"anlatim": "Ders: Akademik kelimeler 35: katkı ve aşamalar."
+},
+{
+"baslik": "c610",
+"tur": "metin",
+"metin": "Bu ders, YDS özel dizisi, otuz beşinci ders.",
+"anlatim": "Bu ders, YDS özel dizisi, otuz beşinci ders."
+},
+{
+"baslik": "c611",
+"tur": "metin",
+"metin": "Konu: Bir şeyi kolaylaştıran, zorlaştıran ya da kötüleştiren resmî fiiller.",
+"anlatim": "Konu: Bir şeyi kolaylaştıran, zorlaştıran ya da kötüleştiren resmî fiiller."
+},
+{
+"baslik": "c612",
+"tur": "metin",
+"metin": "YDS'de kelime ve okuma sorularında çok sık çıkar.",
+"anlatim": "YDS'de kelime ve okuma sorularında çok sık çıkar."
+},
+{
+"baslik": "c613",
+"tur": "metin",
+"metin": "Önce hafifleten ve kötüleştiren fiiller.",
+"anlatim": "Önce hafifleten ve kötüleştiren fiiller."
+},
+{
+"baslik": "c614",
+"tur": "metin",
+"metin": "Türkçesi şöyle: hafifletmek.",
+"anlatim": "Türkçesi şöyle: hafifletmek."
+},
+{
+"baslik": "c615",
+"tur": "metin",
+"metin": "Bir acıyı ya da sorunu azaltmak.",
+"anlatim": "Bir acıyı ya da sorunu azaltmak."
+},
+{
+"baslik": "c616",
+"tur": "metin",
+"metin": "İlaç ağrıyı hafifletiyor.",
+"anlatim": "İlaç ağrıyı hafifletiyor."
+},
+{
+"baslik": "c617",
+"tur": "metin",
+"metin": "Türkçesi şöyle: kötüleştirmek, şiddetlendirmek.",
+"anlatim": "Türkçesi şöyle: kötüleştirmek, şiddetlendirmek."
+},
+{
+"baslik": "c618",
+"tur": "metin",
+"metin": "Zaten kötü olan bir durumu daha da kötüleştirmek.",
+"anlatim": "Zaten kötü olan bir durumu daha da kötüleştirmek."
+},
+{
+"baslik": "c619",
+"tur": "metin",
+"metin": "Kuraklık gıda krizini şiddetlendirdi.",
+"anlatim": "Kuraklık gıda krizini şiddetlendirdi."
+},
+{
+"baslik": "c620",
+"tur": "metin",
+"metin": "Türkçesi şöyle: ağırlaştırmak.",
+"anlatim": "Türkçesi şöyle: ağırlaştırmak."
+},
+{
+"baslik": "c621",
+"tur": "metin",
+"metin": "Aynı anlamda; yaralanma ve hastalıklar için de kullanılır.",
+"anlatim": "Aynı anlamda; yaralanma ve hastalıklar için de kullanılır."
+},
+{
+"baslik": "c622",
+"tur": "metin",
+"metin": "Koşmak dizindeki sakatlığı ağırlaştırdı.",
+"anlatim": "Koşmak dizindeki sakatlığı ağırlaştırdı."
+},
+{
+"baslik": "c623",
+"tur": "metin",
+"metin": "Türkçesi şöyle: dizginlemek, sınırlamak.",
+"anlatim": "Türkçesi şöyle: dizginlemek, sınırlamak."
+},
+{
+"baslik": "c624",
+"tur": "metin",
+"metin": "İstenmeyen bir şeyi kontrol altına almak.",
+"anlatim": "İstenmeyen bir şeyi kontrol altına almak."
+},
+{
+"baslik": "c625",
+"tur": "metin",
+"metin": "Yeni yasalar kirliliği sınırlamayı amaçlıyor.",
+"anlatim": "Yeni yasalar kirliliği sınırlamayı amaçlıyor."
+},
+{
+"baslik": "c626",
+"tur": "metin",
+"metin": "Şimdi engelleyen fiiller.",
+"anlatim": "Şimdi engelleyen fiiller."
+},
+{
+"baslik": "c627",
+"tur": "metin",
+"metin": "Türkçesi şöyle: engellemek, zorlaştırmak.",
+"anlatim": "Türkçesi şöyle: engellemek, zorlaştırmak."
+},
+{
+"baslik": "c628",
+"tur": "metin",
+"metin": "Bir şeyin ilerlemesini yavaşlatmak.",
+"anlatim": "Bir şeyin ilerlemesini yavaşlatmak."
+},
+{
+"baslik": "c629",
+"tur": "metin",
+"metin": "Kötü hava kurtarma çalışmalarını zorlaştırdı.",
+"anlatim": "Kötü hava kurtarma çalışmalarını zorlaştırdı."
+},
+{
+"baslik": "c630",
+"tur": "metin",
+"metin": "Türkçesi şöyle: engellemek.",
+"anlatim": "Türkçesi şöyle: engellemek."
+},
+{
+"baslik": "c631",
+"tur": "metin",
+"metin": "Daha resmî; hareketi ya da gelişmeyi engellemek.",
+"anlatim": "Daha resmî; hareketi ya da gelişmeyi engellemek."
+},
+{
+"baslik": "c632",
+"tur": "metin",
+"metin": "Bürokrasi büyümeyi engelliyor.",
+"anlatim": "Bürokrasi büyümeyi engelliyor."
+},
+{
+"baslik": "c633",
+"tur": "metin",
+"metin": "Türkçesi şöyle: boğmak, bastırmak.",
+"anlatim": "Türkçesi şöyle: boğmak, bastırmak."
+},
+{
+"baslik": "c634",
+"tur": "metin",
+"metin": "Yaratıcılık ya da rekabet gibi şeyleri bastırmak.",
+"anlatim": "Yaratıcılık ya da rekabet gibi şeyleri bastırmak."
+},
+{
+"baslik": "c635",
+"tur": "metin",
+"metin": "Katı kurallar yaratıcılığı bastırabilir.",
+"anlatim": "Katı kurallar yaratıcılığı bastırabilir."
+},
+{
+"baslik": "c636",
+"tur": "metin",
+"metin": "Türkçesi şöyle: beslemek, yetiştirmek.",
+"anlatim": "Türkçesi şöyle: beslemek, yetiştirmek."
+},
+{
+"baslik": "c637",
+"tur": "metin",
+"metin": "Bir yeteneği ya da ilişkiyi özenle geliştirmek.",
+"anlatim": "Bir yeteneği ya da ilişkiyi özenle geliştirmek."
+},
+{
+"baslik": "c638",
+"tur": "metin",
+"metin": "İyi öğretmenler yeteneği geliştirir.",
+"anlatim": "İyi öğretmenler yeteneği geliştirir."
+},
+{
+"baslik": "c639",
+"tur": "metin",
+"metin": "Son grup: destekleyen ve dayanma bildiren fiiller.",
+"anlatim": "Son grup: destekleyen ve dayanma bildiren fiiller."
+},
+{
+"baslik": "c640",
+"tur": "metin",
+"metin": "Türkçesi şöyle: desteklemek, güçlendirmek.",
+"anlatim": "Türkçesi şöyle: desteklemek, güçlendirmek."
+},
+{
+"baslik": "c641",
+"tur": "metin",
+"metin": "Bir şeyi daha güçlü hâle getirmek.",
+"anlatim": "Bir şeyi daha güçlü hâle getirmek."
+},
+{
+"baslik": "c642",
+"tur": "metin",
+"metin": "Haber yatırımcı güvenini güçlendirdi.",
+"anlatim": "Haber yatırımcı güvenini güçlendirdi."
+},
+{
+"baslik": "c643",
+"tur": "metin",
+"metin": "Türkçesi şöyle: dayanmak.",
+"anlatim": "Türkçesi şöyle: dayanmak."
+},
+{
+"baslik": "c644",
+"tur": "metin",
+"metin": "Bir güce ya da baskıya karşı koymak.",
+"anlatim": "Bir güce ya da baskıya karşı koymak."
+},
+{
+"baslik": "c645",
+"tur": "metin",
+"metin": "Bina depremlere dayanabiliyor.",
+"anlatim": "Bina depremlere dayanabiliyor."
+},
+{
+"baslik": "c646",
+"tur": "metin",
+"metin": "katlanmak, dayanmak; sürmek.",
+"anlatim": "katlanmak, dayanmak; sürmek."
+},
+{
+"baslik": "c647",
+"tur": "metin",
+"metin": "Uzun süreli bir zorluğa katlanmak.",
+"anlatim": "Uzun süreli bir zorluğa katlanmak."
+},
+{
+"baslik": "c648",
+"tur": "metin",
+"metin": "Yıllarca süren zorluklara katlandılar.",
+"anlatim": "Yıllarca süren zorluklara katlandılar."
+},
+{
+"baslik": "c649",
+"tur": "metin",
+"metin": "hoş görmek, tahammül etmek.",
+"anlatim": "hoş görmek, tahammül etmek."
+},
+{
+"baslik": "c650",
+"tur": "metin",
+"metin": "Hoşa gitmeyen bir şeye izin vermek.",
+"anlatim": "Hoşa gitmeyen bir şeye izin vermek."
+},
+{
+"baslik": "c651",
+"tur": "metin",
+"metin": "Şirket ayrımcılığa göz yummaz.",
+"anlatim": "Şirket ayrımcılığa göz yummaz."
+},
+{
+"baslik": "c652",
+"tur": "metin",
+"metin": "Şimdi büyük şehirlerdeki trafik sorununu anlatan kısa bir haber dinleyeceksiniz.",
+"anlatim": "Şimdi büyük şehirlerdeki trafik sorununu anlatan kısa bir haber dinleyeceksiniz."
+},
+{
+"baslik": "c653",
+"tur": "metin",
+"metin": "Fiillere dikkat edin.",
+"anlatim": "Fiillere dikkat edin."
+},
+{
+"baslik": "c654",
+"tur": "metin",
+"metin": "İpucu: önce cümlenin olumlu mu olumsuz mu bir değişim anlattığına karar verin.",
+"anlatim": "İpucu: önce cümlenin olumlu mu olumsuz mu bir değişim anlattığına karar verin."
+},
+{
+"baslik": "c655",
+"tur": "metin",
+"metin": "Seçeneklerde genellikle zıt anlamlı fiiller birlikte verilir.",
+"anlatim": "Seçeneklerde genellikle zıt anlamlı fiiller birlikte verilir."
+},
+{
+"baslik": "c656",
+"tur": "metin",
+"metin": "Yeni ağrı kesici artrit belirtilerini hafifletmek için tasarlanmış.",
+"anlatim": "Yeni ağrı kesici artrit belirtilerini hafifletmek için tasarlanmış."
+},
+{
+"baslik": "c657",
+"tur": "metin",
+"metin": "Artan işsizlik bölgedeki toplumsal gerginlikleri şiddetlendirdi.",
+"anlatim": "Artan işsizlik bölgedeki toplumsal gerginlikleri şiddetlendirdi."
+},
+{
+"baslik": "c658",
+"tur": "metin",
+"metin": "Tokyo'daki modern gökdelenler güçlü depremlere dayanacak şekilde inşa ediliyor.",
+"anlatim": "Tokyo'daki modern gökdelenler güçlü depremlere dayanacak şekilde inşa ediliyor."
+},
+{
+"baslik": "c659",
+"tur": "metin",
+"metin": "Ebeveynler ve öğretmenler çocukların doğal merakını geliştirmek için birlikte çalışmalı.",
+"anlatim": "Ebeveynler ve öğretmenler çocukların doğal merakını geliştirmek için birlikte çalışmalı."
+},
+{
+"baslik": "c660",
+"tur": "metin",
+"metin": "Ders: Etki ve değişim fiilleri.",
+"anlatim": "Ders: Etki ve değişim fiilleri."
+},
+{
+"baslik": "c661",
+"tur": "metin",
+"metin": "Bu ders, kıdemli iş analisti dizisi, otuz beşinci ders.",
+"anlatim": "Bu ders, kıdemli iş analisti dizisi, otuz beşinci ders."
+},
+{
+"baslik": "c662",
+"tur": "metin",
+"metin": "Konu: Şirket içi sistemlerden buluta geçiş: ölçeklenebilirlik, kesintisiz çalışma, felaket kurtarma ve veri konumu.",
+"anlatim": "Konu: Şirket içi sistemlerden buluta geçiş: ölçeklenebilirlik, kesintisiz çalışma, felaket kurtarma ve veri konumu."
+},
+{
+"baslik": "c663",
+"tur": "metin",
+"metin": "Türkçesi şöyle: buluta geçiş.",
+"anlatim": "Türkçesi şöyle: buluta geçiş."
+},
+{
+"baslik": "c664",
+"tur": "metin",
+"metin": "Buluta geçiş bir yıl sürecek.",
+"anlatim": "Buluta geçiş bir yıl sürecek."
+},
+{
+"baslik": "c665",
+"tur": "metin",
+"metin": "şirket içi sunucularda.",
+"anlatim": "şirket içi sunucularda."
+},
+{
+"baslik": "c666",
+"tur": "metin",
+"metin": "Ana sistemimiz hâlâ şirket içi sunucularda.",
+"anlatim": "Ana sistemimiz hâlâ şirket içi sunucularda."
+},
+{
+"baslik": "c667",
+"tur": "metin",
+"metin": "bulut için tasarlanmış.",
+"anlatim": "bulut için tasarlanmış."
+},
+{
+"baslik": "c668",
+"tur": "metin",
+"metin": "Yeni uygulama bulut için tasarlandı.",
+"anlatim": "Yeni uygulama bulut için tasarlandı."
+},
+{
+"baslik": "c669",
+"tur": "metin",
+"metin": "Türkçesi şöyle: çoklu bulut.",
+"anlatim": "Türkçesi şöyle: çoklu bulut."
+},
+{
+"baslik": "c670",
+"tur": "metin",
+"metin": "Çoklu bulut stratejisi kullanıyoruz.",
+"anlatim": "Çoklu bulut stratejisi kullanıyoruz."
+},
+{
+"baslik": "c671",
+"tur": "metin",
+"metin": "Türkçesi şöyle: ölçeklenebilirlik.",
+"anlatim": "Türkçesi şöyle: ölçeklenebilirlik."
+},
+{
+"baslik": "c672",
+"tur": "metin",
+"metin": "Ölçeklenebilirlik ana fayda.",
+"anlatim": "Ölçeklenebilirlik ana fayda."
+},
+{
+"baslik": "c673",
+"tur": "metin",
+"metin": "çalışma süresi, kesintisizlik.",
+"anlatim": "çalışma süresi, kesintisizlik."
+},
+{
+"baslik": "c674",
+"tur": "metin",
+"metin": "Yüzde doksan dokuz virgül dokuz kesintisiz çalışma garanti ediyoruz.",
+"anlatim": "Yüzde doksan dokuz virgül dokuz kesintisiz çalışma garanti ediyoruz."
+},
+{
+"baslik": "c675",
+"tur": "metin",
+"metin": "yedek sisteme otomatik geçiş.",
+"anlatim": "yedek sisteme otomatik geçiş."
+},
+{
+"baslik": "c676",
+"tur": "metin",
+"metin": "Yedek sisteme geçiş otomatik oluyor.",
+"anlatim": "Yedek sisteme geçiş otomatik oluyor."
+},
+{
+"baslik": "c677",
+"tur": "metin",
+"metin": "Türkçesi şöyle: felaket kurtarma.",
+"anlatim": "Türkçesi şöyle: felaket kurtarma."
+},
+{
+"baslik": "c678",
+"tur": "metin",
+"metin": "Felaket kurtarmayı yılda iki kez test ediyoruz.",
+"anlatim": "Felaket kurtarmayı yılda iki kez test ediyoruz."
+},
+{
+"baslik": "c679",
+"tur": "metin",
+"metin": "Türkçesi şöyle: mikro servisler.",
+"anlatim": "Türkçesi şöyle: mikro servisler."
+},
+{
+"baslik": "c680",
+"tur": "metin",
+"metin": "Platform mikro servisler üzerine kurulu.",
+"anlatim": "Platform mikro servisler üzerine kurulu."
+},
+{
+"baslik": "c681",
+"tur": "metin",
+"metin": "Türkçesi şöyle: toplu işleme.",
+"anlatim": "Türkçesi şöyle: toplu işleme."
+},
+{
+"baslik": "c682",
+"tur": "metin",
+"metin": "Ödemeler gece toplu işlemeyle yapılıyor.",
+"anlatim": "Ödemeler gece toplu işlemeyle yapılıyor."
+},
+{
+"baslik": "c683",
+"tur": "metin",
+"metin": "tek oturum açma.",
+"anlatim": "tek oturum açma."
+},
+{
+"baslik": "c684",
+"tur": "metin",
+"metin": "Tek oturum açma çalışanlara zaman kazandırıyor.",
+"anlatim": "Tek oturum açma çalışanlara zaman kazandırıyor."
+},
+{
+"baslik": "c685",
+"tur": "metin",
+"metin": "verinin bulunduğu ülke.",
+"anlatim": "verinin bulunduğu ülke."
+},
+{
+"baslik": "c686",
+"tur": "metin",
+"metin": "Veri konumu kuralları verinin Türkiye'de kalmasını gerektiriyor.",
+"anlatim": "Veri konumu kuralları verinin Türkiye'de kalmasını gerektiriyor."
+},
+{
+"baslik": "c687",
+"tur": "metin",
+"metin": "olduğu gibi taşıma.",
+"anlatim": "olduğu gibi taşıma."
+},
+{
+"baslik": "c688",
+"tur": "metin",
+"metin": "Türkçesi şöyle: kullandıkça öde.",
+"anlatim": "Türkçesi şöyle: kullandıkça öde."
+},
+{
+"baslik": "c689",
+"tur": "metin",
+"metin": "tek iletişim noktası.",
+"anlatim": "tek iletişim noktası."
+},
+{
+"baslik": "c690",
+"tur": "metin",
+"metin": "bütün yumurtaları aynı sepete koyma.",
+"anlatim": "bütün yumurtaları aynı sepete koyma."
+},
+{
+"baslik": "c691",
+"tur": "metin",
+"metin": "Şimdi bir finans şirketinde buluta geçiş planını tartışan bir toplantıyı dinleyeceksiniz.",
+"anlatim": "Şimdi bir finans şirketinde buluta geçiş planını tartışan bir toplantıyı dinleyeceksiniz."
+},
+{
+"baslik": "c692",
+"tur": "metin",
+"metin": "Bir yönetici bütün sistemlerin hemen buluta taşınmasını istiyor.",
+"anlatim": "Bir yönetici bütün sistemlerin hemen buluta taşınmasını istiyor."
+},
+{
+"baslik": "c693",
+"tur": "metin",
+"metin": "Aşamalı bir yaklaşım önerin ve veri konumu riskini belirtin.",
+"anlatim": "Aşamalı bir yaklaşım önerin ve veri konumu riskini belirtin."
+},
+{
+"baslik": "c694",
+"tur": "metin",
+"metin": "Ders: İş analizi 35: Buluta geçiş.",
+"anlatim": "Ders: İş analizi 35: Buluta geçiş."
+},
+{
+"baslik": "c695",
+"tur": "metin",
+"metin": "Bu ders, B1 seviyesi, otuz beşinci ders.",
+"anlatim": "Bu ders, B1 seviyesi, otuz beşinci ders."
+},
+{
+"baslik": "c696",
+"tur": "metin",
+"metin": "Konu: Doğum günü partisi, davetiyeler ve süslemeler.",
+"anlatim": "Konu: Doğum günü partisi, davetiyeler ve süslemeler."
+},
+{
+"baslik": "c697",
+"tur": "metin",
+"metin": "Türkçesi şöyle: parti davetiyesi.",
+"anlatim": "Türkçesi şöyle: parti davetiyesi."
+},
+{
+"baslik": "c698",
+"tur": "metin",
+"metin": "Parti davetiyesini aldın mı?",
+"anlatim": "Parti davetiyesini aldın mı?"
+},
+{
+"baslik": "c699",
+"tur": "metin",
+"metin": "lütfen cevap veriniz.",
+"anlatim": "lütfen cevap veriniz."
+},
+{
+"baslik": "c700",
+"tur": "metin",
+"metin": "Lütfen cumaya kadar katılım durumunuzu bildirin.",
+"anlatim": "Lütfen cumaya kadar katılım durumunuzu bildirin."
+},
+{
+"baslik": "c701",
+"tur": "metin",
+"metin": "Türkçesi şöyle: davetli listesi.",
+"anlatim": "Türkçesi şöyle: davetli listesi."
+},
+{
+"baslik": "c702",
+"tur": "metin",
+"metin": "Davetli listesinde kırk kişi var.",
+"anlatim": "Davetli listesinde kırk kişi var."
+},
+{
+"baslik": "c703",
+"tur": "metin",
+"metin": "ev sahibi; ev sahipliği yapmak.",
+"anlatim": "ev sahibi; ev sahipliği yapmak."
+},
+{
+"baslik": "c704",
+"tur": "metin",
+"metin": "Partiye o ev sahipliği yapıyor.",
+"anlatim": "Partiye o ev sahipliği yapıyor."
+},
+{
+"baslik": "c705",
+"tur": "metin",
+"metin": "Türkçesi şöyle: sürpriz parti.",
+"anlatim": "Türkçesi şöyle: sürpriz parti."
+},
+{
+"baslik": "c706",
+"tur": "metin",
+"metin": "Ali için sürpriz parti planlıyoruz.",
+"anlatim": "Ali için sürpriz parti planlıyoruz."
+},
+{
+"baslik": "c707",
+"tur": "metin",
+"metin": "Türkçesi şöyle: temalı parti.",
+"anlatim": "Türkçesi şöyle: temalı parti."
+},
+{
+"baslik": "c708",
+"tur": "metin",
+"metin": "Temalı bir parti: seksenler.",
+"anlatim": "Temalı bir parti: seksenler."
+},
+{
+"baslik": "c709",
+"tur": "metin",
+"metin": "Herkes kostümle geldi.",
+"anlatim": "Herkes kostümle geldi."
+},
+{
+"baslik": "c710",
+"tur": "metin",
+"metin": "doğum günü pastası.",
+"anlatim": "doğum günü pastası."
+},
+{
+"baslik": "c711",
+"tur": "metin",
+"metin": "Doğum günü pastasını annem yaptı.",
+"anlatim": "Doğum günü pastasını annem yaptı."
+},
+{
+"baslik": "c712",
+"tur": "metin",
+"metin": "Türkçesi şöyle: balon.",
+"anlatim": "Türkçesi şöyle: balon."
+},
+{
+"baslik": "c713",
+"tur": "metin",
+"metin": "Oda balonlarla doluydu.",
+"anlatim": "Oda balonlarla doluydu."
+},
+{
+"baslik": "c714",
+"tur": "metin",
+"metin": "Türkçesi şöyle: parti oyunları.",
+"anlatim": "Türkçesi şöyle: parti oyunları."
+},
+{
+"baslik": "c715",
+"tur": "metin",
+"metin": "Çocuklar parti oyunları oynadı.",
+"anlatim": "Çocuklar parti oyunları oynadı."
+},
+{
+"baslik": "c716",
+"tur": "metin",
+"metin": "Türkçesi şöyle: hediye torbası.",
+"anlatim": "Türkçesi şöyle: hediye torbası."
+},
+{
+"baslik": "c717",
+"tur": "metin",
+"metin": "Her çocuk bir hediye torbası aldı.",
+"anlatim": "Her çocuk bir hediye torbası aldı."
+},
+{
+"baslik": "c718",
+"tur": "metin",
+"metin": "hediye paketi kâğıdı; paketlemek.",
+"anlatim": "hediye paketi kâğıdı; paketlemek."
+},
+{
+"baslik": "c719",
+"tur": "metin",
+"metin": "Hediye paketi yapabilir misiniz?",
+"anlatim": "Hediye paketi yapabilir misiniz?"
+},
+{
+"baslik": "c720",
+"tur": "metin",
+"metin": "Ben de varım!",
+"anlatim": "Ben de varım!"
+},
+{
+"baslik": "c721",
+"tur": "metin",
+"metin": "Türkçesi şöyle: Benden.",
+"anlatim": "Türkçesi şöyle: Benden."
+},
+{
+"baslik": "c722",
+"tur": "metin",
+"metin": "Türkçesi şöyle: Ona söyleme!",
+"anlatim": "Türkçesi şöyle: Ona söyleme!"
+},
+{
+"baslik": "c723",
+"tur": "metin",
+"metin": "Haydi partiyi başlatalım.",
+"anlatim": "Haydi partiyi başlatalım."
+},
+{
+"baslik": "c724",
+"tur": "metin",
+"metin": "İki arkadaş sürpriz bir parti planlıyor.",
+"anlatim": "İki arkadaş sürpriz bir parti planlıyor."
+},
+{
+"baslik": "c725",
+"tur": "metin",
+"metin": "Restoranı ayırtabilmemiz için davetlilerden hafta sonuna kadar katılım durumlarını bildirmeleri rica ediliyor.",
+"anlatim": "Restoranı ayırtabilmemiz için davetlilerden hafta sonuna kadar katılım durumlarını bildirmeleri rica ediliyor."
+},
+{
+"baslik": "c726",
+"tur": "metin",
+"metin": "Ders: Parti düzenlemek.",
+"anlatim": "Ders: Parti düzenlemek."
+},
+{
+"baslik": "c727",
+"tur": "metin",
+"metin": "Bu ders, B2 seviyesi, otuz beşinci ders.",
+"anlatim": "Bu ders, B2 seviyesi, otuz beşinci ders."
+},
+{
+"baslik": "c728",
+"tur": "metin",
+"metin": "Konu: Akıllı saatler, sağlık uygulamaları ve uzaktan muayene.",
+"anlatim": "Konu: Akıllı saatler, sağlık uygulamaları ve uzaktan muayene."
+},
+{
+"baslik": "c729",
+"tur": "metin",
+"metin": "Türkçesi şöyle: dijital sağlık.",
+"anlatim": "Türkçesi şöyle: dijital sağlık."
+},
+{
+"baslik": "c730",
+"tur": "metin",
+"metin": "Dijital sağlık büyüyen bir sektör.",
+"anlatim": "Dijital sağlık büyüyen bir sektör."
+},
+{
+"baslik": "c731",
+"tur": "metin",
+"metin": "Türkçesi şöyle: giyilebilir cihaz.",
+"anlatim": "Türkçesi şöyle: giyilebilir cihaz."
+},
+{
+"baslik": "c732",
+"tur": "metin",
+"metin": "Giyilebilir cihazlar etkinliğinizi izliyor.",
+"anlatim": "Giyilebilir cihazlar etkinliğinizi izliyor."
+},
+{
+"baslik": "c733",
+"tur": "metin",
+"metin": "Türkçesi şöyle: akıllı saat.",
+"anlatim": "Türkçesi şöyle: akıllı saat."
+},
+{
+"baslik": "c734",
+"tur": "metin",
+"metin": "Akıllı saatim mesajlarımı gösteriyor.",
+"anlatim": "Akıllı saatim mesajlarımı gösteriyor."
+},
+{
+"baslik": "c735",
+"tur": "metin",
+"metin": "fitness takip cihazı.",
+"anlatim": "fitness takip cihazı."
+},
+{
+"baslik": "c736",
+"tur": "metin",
+"metin": "Fitness takip cihazı takıyor.",
+"anlatim": "Fitness takip cihazı takıyor."
+},
+{
+"baslik": "c737",
+"tur": "metin",
+"metin": "Türkçesi şöyle: adım sayısı.",
+"anlatim": "Türkçesi şöyle: adım sayısı."
+},
+{
+"baslik": "c738",
+"tur": "metin",
+"metin": "Bugünkü adım sayım on bin.",
+"anlatim": "Bugünkü adım sayım on bin."
+},
+{
+"baslik": "c739",
+"tur": "metin",
+"metin": "Türkçesi şöyle: nabız ölçer.",
+"anlatim": "Türkçesi şöyle: nabız ölçer."
+},
+{
+"baslik": "c740",
+"tur": "metin",
+"metin": "Nabız ölçer beni uyardı.",
+"anlatim": "Nabız ölçer beni uyardı."
+},
+{
+"baslik": "c741",
+"tur": "metin",
+"metin": "Türkçesi şöyle: sağlık uygulaması.",
+"anlatim": "Türkçesi şöyle: sağlık uygulaması."
+},
+{
+"baslik": "c742",
+"tur": "metin",
+"metin": "Uykumu izlemek için bir sağlık uygulaması kullanıyorum.",
+"anlatim": "Uykumu izlemek için bir sağlık uygulaması kullanıyorum."
+},
+{
+"baslik": "c743",
+"tur": "metin",
+"metin": "Türkçesi şöyle: uzaktan tıp.",
+"anlatim": "Türkçesi şöyle: uzaktan tıp."
+},
+{
+"baslik": "c744",
+"tur": "metin",
+"metin": "Uzaktan tıp kırsal bölgelerdeki insanlara yardım ediyor.",
+"anlatim": "Uzaktan tıp kırsal bölgelerdeki insanlara yardım ediyor."
+},
+{
+"baslik": "c745",
+"tur": "metin",
+"metin": "Türkçesi şöyle: uzaktan muayene.",
+"anlatim": "Türkçesi şöyle: uzaktan muayene."
+},
+{
+"baslik": "c746",
+"tur": "metin",
+"metin": "Doktorumla uzaktan muayene oldum.",
+"anlatim": "Doktorumla uzaktan muayene oldum."
+},
+{
+"baslik": "c747",
+"tur": "metin",
+"metin": "elektronik sağlık kaydı.",
+"anlatim": "elektronik sağlık kaydı."
+},
+{
+"baslik": "c748",
+"tur": "metin",
+"metin": "Doktorlar elektronik sağlık kaydınızı görebiliyor.",
+"anlatim": "Doktorlar elektronik sağlık kaydınızı görebiliyor."
+},
+{
+"baslik": "c749",
+"tur": "metin",
+"metin": "Erken teşhis hayat kurtarır.",
+"anlatim": "Erken teşhis hayat kurtarır."
+},
+{
+"baslik": "c750",
+"tur": "metin",
+"metin": "kendi kendine teşhis.",
+"anlatim": "kendi kendine teşhis."
+},
+{
+"baslik": "c751",
+"tur": "metin",
+"metin": "İnternette kendi kendine teşhis tehlikeli olabilir.",
+"anlatim": "İnternette kendi kendine teşhis tehlikeli olabilir."
+},
+{
+"baslik": "c752",
+"tur": "metin",
+"metin": "sağlık değerlerini bil.",
+"anlatim": "sağlık değerlerini bil."
+},
+{
+"baslik": "c753",
+"tur": "metin",
+"metin": "Türkçesi şöyle: vücudunu dinle.",
+"anlatim": "Türkçesi şöyle: vücudunu dinle."
+},
+{
+"baslik": "c754",
+"tur": "metin",
+"metin": "Türkçesi şöyle: iç rahatlığı.",
+"anlatim": "Türkçesi şöyle: iç rahatlığı."
+},
+{
+"baslik": "c755",
+"tur": "metin",
+"metin": "ilerlemeni takip et.",
+"anlatim": "ilerlemeni takip et."
+},
+{
+"baslik": "c756",
+"tur": "metin",
+"metin": "Şimdi dijital sağlık üzerine bir radyo programından kısa bir bölüm dinleyeceksiniz.",
+"anlatim": "Şimdi dijital sağlık üzerine bir radyo programından kısa bir bölüm dinleyeceksiniz."
+},
+{
+"baslik": "c757",
+"tur": "metin",
+"metin": "Uzaktan tıp sayesinde uzak köylerdeki hastalar artık yolculuk yapmadan uzmanlarla konuşabiliyor.",
+"anlatim": "Uzaktan tıp sayesinde uzak köylerdeki hastalar artık yolculuk yapmadan uzmanlarla konuşabiliyor."
+},
+{
+"baslik": "c758",
+"tur": "metin",
+"metin": "Ders: Dijital sağlık.",
+"anlatim": "Ders: Dijital sağlık."
+},
+{
+"baslik": "c759",
+"tur": "metin",
+"metin": "Bu ders, C1 seviyesi, otuz beşinci ders.",
+"anlatim": "Bu ders, C1 seviyesi, otuz beşinci ders."
+},
+{
+"baslik": "c760",
+"tur": "metin",
+"metin": "Konu: Bilinç, ahlaki sorumluluk ve düşünce deneyleri.",
+"anlatim": "Konu: Bilinç, ahlaki sorumluluk ve düşünce deneyleri."
+},
+{
+"baslik": "c761",
+"tur": "metin",
+"metin": "IELTS okuma metinlerinde zaman zaman çıkan zorlu bir konu.",
+"anlatim": "IELTS okuma metinlerinde zaman zaman çıkan zorlu bir konu."
+},
+{
+"baslik": "c762",
+"tur": "metin",
+"metin": "Türkçesi şöyle: bilinç.",
+"anlatim": "Türkçesi şöyle: bilinç."
+},
+{
+"baslik": "c763",
+"tur": "metin",
+"metin": "Bilim insanları hâlâ bilinci açıklayamıyor.",
+"anlatim": "Bilim insanları hâlâ bilinci açıklayamıyor."
+},
+{
+"baslik": "c764",
+"tur": "metin",
+"metin": "Türkçesi şöyle: zihin-beden sorunu.",
+"anlatim": "Türkçesi şöyle: zihin-beden sorunu."
+},
+{
+"baslik": "c765",
+"tur": "metin",
+"metin": "Descartes zihin-beden sorununu tartıştı.",
+"anlatim": "Descartes zihin-beden sorununu tartıştı."
+},
+{
+"baslik": "c766",
+"tur": "metin",
+"metin": "Türkçesi şöyle: düşünce deneyi.",
+"anlatim": "Türkçesi şöyle: düşünce deneyi."
+},
+{
+"baslik": "c767",
+"tur": "metin",
+"metin": "Filozoflar düşünce deneyleri kullanır.",
+"anlatim": "Filozoflar düşünce deneyleri kullanır."
+},
+{
+"baslik": "c768",
+"tur": "metin",
+"metin": "Türkçesi şöyle: paradoks, çelişki.",
+"anlatim": "Türkçesi şöyle: paradoks, çelişki."
+},
+{
+"baslik": "c769",
+"tur": "metin",
+"metin": "Bu ünlü bir paradoks.",
+"anlatim": "Bu ünlü bir paradoks."
+},
+{
+"baslik": "c770",
+"tur": "metin",
+"metin": "Türkçesi şöyle: tramvay ikilemi.",
+"anlatim": "Türkçesi şöyle: tramvay ikilemi."
+},
+{
+"baslik": "c771",
+"tur": "metin",
+"metin": "Tramvay ikilemi ahlaki sezgilerimizi sınar.",
+"anlatim": "Tramvay ikilemi ahlaki sezgilerimizi sınar."
+},
+{
+"baslik": "c772",
+"tur": "metin",
+"metin": "Türkçesi şöyle: ahlaki sorumluluk.",
+"anlatim": "Türkçesi şöyle: ahlaki sorumluluk."
+},
+{
+"baslik": "c773",
+"tur": "metin",
+"metin": "Çocukların sınırlı ahlaki sorumluluğu vardır.",
+"anlatim": "Çocukların sınırlı ahlaki sorumluluğu vardır."
+},
+{
+"baslik": "c774",
+"tur": "metin",
+"metin": "Türkçesi şöyle: ahlaki talih.",
+"anlatim": "Türkçesi şöyle: ahlaki talih."
+},
+{
+"baslik": "c775",
+"tur": "metin",
+"metin": "Ahlaki talih, şansın yargılarımızı nasıl etkilediğini gösterir.",
+"anlatim": "Ahlaki talih, şansın yargılarımızı nasıl etkilediğini gösterir."
+},
+{
+"baslik": "c776",
+"tur": "metin",
+"metin": "Türkçesi şöyle: deneycilik.",
+"anlatim": "Türkçesi şöyle: deneycilik."
+},
+{
+"baslik": "c777",
+"tur": "metin",
+"metin": "Deneycilik bilginin deneyimden geldiğini söyler.",
+"anlatim": "Deneycilik bilginin deneyimden geldiğini söyler."
+},
+{
+"baslik": "c778",
+"tur": "metin",
+"metin": "Türkçesi şöyle: akılcılık.",
+"anlatim": "Türkçesi şöyle: akılcılık."
+},
+{
+"baslik": "c779",
+"tur": "metin",
+"metin": "Akılcılık aklı ön plana çıkarır.",
+"anlatim": "Akılcılık aklı ön plana çıkarır."
+},
+{
+"baslik": "c780",
+"tur": "metin",
+"metin": "Türkçesi şöyle: varoluşçuluk.",
+"anlatim": "Türkçesi şöyle: varoluşçuluk."
+},
+{
+"baslik": "c781",
+"tur": "metin",
+"metin": "Sartre varoluşçulukla ilişkilendirilir.",
+"anlatim": "Sartre varoluşçulukla ilişkilendirilir."
+},
+{
+"baslik": "c782",
+"tur": "metin",
+"metin": "Türkçesi şöyle: hiççilik, nihilizm.",
+"anlatim": "Türkçesi şöyle: hiççilik, nihilizm."
+},
+{
+"baslik": "c783",
+"tur": "metin",
+"metin": "Nihilizm hayatın bir anlamı olduğunu reddeder.",
+"anlatim": "Nihilizm hayatın bir anlamı olduğunu reddeder."
+},
+{
+"baslik": "c784",
+"tur": "metin",
+"metin": "Türkçesi şöyle: tekbencilik.",
+"anlatim": "Türkçesi şöyle: tekbencilik."
+},
+{
+"baslik": "c785",
+"tur": "metin",
+"metin": "Tekbencilik yalnızca kendi zihnimizin kesin olduğunu söyler.",
+"anlatim": "Tekbencilik yalnızca kendi zihnimizin kesin olduğunu söyler."
+},
+{
+"baslik": "c786",
+"tur": "metin",
+"metin": "düşünüyorum, öyleyse varım.",
+"anlatim": "düşünüyorum, öyleyse varım."
+},
+{
+"baslik": "c787",
+"tur": "metin",
+"metin": "gözü kapalı güven.",
+"anlatim": "gözü kapalı güven."
+},
+{
+"baslik": "c788",
+"tur": "metin",
+"metin": "Türkçesi şöyle: hayatın anlamı.",
+"anlatim": "Türkçesi şöyle: hayatın anlamı."
+},
+{
+"baslik": "c789",
+"tur": "metin",
+"metin": "Türkçesi şöyle: düşündürücü şey.",
+"anlatim": "Türkçesi şöyle: düşündürücü şey."
+},
+{
+"baslik": "c790",
+"tur": "metin",
+"metin": "Şimdi felsefe üzerine bir radyo tartışmasından kısa bir bölüm dinleyeceksiniz.",
+"anlatim": "Şimdi felsefe üzerine bir radyo tartışmasından kısa bir bölüm dinleyeceksiniz."
+},
+{
+"baslik": "c791",
+"tur": "metin",
+"metin": "Deneyciliğe göre bütün insan bilgisi nihayetinde deneyim ve gözlemden gelir.",
+"anlatim": "Deneyciliğe göre bütün insan bilgisi nihayetinde deneyim ve gözlemden gelir."
+},
+{
+"baslik": "c792",
+"tur": "metin",
+"metin": "Ders: Zihin ve ahlak felsefesi.",
+"anlatim": "Ders: Zihin ve ahlak felsefesi."
+},
+{
+"baslik": "c793",
+"tur": "metin",
+"metin": "Bu ders, IELTS ve YDS akademik kelime dizisi, otuz altıncı ders.",
+"anlatim": "Bu ders, IELTS ve YDS akademik kelime dizisi, otuz altıncı ders."
+},
+{
+"baslik": "c794",
+"tur": "metin",
+"metin": "Konu: Uzman, yetişkin, kimyasal ve görünür gibi akademik metinlerde sık geçen kelimeler.",
+"anlatim": "Konu: Uzman, yetişkin, kimyasal ve görünür gibi akademik metinlerde sık geçen kelimeler."
+},
+{
+"baslik": "c795",
+"tur": "metin",
+"metin": "Türkçesi şöyle: farkında.",
+"anlatim": "Türkçesi şöyle: farkında."
+},
+{
+"baslik": "c796",
+"tur": "metin",
+"metin": "maruz bırakmak; ifşa etmek.",
+"anlatim": "maruz bırakmak; ifşa etmek."
+},
+{
+"baslik": "c797",
+"tur": "metin",
+"metin": "Bitkiyi doğrudan güneşe maruz bırakmayın.",
+"anlatim": "Bitkiyi doğrudan güneşe maruz bırakmayın."
+},
+{
+"baslik": "c798",
+"tur": "metin",
+"metin": "Türkçesi şöyle: yetenekli, muktedir.",
+"anlatim": "Türkçesi şöyle: yetenekli, muktedir."
+},
+{
+"baslik": "c799",
+"tur": "metin",
+"metin": "Bölümü yönetebilecek yetenekte.",
+"anlatim": "Bölümü yönetebilecek yetenekte."
+},
+{
+"baslik": "c800",
+"tur": "metin",
+"metin": "Uzmanlar nedeni konusunda anlaşamıyor.",
+"anlatim": "Uzmanlar nedeni konusunda anlaşamıyor."
+},
+{
+"baslik": "c801",
+"tur": "metin",
+"metin": "Yetişkin biletleri on sterlin.",
+"anlatim": "Yetişkin biletleri on sterlin."
+},
+{
+"baslik": "c802",
+"tur": "metin",
+"metin": "Türkçesi şöyle: kimyasal.",
+"anlatim": "Türkçesi şöyle: kimyasal."
+},
+{
+"baslik": "c803",
+"tur": "metin",
+"metin": "Fabrika tehlikeli kimyasallar kullanıyor.",
+"anlatim": "Fabrika tehlikeli kimyasallar kullanıyor."
+},
+{
+"baslik": "c804",
+"tur": "metin",
+"metin": "Türkçesi şöyle: görünür.",
+"anlatim": "Türkçesi şöyle: görünür."
+},
+{
+"baslik": "c805",
+"tur": "metin",
+"metin": "Dağ buradan görünüyor.",
+"anlatim": "Dağ buradan görünüyor."
+},
+{
+"baslik": "c806",
+"tur": "metin",
+"metin": "nihai, en son.",
+"anlatim": "nihai, en son."
+},
+{
+"baslik": "c807",
+"tur": "metin",
+"metin": "Nihai hedefimiz atığı azaltmak.",
+"anlatim": "Nihai hedefimiz atığı azaltmak."
+},
+{
+"baslik": "c808",
+"tur": "metin",
+"metin": "Türkçesi şöyle: aracılığıyla; üzerinden.",
+"anlatim": "Türkçesi şöyle: aracılığıyla; üzerinden."
+},
+{
+"baslik": "c809",
+"tur": "metin",
+"metin": "Tokyo'ya Dubai üzerinden uçtuk.",
+"anlatim": "Tokyo'ya Dubai üzerinden uçtuk."
+},
+{
+"baslik": "c810",
+"tur": "metin",
+"metin": "Biraz bantla tuttur.",
+"anlatim": "Biraz bantla tuttur."
+},
+{
+"baslik": "c811",
+"tur": "metin",
+"metin": "yönetmek, idare etmek.",
+"anlatim": "yönetmek, idare etmek."
+},
+{
+"baslik": "c812",
+"tur": "metin",
+"metin": "Fon banka tarafından yönetiliyor.",
+"anlatim": "Fon banka tarafından yönetiliyor."
+},
+{
+"baslik": "c813",
+"tur": "metin",
+"metin": "Lütfen özgeçmişinizi forma ekleyin.",
+"anlatim": "Lütfen özgeçmişinizi forma ekleyin."
+},
+{
+"baslik": "c814",
+"tur": "metin",
+"metin": "in farkında olmak.",
+"anlatim": "in farkında olmak."
+},
+{
+"baslik": "c815",
+"tur": "metin",
+"metin": "e maruz kalmak.",
+"anlatim": "e maruz kalmak."
+},
+{
+"baslik": "c816",
+"tur": "metin",
+"metin": "Türkçesi şöyle: nihai hedef.",
+"anlatim": "Türkçesi şöyle: nihai hedef."
+},
+{
+"baslik": "c817",
+"tur": "metin",
+"metin": "çıplak gözle görülebilir.",
+"anlatim": "çıplak gözle görülebilir."
+},
+{
+"baslik": "c818",
+"tur": "metin",
+"metin": "Konu: plastikler ve sağlık.",
+"anlatim": "Konu: plastikler ve sağlık."
+},
+{
+"baslik": "c819",
+"tur": "metin",
+"metin": "Düzenli olarak yüksek sese maruz kalan işçiler kulak koruyucu takmalı.",
+"anlatim": "Düzenli olarak yüksek sese maruz kalan işçiler kulak koruyucu takmalı."
+},
+{
+"baslik": "c820",
+"tur": "metin",
+"metin": "Ders: Akademik kelimeler 36: uzmanlar ve görünürlük.",
+"anlatim": "Ders: Akademik kelimeler 36: uzmanlar ve görünürlük."
+},
+{
+"baslik": "c821",
+"tur": "metin",
+"metin": "Bu ders, YDS özel dizisi, otuz altıncı ders.",
+"anlatim": "Bu ders, YDS özel dizisi, otuz altıncı ders."
+},
+{
+"baslik": "c822",
+"tur": "metin",
+"metin": "Konu: Yazılışı ya da sesi birbirine benzeyen kelime çiftleri, ikinci bölüm.",
+"anlatim": "Konu: Yazılışı ya da sesi birbirine benzeyen kelime çiftleri, ikinci bölüm."
+},
+{
+"baslik": "c823",
+"tur": "metin",
+"metin": "YDS'de tuzak seçenek olarak sık kullanılır.",
+"anlatim": "YDS'de tuzak seçenek olarak sık kullanılır."
+},
+{
+"baslik": "c824",
+"tur": "metin",
+"metin": "Önce fiil ve isim çiftleri.",
+"anlatim": "Önce fiil ve isim çiftleri."
+},
+{
+"baslik": "c825",
+"tur": "metin",
+"metin": "Türkçesi şöyle: etkilemek; etki.",
+"anlatim": "Türkçesi şöyle: etkilemek; etki."
+},
+{
+"baslik": "c826",
+"tur": "metin",
+"metin": "Birincisi genellikle fiil, ikincisi genellikle isimdir.",
+"anlatim": "Birincisi genellikle fiil, ikincisi genellikle isimdir."
+},
+{
+"baslik": "c827",
+"tur": "metin",
+"metin": "Yeni yasa herkesi etkileyecek.",
+"anlatim": "Yeni yasa herkesi etkileyecek."
+},
+{
+"baslik": "c828",
+"tur": "metin",
+"metin": "Türkçesi şöyle: tamamlamak; iltifat.",
+"anlatim": "Türkçesi şöyle: tamamlamak; iltifat."
+},
+{
+"baslik": "c829",
+"tur": "metin",
+"metin": "Birincisi tamamlamak, ikincisi iltifat etmek ya da iltifat demektir.",
+"anlatim": "Birincisi tamamlamak, ikincisi iltifat etmek ya da iltifat demektir."
+},
+{
+"baslik": "c830",
+"tur": "metin",
+"metin": "Bana iltifat etti.",
+"anlatim": "Bana iltifat etti."
+},
+{
+"baslik": "c831",
+"tur": "metin",
+"metin": "sağlamak, garanti etmek; sigortalamak.",
+"anlatim": "sağlamak, garanti etmek; sigortalamak."
+},
+{
+"baslik": "c832",
+"tur": "metin",
+"metin": "Birincisi bir şeyin olmasını garantilemek, ikincisi sigorta yaptırmaktır.",
+"anlatim": "Birincisi bir şeyin olmasını garantilemek, ikincisi sigorta yaptırmaktır."
+},
+{
+"baslik": "c833",
+"tur": "metin",
+"metin": "Lütfen kapının kilitli olduğundan emin olun.",
+"anlatim": "Lütfen kapının kilitli olduğundan emin olun."
+},
+{
+"baslik": "c834",
+"tur": "metin",
+"metin": "konsey, meclis; danışmanlık, tavsiye.",
+"anlatim": "konsey, meclis; danışmanlık, tavsiye."
+},
+{
+"baslik": "c835",
+"tur": "metin",
+"metin": "Birincisi bir kurul, ikincisi tavsiye ya da avukat anlamına gelir.",
+"anlatim": "Birincisi bir kurul, ikincisi tavsiye ya da avukat anlamına gelir."
+},
+{
+"baslik": "c836",
+"tur": "metin",
+"metin": "Belediye meclisi planı onayladı.",
+"anlatim": "Belediye meclisi planı onayladı."
+},
+{
+"baslik": "c837",
+"tur": "metin",
+"metin": "Şimdi yazılışı çok benzeyen çiftler.",
+"anlatim": "Şimdi yazılışı çok benzeyen çiftler."
+},
+{
+"baslik": "c838",
+"tur": "metin",
+"metin": "hareketsiz, sabit; kırtasiye.",
+"anlatim": "hareketsiz, sabit; kırtasiye."
+},
+{
+"baslik": "c839",
+"tur": "metin",
+"metin": "Birincisi duran, ikincisi kâğıt ve kalem gibi kırtasiye malzemesidir.",
+"anlatim": "Birincisi duran, ikincisi kâğıt ve kalem gibi kırtasiye malzemesidir."
+},
+{
+"baslik": "c840",
+"tur": "metin",
+"metin": "Otobüs çarptığında araba duruyordu.",
+"anlatim": "Otobüs çarptığında araba duruyordu."
+},
+{
+"baslik": "c841",
+"tur": "metin",
+"metin": "Türkçesi şöyle: kaybetmek; gevşek.",
+"anlatim": "Türkçesi şöyle: kaybetmek; gevşek."
+},
+{
+"baslik": "c842",
+"tur": "metin",
+"metin": "Birincisi fiil, ikincisi sıfattır.",
+"anlatim": "Birincisi fiil, ikincisi sıfattır."
+},
+{
+"baslik": "c843",
+"tur": "metin",
+"metin": "Bu vida gevşek.",
+"anlatim": "Bu vida gevşek."
+},
+{
+"baslik": "c844",
+"tur": "metin",
+"metin": "önce gelmek; devam etmek, ilerlemek.",
+"anlatim": "önce gelmek; devam etmek, ilerlemek."
+},
+{
+"baslik": "c845",
+"tur": "metin",
+"metin": "Birincisi bir şeyden önce olmak, ikincisi ilerlemek ya da devam etmektir.",
+"anlatim": "Birincisi bir şeyden önce olmak, ikincisi ilerlemek ya da devam etmektir."
+},
+{
+"baslik": "c846",
+"tur": "metin",
+"metin": "Lütfen beş numaralı kapıya ilerleyin.",
+"anlatim": "Lütfen beş numaralı kapıya ilerleyin."
+},
+{
+"baslik": "c847",
+"tur": "metin",
+"metin": "reçete etmek, öngörmek; yasaklamak.",
+"anlatim": "reçete etmek, öngörmek; yasaklamak."
+},
+{
+"baslik": "c848",
+"tur": "metin",
+"metin": "Birincisi doktorun ilaç yazması, ikincisi resmî olarak yasaklamaktır.",
+"anlatim": "Birincisi doktorun ilaç yazması, ikincisi resmî olarak yasaklamaktır."
+},
+{
+"baslik": "c849",
+"tur": "metin",
+"metin": "Doktor antibiyotik yazdı.",
+"anlatim": "Doktor antibiyotik yazdı."
+},
+{
+"baslik": "c850",
+"tur": "metin",
+"metin": "Son grup: sıfat, zarf ve göç fiilleri.",
+"anlatim": "Son grup: sıfat, zarf ve göç fiilleri."
+},
+{
+"baslik": "c851",
+"tur": "metin",
+"metin": "inanılır; takdire değer.",
+"anlatim": "inanılır; takdire değer."
+},
+{
+"baslik": "c852",
+"tur": "metin",
+"metin": "Birincisi güvenilir ve inandırıcı, ikincisi övgüye değer demektir.",
+"anlatim": "Birincisi güvenilir ve inandırıcı, ikincisi övgüye değer demektir."
+},
+{
+"baslik": "c853",
+"tur": "metin",
+"metin": "Tanık inandırıcı değildi.",
+"anlatim": "Tanık inandırıcı değildi."
+},
+{
+"baslik": "c854",
+"tur": "metin",
+"metin": "Türkçesi şöyle: sırasıyla; saygıyla.",
+"anlatim": "Türkçesi şöyle: sırasıyla; saygıyla."
+},
+{
+"baslik": "c855",
+"tur": "metin",
+"metin": "Birincisi sırasıyla, ikincisi saygılı bir biçimde demektir.",
+"anlatim": "Birincisi sırasıyla, ikincisi saygılı bir biçimde demektir."
+},
+{
+"baslik": "c856",
+"tur": "metin",
+"metin": "Ali ve Ayşe sırasıyla yirmi ve yirmi iki yaşında.",
+"anlatim": "Ali ve Ayşe sırasıyla yirmi ve yirmi iki yaşında."
+},
+{
+"baslik": "c857",
+"tur": "metin",
+"metin": "ağzı sıkı, ölçülü; ayrı, kesikli.",
+"anlatim": "ağzı sıkı, ölçülü; ayrı, kesikli."
+},
+{
+"baslik": "c858",
+"tur": "metin",
+"metin": "Birincisi sır tutan, ikincisi birbirinden ayrı parçalardan oluşan demektir.",
+"anlatim": "Birincisi sır tutan, ikincisi birbirinden ayrı parçalardan oluşan demektir."
+},
+{
+"baslik": "c859",
+"tur": "metin",
+"metin": "Lütfen bu konuda ağzını sıkı tut.",
+"anlatim": "Lütfen bu konuda ağzını sıkı tut."
+},
+{
+"baslik": "c860",
+"tur": "metin",
+"metin": "göç etmek, ülkeden çıkmak; ülkeye göç etmek.",
+"anlatim": "göç etmek, ülkeden çıkmak; ülkeye göç etmek."
+},
+{
+"baslik": "c861",
+"tur": "metin",
+"metin": "Birincisi kendi ülkesinden ayrılmak, ikincisi yeni bir ülkeye gelmektir.",
+"anlatim": "Birincisi kendi ülkesinden ayrılmak, ikincisi yeni bir ülkeye gelmektir."
+},
+{
+"baslik": "c862",
+"tur": "metin",
+"metin": "Anne babası 1970'lerde Türkiye'den göç etti.",
+"anlatim": "Anne babası 1970'lerde Türkiye'den göç etti."
+},
+{
+"baslik": "c863",
+"tur": "metin",
+"metin": "Şimdi bir şirket yöneticisinin çalışanlara gönderdiği e-postadan kısa bir bölüm dinleyeceksiniz.",
+"anlatim": "Şimdi bir şirket yöneticisinin çalışanlara gönderdiği e-postadan kısa bir bölüm dinleyeceksiniz."
+},
+{
+"baslik": "c864",
+"tur": "metin",
+"metin": "İpucu: önce boşluğa hangi tür kelimenin geldiğini bulun: fiil mi, isim mi, sıfat mı?",
+"anlatim": "İpucu: önce boşluğa hangi tür kelimenin geldiğini bulun: fiil mi, isim mi, sıfat mı?"
+},
+{
+"baslik": "c865",
+"tur": "metin",
+"metin": "Çiftlerin çoğu bu yolla ayrılır.",
+"anlatim": "Çiftlerin çoğu bu yolla ayrılır."
+},
+{
+"baslik": "c866",
+"tur": "metin",
+"metin": "Uykusuzluk konsantre olma yeteneğinizi ciddi şekilde etkileyebilir.",
+"anlatim": "Uykusuzluk konsantre olma yeteneğinizi ciddi şekilde etkileyebilir."
+},
+{
+"baslik": "c867",
+"tur": "metin",
+"metin": "Boşluğa fiil gerekiyor.",
+"anlatim": "Boşluğa fiil gerekiyor."
+},
+{
+"baslik": "c868",
+"tur": "metin",
+"metin": "Avukat müvekkiline dikkatli ilerlemesini tavsiye etti.",
+"anlatim": "Avukat müvekkiline dikkatli ilerlemesini tavsiye etti."
+},
+{
+"baslik": "c869",
+"tur": "metin",
+"metin": "Bilim insanının iddiaları kanıtı olmadığı için inandırıcı bulunmadı.",
+"anlatim": "Bilim insanının iddiaları kanıtı olmadığı için inandırıcı bulunmadı."
+},
+{
+"baslik": "c870",
+"tur": "metin",
+"metin": "Pek çok genç doktor Avrupa'da çalışmak için ülkelerinden göç ediyor.",
+"anlatim": "Pek çok genç doktor Avrupa'da çalışmak için ülkelerinden göç ediyor."
+},
+{
+"baslik": "c871",
+"tur": "metin",
+"metin": "Ülkeden çıkış anlatılıyor.",
+"anlatim": "Ülkeden çıkış anlatılıyor."
+},
+{
+"baslik": "c872",
+"tur": "metin",
+"metin": "Ders: Sık karıştırılan kelimeler 2.",
+"anlatim": "Ders: Sık karıştırılan kelimeler 2."
+},
+{
+"baslik": "c873",
+"tur": "metin",
+"metin": "Bu ders, kıdemli iş analisti dizisi, otuz altıncı ders.",
+"anlatim": "Bu ders, kıdemli iş analisti dizisi, otuz altıncı ders."
+},
+{
+"baslik": "c874",
+"tur": "metin",
+"metin": "Konu: Kişisel verilerin korunması mevzuatı ve iş analistinin rolü: veri sorumlusu, işleyen, saklama süresi ve anonimleştirme.",
+"anlatim": "Konu: Kişisel verilerin korunması mevzuatı ve iş analistinin rolü: veri sorumlusu, işleyen, saklama süresi ve anonimleştirme."
+},
+{
+"baslik": "c875",
+"tur": "metin",
+"metin": "Türkçesi şöyle: kişisel veri.",
+"anlatim": "Türkçesi şöyle: kişisel veri."
+},
+{
+"baslik": "c876",
+"tur": "metin",
+"metin": "Adlar ve telefon numaraları kişisel veridir.",
+"anlatim": "Adlar ve telefon numaraları kişisel veridir."
+},
+{
+"baslik": "c877",
+"tur": "metin",
+"metin": "ilgili kişi, veri sahibi.",
+"anlatim": "ilgili kişi, veri sahibi."
+},
+{
+"baslik": "c878",
+"tur": "metin",
+"metin": "Veri sahibi verilerini görmek isteyebilir.",
+"anlatim": "Veri sahibi verilerini görmek isteyebilir."
+},
+{
+"baslik": "c879",
+"tur": "metin",
+"metin": "Banka veri sorumlusudur.",
+"anlatim": "Banka veri sorumlusudur."
+},
+{
+"baslik": "c880",
+"tur": "metin",
+"metin": "Türkçesi şöyle: veri işleyen.",
+"anlatim": "Türkçesi şöyle: veri işleyen."
+},
+{
+"baslik": "c881",
+"tur": "metin",
+"metin": "Çağrı merkezi veri işleyen olarak çalışıyor.",
+"anlatim": "Çağrı merkezi veri işleyen olarak çalışıyor."
+},
+{
+"baslik": "c882",
+"tur": "metin",
+"metin": "Türkçesi şöyle: hukuki dayanak.",
+"anlatim": "Türkçesi şöyle: hukuki dayanak."
+},
+{
+"baslik": "c883",
+"tur": "metin",
+"metin": "Veriyi işlemek için hukuki bir dayanağa ihtiyacımız var.",
+"anlatim": "Veriyi işlemek için hukuki bir dayanağa ihtiyacımız var."
+},
+{
+"baslik": "c884",
+"tur": "metin",
+"metin": "Türkçesi şöyle: aydınlatma metni.",
+"anlatim": "Türkçesi şöyle: aydınlatma metni."
+},
+{
+"baslik": "c885",
+"tur": "metin",
+"metin": "Müşteriler aydınlatma metnini görmeli.",
+"anlatim": "Müşteriler aydınlatma metnini görmeli."
+},
+{
+"baslik": "c886",
+"tur": "metin",
+"metin": "veri en aza indirme.",
+"anlatim": "veri en aza indirme."
+},
+{
+"baslik": "c887",
+"tur": "metin",
+"metin": "Veri en aza indirme yalnızca gerekeni toplamak demektir.",
+"anlatim": "Veri en aza indirme yalnızca gerekeni toplamak demektir."
+},
+{
+"baslik": "c888",
+"tur": "metin",
+"metin": "Türkçesi şöyle: saklama süresi.",
+"anlatim": "Türkçesi şöyle: saklama süresi."
+},
+{
+"baslik": "c889",
+"tur": "metin",
+"metin": "Saklama süresi on yıl.",
+"anlatim": "Saklama süresi on yıl."
+},
+{
+"baslik": "c890",
+"tur": "metin",
+"metin": "Türkçesi şöyle: unutulma hakkı.",
+"anlatim": "Türkçesi şöyle: unutulma hakkı."
+},
+{
+"baslik": "c891",
+"tur": "metin",
+"metin": "Müşterilerin unutulma hakkı vardır.",
+"anlatim": "Müşterilerin unutulma hakkı vardır."
+},
+{
+"baslik": "c892",
+"tur": "metin",
+"metin": "veri sahibi bilgi talebi.",
+"anlatim": "veri sahibi bilgi talebi."
+},
+{
+"baslik": "c893",
+"tur": "metin",
+"metin": "Bir veri sahibi bilgi talebi aldık.",
+"anlatim": "Bir veri sahibi bilgi talebi aldık."
+},
+{
+"baslik": "c894",
+"tur": "metin",
+"metin": "Türkçesi şöyle: anonimleştirme.",
+"anlatim": "Türkçesi şöyle: anonimleştirme."
+},
+{
+"baslik": "c895",
+"tur": "metin",
+"metin": "Anonimleştirme bütün kişisel ayrıntıları kaldırır.",
+"anlatim": "Anonimleştirme bütün kişisel ayrıntıları kaldırır."
+},
+{
+"baslik": "c896",
+"tur": "metin",
+"metin": "Türkçesi şöyle: takma adlandırma.",
+"anlatim": "Türkçesi şöyle: takma adlandırma."
+},
+{
+"baslik": "c897",
+"tur": "metin",
+"metin": "Takma adlandırma isimleri kodlarla değiştirir.",
+"anlatim": "Takma adlandırma isimleri kodlarla değiştirir."
+},
+{
+"baslik": "c898",
+"tur": "metin",
+"metin": "tasarımdan itibaren gizlilik.",
+"anlatim": "tasarımdan itibaren gizlilik."
+},
+{
+"baslik": "c899",
+"tur": "metin",
+"metin": "bilmesi gereken kadar.",
+"anlatim": "bilmesi gereken kadar."
+},
+{
+"baslik": "c900",
+"tur": "metin",
+"metin": "Türkçesi şöyle: yalnızca gerekenlere.",
+"anlatim": "Türkçesi şöyle: yalnızca gerekenlere."
+},
+{
+"baslik": "c901",
+"tur": "metin",
+"metin": "e varan para cezası.",
+"anlatim": "e varan para cezası."
+},
+{
+"baslik": "c902",
+"tur": "metin",
+"metin": "Şimdi bir finans şirketinde yeni bir müşteri uygulaması için yapılan veri koruma toplantısını dinleyeceksiniz.",
+"anlatim": "Şimdi bir finans şirketinde yeni bir müşteri uygulaması için yapılan veri koruma toplantısını dinleyeceksiniz."
+},
+{
+"baslik": "c903",
+"tur": "metin",
+"metin": "Pazarlama ekibi uygulamanın müşterilerden çok daha fazla veri toplamasını istiyor.",
+"anlatim": "Pazarlama ekibi uygulamanın müşterilerden çok daha fazla veri toplamasını istiyor."
+},
+{
+"baslik": "c904",
+"tur": "metin",
+"metin": "Veri en aza indirme ilkesini açıklayın ve bir alternatif önerin.",
+"anlatim": "Veri en aza indirme ilkesini açıklayın ve bir alternatif önerin."
+},
+{
+"baslik": "c905",
+"tur": "metin",
+"metin": "Ders: İş analizi 36: Kişisel verilerin korunması.",
+"anlatim": "Ders: İş analizi 36: Kişisel verilerin korunması."
+},
+{
+"baslik": "c906",
+"tur": "metin",
+"metin": "Bu ders, B1 seviyesi, otuz altıncı ders.",
+"anlatim": "Bu ders, B1 seviyesi, otuz altıncı ders."
+},
+{
+"baslik": "c907",
+"tur": "metin",
+"metin": "Konu: Kütüphane üyeliği, kitap ödünç alma ve çalışma alanları.",
+"anlatim": "Konu: Kütüphane üyeliği, kitap ödünç alma ve çalışma alanları."
+},
+{
+"baslik": "c908",
+"tur": "metin",
+"metin": "Türkçesi şöyle: kütüphane kartı.",
+"anlatim": "Türkçesi şöyle: kütüphane kartı."
+},
+{
+"baslik": "c909",
+"tur": "metin",
+"metin": "Kitap ödünç almak için kütüphane kartına ihtiyacınız var.",
+"anlatim": "Kitap ödünç almak için kütüphane kartına ihtiyacınız var."
+},
+{
+"baslik": "c910",
+"tur": "metin",
+"metin": "Türkçesi şöyle: kütüphaneci.",
+"anlatim": "Türkçesi şöyle: kütüphaneci."
+},
+{
+"baslik": "c911",
+"tur": "metin",
+"metin": "Kütüphaneci kitabı bulmama yardım etti.",
+"anlatim": "Kütüphaneci kitabı bulmama yardım etti."
+},
+{
+"baslik": "c912",
+"tur": "metin",
+"metin": "Türkçesi şöyle: iade tarihi.",
+"anlatim": "Türkçesi şöyle: iade tarihi."
+},
+{
+"baslik": "c913",
+"tur": "metin",
+"metin": "İade tarihi içine damgalanmış.",
+"anlatim": "İade tarihi içine damgalanmış."
+},
+{
+"baslik": "c914",
+"tur": "metin",
+"metin": "iade edilmesi gereken.",
+"anlatim": "iade edilmesi gereken."
+},
+{
+"baslik": "c915",
+"tur": "metin",
+"metin": "Kitapların pazartesi iade edilmesi gerekiyor.",
+"anlatim": "Kitapların pazartesi iade edilmesi gerekiyor."
+},
+{
+"baslik": "c916",
+"tur": "metin",
+"metin": "Türkçesi şöyle: süresini uzatmak.",
+"anlatim": "Türkçesi şöyle: süresini uzatmak."
+},
+{
+"baslik": "c917",
+"tur": "metin",
+"metin": "Bu kitabın süresini internetten uzatabilir miyim?",
+"anlatim": "Bu kitabın süresini internetten uzatabilir miyim?"
+},
+{
+"baslik": "c918",
+"tur": "metin",
+"metin": "Türkçesi şöyle: gecikme ücreti.",
+"anlatim": "Türkçesi şöyle: gecikme ücreti."
+},
+{
+"baslik": "c919",
+"tur": "metin",
+"metin": "Küçük bir gecikme ücreti var.",
+"anlatim": "Küçük bir gecikme ücreti var."
+},
+{
+"baslik": "c920",
+"tur": "metin",
+"metin": "Türkçesi şöyle: kitap ayırtmak.",
+"anlatim": "Türkçesi şöyle: kitap ayırtmak."
+},
+{
+"baslik": "c921",
+"tur": "metin",
+"metin": "Bir kitap ayırtmak istiyorum.",
+"anlatim": "Bir kitap ayırtmak istiyorum."
+},
+{
+"baslik": "c922",
+"tur": "metin",
+"metin": "kütüphaneler arası ödünç.",
+"anlatim": "kütüphaneler arası ödünç."
+},
+{
+"baslik": "c923",
+"tur": "metin",
+"metin": "Kütüphaneler arası ödünçle sipariş edebiliriz.",
+"anlatim": "Kütüphaneler arası ödünçle sipariş edebiliriz."
+},
+{
+"baslik": "c924",
+"tur": "metin",
+"metin": "başvuru kaynakları bölümü.",
+"anlatim": "başvuru kaynakları bölümü."
+},
+{
+"baslik": "c925",
+"tur": "metin",
+"metin": "Sözlükler başvuru kaynakları bölümünde.",
+"anlatim": "Sözlükler başvuru kaynakları bölümünde."
+},
+{
+"baslik": "c926",
+"tur": "metin",
+"metin": "Türkçesi şöyle: sessiz alan.",
+"anlatim": "Türkçesi şöyle: sessiz alan."
+},
+{
+"baslik": "c927",
+"tur": "metin",
+"metin": "Sessiz alanda telefon kullanılmaz.",
+"anlatim": "Sessiz alanda telefon kullanılmaz."
+},
+{
+"baslik": "c928",
+"tur": "metin",
+"metin": "Türkçesi şöyle: çalışma odası.",
+"anlatim": "Türkçesi şöyle: çalışma odası."
+},
+{
+"baslik": "c929",
+"tur": "metin",
+"metin": "Gruplar için çalışma odası ayırtabilirsiniz.",
+"anlatim": "Gruplar için çalışma odası ayırtabilirsiniz."
+},
+{
+"baslik": "c930",
+"tur": "metin",
+"metin": "Türkçesi şöyle: fotokopi makinesi.",
+"anlatim": "Türkçesi şöyle: fotokopi makinesi."
+},
+{
+"baslik": "c931",
+"tur": "metin",
+"metin": "Fotokopi makinesi birinci katta.",
+"anlatim": "Fotokopi makinesi birinci katta."
+},
+{
+"baslik": "c932",
+"tur": "metin",
+"metin": "Kütüphaneye üye olmak istiyorum.",
+"anlatim": "Kütüphaneye üye olmak istiyorum."
+},
+{
+"baslik": "c933",
+"tur": "metin",
+"metin": "Kaç kitap ödünç alabilirim?",
+"anlatim": "Kaç kitap ödünç alabilirim?"
+},
+{
+"baslik": "c934",
+"tur": "metin",
+"metin": "Türkçesi şöyle: Mevcut mu?",
+"anlatim": "Türkçesi şöyle: Mevcut mu?"
+},
+{
+"baslik": "c935",
+"tur": "metin",
+"metin": "Türkçesi şöyle: Ödünç verilmiş.",
+"anlatim": "Türkçesi şöyle: Ödünç verilmiş."
+},
+{
+"baslik": "c936",
+"tur": "metin",
+"metin": "Bir öğrenci kütüphaneye üye oluyor.",
+"anlatim": "Bir öğrenci kütüphaneye üye oluyor."
+},
+{
+"baslik": "c937",
+"tur": "metin",
+"metin": "Kitabı üç haftada bitiremezseniz süresini internetten uzatabilirsiniz.",
+"anlatim": "Kitabı üç haftada bitiremezseniz süresini internetten uzatabilirsiniz."
+},
+{
+"baslik": "c938",
+"tur": "metin",
+"metin": "Türkçesi şöyle: Ders: Kütüphanede.",
+"anlatim": "Türkçesi şöyle: Ders: Kütüphanede."
+}
+]
+}
