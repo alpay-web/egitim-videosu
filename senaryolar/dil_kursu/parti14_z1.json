@@ -1,0 +1,165 @@
+{
+"baslik": "dil kursu parti 14 düzeltme",
+"telaffuz": {
+"A1": "a bir",
+"A2": "a iki",
+"B1": "be bir",
+"B2": "be iki",
+"C1": "ce bir",
+"IELTS": "ayelts",
+"YDS": "ye de se",
+"Green": "Grin",
+"Kate": "Keyt",
+"Scrum": "Skram",
+"podcast'inden": "podkestinden",
+"Mr Brown": "Mister Braun",
+"Jack": "Cek",
+"Tom'un": "Tomun"
+},
+"sahneler": [
+{
+"baslik": "c1",
+"tur": "metin",
+"metin": "trajedi, büyük felaket.",
+"anlatim": "trajedi, büyük felaket."
+},
+{
+"baslik": "c2",
+"tur": "metin",
+"metin": "Kaza korkunç bir felaketti.",
+"anlatim": "Kaza korkunç bir felaketti."
+},
+{
+"baslik": "c3",
+"tur": "metin",
+"metin": "Servetini emlaktan yaptı.",
+"anlatim": "Servetini emlaktan yaptı."
+},
+{
+"baslik": "c4",
+"tur": "metin",
+"metin": "Ani zenginleşme mutluluğu nasıl etkiliyor?",
+"anlatim": "Ani zenginleşme mutluluğu nasıl etkiliyor?"
+},
+{
+"baslik": "c5",
+"tur": "metin",
+"metin": "Büyükannenin bilgeliği nereden geliyordu?",
+"anlatim": "Büyükannenin bilgeliği nereden geliyordu?"
+},
+{
+"baslik": "c6",
+"tur": "metin",
+"metin": "Film bir anda başarı kazandı.",
+"anlatim": "Film bir anda başarı kazandı."
+},
+{
+"baslik": "c7",
+"tur": "metin",
+"metin": "Ev kırmızı tuğladan yapılmış.",
+"anlatim": "Ev kırmızı tuğladan yapılmış."
+},
+{
+"baslik": "c8",
+"tur": "metin",
+"metin": "Eldivenler lastikten yapılmış.",
+"anlatim": "Eldivenler lastikten yapılmış."
+},
+{
+"baslik": "c9",
+"tur": "metin",
+"metin": "Yarın yeni musluğu bir ustaya taktıracağız.",
+"anlatim": "Yarın yeni musluğu bir ustaya taktıracağız."
+},
+{
+"baslik": "c10",
+"tur": "metin",
+"metin": "Dün bir banka soygunu oldu.",
+"anlatim": "Dün bir banka soygunu oldu."
+},
+{
+"baslik": "c11",
+"tur": "metin",
+"metin": "Haber başlıklarında yardımcı fiil atılır, kısa bir kalıp kalır:",
+"anlatim": "Haber başlıklarında yardımcı fiil atılır, kısa bir kalıp kalır:"
+},
+{
+"baslik": "c12",
+"tur": "metin",
+"metin": "Şimdi bir haber bülteninden kısa bir bölüm dinleyeceksiniz.",
+"anlatim": "Şimdi bir haber bülteninden kısa bir bölüm dinleyeceksiniz."
+},
+{
+"baslik": "c13",
+"tur": "metin",
+"metin": "Portakal ce vitamini açısından zengindir.",
+"anlatim": "Portakal ce vitamini açısından zengindir."
+},
+{
+"baslik": "c14",
+"tur": "metin",
+"metin": "Türkçesi şöyle: sığ.",
+"anlatim": "Türkçesi şöyle: sığ."
+},
+{
+"baslik": "c15",
+"tur": "metin",
+"metin": "Amaç bildiren yapının daha resmî hâlleri şunlardır:",
+"anlatim": "Amaç bildiren yapının daha resmî hâlleri şunlardır:"
+},
+{
+"baslik": "c16",
+"tur": "metin",
+"metin": "Olumsuz amaç için olumsuzluk kelimesi fiilden önce gelir:",
+"anlatim": "Olumsuz amaç için olumsuzluk kelimesi fiilden önce gelir:"
+},
+{
+"baslik": "c17",
+"tur": "metin",
+"metin": "Beş gündem maddemiz var.",
+"anlatim": "Beş gündem maddemiz var."
+},
+{
+"baslik": "c18",
+"tur": "metin",
+"metin": "Uzlaşmayı beş parmak oylamasıyla kontrol edelim.",
+"anlatim": "Uzlaşmayı beş parmak oylamasıyla kontrol edelim."
+},
+{
+"baslik": "c19",
+"tur": "metin",
+"metin": "Türkçesi şöyle: koli, paket.",
+"anlatim": "Türkçesi şöyle: koli, paket."
+},
+{
+"baslik": "c20",
+"tur": "metin",
+"metin": "Tescilli bir yapıyı kolayca değiştiremezsiniz.",
+"anlatim": "Tescilli bir yapıyı kolayca değiştiremezsiniz."
+},
+{
+"baslik": "c21",
+"tur": "metin",
+"metin": "gri madde, beyin.",
+"anlatim": "gri madde, beyin."
+},
+{
+"baslik": "c22",
+"tur": "metin",
+"metin": "Bardaktan boşanırcasına yağıyor.",
+"anlatim": "Bardaktan boşanırcasına yağıyor."
+},
+{
+"baslik": "c23",
+"tur": "metin",
+"metin": "Türkçesi şöyle: ast; ikincil.",
+"anlatim": "Türkçesi şöyle: ast; ikincil."
+},
+{
+"baslik": "c24",
+"tur": "metin",
+"metin": "İyi bir yönetici astlarını dinler.",
+"anlatim": "İyi bir yönetici astlarını dinler."
+}
+]
+}

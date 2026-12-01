@@ -15,7 +15,7 @@ _gb2(13, "Afetler ve kurtarma", "Doğal afetler, kurtarma ekipleri ve söylentil
  ("survivor", "hayatta kalan.", "Rescuers found two survivors.", "Kurtarma ekipleri hayatta kalan iki kişi buldu."),
  ("survival", "hayatta kalma.", "Their chances of survival are good.", "Hayatta kalma şansları iyi."),
  ("destruction", "yıkım.", "The storm caused great destruction.", "Fırtına büyük yıkıma yol açtı."),
- ("tragedy", "trajedi, facia.", "The accident was a terrible tragedy.", "Kaza korkunç bir faciaydı."),
+ ("tragedy", "trajedi, büyük felaket.", "The accident was a terrible tragedy.", "Kaza korkunç bir felaketti."),
  ("tragic", "trajik, acıklı.", "It was a tragic loss.", "Acı bir kayıptı."),
  ("ladder", "merdiven, el merdiveni.", "He climbed the ladder to the window.", "Merdivenle pencereye tırmandı."),
  ("deadly", "ölümcül.", "It was the deadliest earthquake in fifty years.", "Elli yılın en ölümcül depremiydi."),
@@ -183,7 +183,7 @@ _gb2(16, "Karakter ve erdemler", "Cesaret, dürüstlük, sabır ve bugünkü bir
 
 # ------------------------------------------------------------------ B2G-17
 _gb2(17, "Zaman ve hız", "Acele, tempo, ani değişimler ve bir şey olur olmaz başka bir şeyin olması.", ["bf_emma", "am_michael"], "bm_lewis", "af_heart", [
- ("instant", "anında olan, hazır.", "The film was an instant success.", "Film anında başarı kazandı."),
+ ("instant", "anında olan, hazır.", "The film was an instant success.", "Film bir anda başarı kazandı."),
  ("instantly", "anında.", "She recognised him instantly.", "Onu anında tanıdı."),
  ("rush", "acele; acele etmek.", "There's no need to rush.", "Acele etmeye gerek yok."),
  ("pace", "tempo, hız.", "Everyone learns at their own pace.", "Herkes kendi hızında öğrenir."),
@@ -236,7 +236,7 @@ _gb2(18, "Ev tadilatı", "Malzemeler, onarımlar ve bir işi birine yaptırmak."
  ("tap", "musluk.", "The kitchen tap is dripping.", "Mutfak musluğu damlatıyor."),
  ("spill", "dökmek; dökülmek.", "I spilled coffee on the carpet.", "Halıya kahve döktüm."),
  ("scratch", "çizik; çizmek.", "There's a scratch on the floor.", "Yerde bir çizik var."),
- ("rubber", "kauçuk, lastik.", "The gloves are made of rubber.", "Eldivenler kauçuktan yapılmış."),
+ ("rubber", "kauçuk, lastik.", "The gloves are made of rubber.", "Eldivenler lastikten yapılmış."),
  ("folding", "katlanır.", "We bought a folding table.", "Katlanır bir masa aldık."),
  ("neat", "düzenli, derli toplu.", "His room is always neat.", "Odası her zaman düzenli."),
 ], Y([
@@ -248,7 +248,7 @@ _gb2(18, "Ev tadilatı", "Malzemeler, onarımlar ve bir işi birine yaptırmak."
   ["to help me.", "got my brother to help me.", "I got my brother to help me paint the corridor."]],
  [("Geçen hafta çatıyı tamir ettirdik.", "We got the roof repaired last week."),
   ("Koridoru boyamam için kardeşimi yardım etmeye ikna ettim.", "I got my brother to help me paint the corridor."),
-  ("Musluğu yarın değiştirteceğiz.", "We're going to get the tap replaced tomorrow."),
+  ("Yarın yeni musluğu bir ustaya taktıracağız.", "We're going to get the tap replaced tomorrow."),
   ("Ustayı çatlağı kontrol etmeye ikna edebildin mi?", "Did you get the builder to check the crack?")],
  bilinen=["builder", "builders", "plumber", "electrician", "renovation", "renovate", "damp", "insulation", "quote", "landlord", "DIY"]),
  "Şimdi eski bir evi yenileyen bir çiftin konuşmasını dinleyeceksiniz.",
@@ -329,7 +329,7 @@ _gb2(20, "Haberler ve skandallar", "Protestolar, dolandırıcılık ve resmî pl
 ], Y([
   "T|Bugünkü yapı: haberlerde resmî planları bildirmek.",
   "T|Resmî bir plan ya da düzenleme için şu yapı kullanılır, ardından fiilin yalın hâli gelir:", "E|be to. The minister is to visit Ankara next week.",
-  "T|Haber başlıklarında fiil kısaca mastar olarak kalır:", "E|Minister to resign.",
+  "T|Haber başlıklarında yardımcı fiil atılır, kısa bir kalıp kalır:", "E|Minister to resign.",
   "T|Bir emir ya da talimat için de kullanılır:", "E|You are to report to the manager at nine."],
  [["visit Ankara next week.", "is to visit Ankara next week.", "The minister is to visit Ankara next week."],
   ["at nine.", "are to report to the manager at nine.", "All staff are to report to the manager at nine."]],
@@ -359,7 +359,7 @@ _gb2(20, "Haberler ve skandallar", "Protestolar, dolandırıcılık ve resmî pl
 # ------------------------------------------------------------------ B2G-21
 _gb2(21, "Sağlıklı yaşam", "Beslenme, ilaçlar, bağımlılık ve ihtimale karşı önlem almak.", ["am_michael", "bf_emma"], "bm_lewis", "af_heart", [
  ("nutrition", "beslenme.", "Good nutrition is important for children.", "İyi beslenme çocuklar için önemlidir."),
- ("vitamin", "vitamin.", "Oranges are rich in vitamin C.", "Portakal C vitamini açısından zengindir."),
+ ("vitamin", "vitamin.", "Oranges are rich in vitamin C.", "Portakal ce vitamini açısından zengindir."),
  ("pill", "hap.", "Take one pill a day.", "Günde bir hap alın."),
  ("medication", "ilaç, ilaç tedavisi.", "Are you taking any medication?", "Herhangi bir ilaç kullanıyor musunuz?"),
  ("therapist", "terapist.", "She sees a therapist every week.", "Her hafta bir terapiste gidiyor."),
@@ -461,8 +461,8 @@ _gb2(23, "Kıyılar ve keşif gezileri", "Uçurumlar, mağaralar, kıyılar ve b
  ("canal", "kanal.", "Venice is famous for its canals.", "Venedik kanallarıyla ünlüdür."),
 ], Y([
   "T|Bugünkü yapı: amaç bildiren resmî kalıplar.",
-  "T|Amaç bildiren mastarın daha resmî hâlleri şunlardır:", "E|in order to. so as to. We left early so as to avoid the traffic.",
-  "T|Olumsuz amaç için olumsuzluk kelimesi mastardan önce gelir:", "E|in order not to. so as not to. We whispered so as not to wake the baby."],
+  "T|Amaç bildiren yapının daha resmî hâlleri şunlardır:", "E|in order to. so as to. We left early so as to avoid the traffic.",
+  "T|Olumsuz amaç için olumsuzluk kelimesi fiilden önce gelir:", "E|in order not to. so as not to. We whispered so as not to wake the baby."],
  [["avoid the traffic.", "so as to avoid the traffic.", "We left early so as to avoid the traffic."],
   ["wake the baby.", "so as not to wake the baby.", "We whispered so as not to wake the baby."]],
  [("Trafikten kaçınmak için erken çıktık.", "We left early so as to avoid the traffic."),
