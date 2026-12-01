@@ -1,0 +1,57 @@
+{
+"baslik": "dil kursu parti 16 düzeltme 2",
+"telaffuz": {
+"A1": "a bir",
+"A2": "a iki",
+"B1": "be bir",
+"B2": "be iki",
+"C1": "ce bir",
+"IELTS": "ayelts",
+"YDS": "ye de se",
+"Green": "Grin",
+"Kate": "Keyt",
+"Scrum": "Skram",
+"podcast'inden": "podkestinden",
+"Mr Brown": "Mister Braun",
+"Jack": "Cek",
+"Tom'un": "Tomun"
+},
+"sahneler": [
+{
+"baslik": "c1",
+"tur": "metin",
+"metin": "Türkçesi şöyle: tütün yaprağı.",
+"anlatim": "Türkçesi şöyle: tütün yaprağı."
+},
+{
+"baslik": "c2",
+"tur": "metin",
+"metin": "on iki tane, düzine.",
+"anlatim": "on iki tane, düzine."
+},
+{
+"baslik": "c3",
+"tur": "metin",
+"metin": "Türkçesi şöyle: üzüm bahçesi.",
+"anlatim": "Türkçesi şöyle: üzüm bahçesi."
+},
+{
+"baslik": "c4",
+"tur": "metin",
+"metin": "Gümrük memurları her yıl neleri ele geçiriyor?",
+"anlatim": "Gümrük memurları her yıl neleri ele geçiriyor?"
+},
+{
+"baslik": "c5",
+"tur": "metin",
+"metin": "Akıllı bileklikler ve saatler etkinliğinizi izliyor.",
+"anlatim": "Akıllı bileklikler ve saatler etkinliğinizi izliyor."
+},
+{
+"baslik": "c6",
+"tur": "metin",
+"metin": "Bu yeni yasa hepimizi etkileyecek.",
+"anlatim": "Bu yeni yasa hepimizi etkileyecek."
+}
+]
+}

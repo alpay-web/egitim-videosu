@@ -309,7 +309,7 @@ ders("B2-35", "B2", "Oxford 5000 · B2 · IELTS konusu: dijital sağlık", 35, "
  "B2 seviyesi", "Akıllı saatler, sağlık uygulamaları ve uzaktan muayene. IELTS konuşma ve yazma sınavlarında sık çıkan bir konu.",
  ["bm_lewis", "bf_emma"], "af_heart", [
  K("digital health", "dijital sağlık.", "Digital health is a growing sector.", "Dijital sağlık büyüyen bir sektör."),
- K("wearable device", "giyilebilir cihaz.", "Wearable devices track your activity.", "Giyilebilir cihazlar etkinliğinizi izliyor."),
+ K("wearable device", "giyilebilir cihaz.", "Wearable devices track your activity.", "Akıllı bileklikler ve saatler etkinliğinizi izliyor."),
  K("smartwatch", "akıllı saat.", "My smartwatch shows my messages.", "Akıllı saatim mesajlarımı gösteriyor."),
  K("fitness tracker", "fitness takip cihazı.", "She wears a fitness tracker.", "Fitness takip cihazı takıyor."),
  K("step count", "adım sayısı.", "My step count today is ten thousand.", "Bugünkü adım sayım on bin."),
@@ -430,7 +430,7 @@ ders("AWL-36", "IELTS-AWL", "Academic Word List · Alt liste 2–8", 36, "Akadem
 ders("YDS-36", "YDS", "YDS sık karıştırılan kelimeler 2", 36, "Sık karıştırılan kelimeler 2",
  "YDS özel dizisi", "Yazılışı ya da sesi birbirine benzeyen kelime çiftleri, ikinci bölüm. YDS'de tuzak seçenek olarak sık kullanılır.",
  ["am_michael", "bf_emma"], "bm_lewis", [
- KN("affect, effect", "etkilemek; etki.", ["T|Birincisi genellikle fiil, ikincisi genellikle isimdir."], "The new law will affect everyone.", "Yeni yasa herkesi etkileyecek."),
+ KN("affect, effect", "etkilemek; etki.", ["T|Birincisi genellikle fiil, ikincisi genellikle isimdir."], "The new law will affect everyone.", "Bu yeni yasa hepimizi etkileyecek."),
  KN("complement, compliment", "tamamlamak; iltifat.", ["T|Birincisi tamamlamak, ikincisi iltifat etmek ya da iltifat demektir."], "She paid me a compliment.", "Bana iltifat etti."),
  KN("ensure, insure", "sağlamak, garanti etmek; sigortalamak.", ["T|Birincisi bir şeyin olmasını garantilemek, ikincisi sigorta yaptırmaktır."], "Please ensure that the door is locked.", "Lütfen kapının kilitli olduğundan emin olun."),
  KN("council, counsel", "konsey, meclis; danışmanlık, tavsiye.", ["T|Birincisi bir kurul, ikincisi tavsiye ya da avukat anlamına gelir."], "The city council approved the plan.", "Belediye meclisi planı onayladı."),

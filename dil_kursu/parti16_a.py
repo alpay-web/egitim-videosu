@@ -54,7 +54,7 @@ _gb2(38, "Mutfakta", "Baharatlar, ölçüler, market alışverişi ve miktar bil
  ("grocery", "bakkal, market; gıda ürünleri.", "I'll pick up some groceries on the way home.", "Eve dönerken biraz market alışverişi yaparım."),
  ("litre", "litre.", "Add one litre of water.", "Bir litre su ekleyin."),
  ("basket", "sepet.", "She filled her basket with fruit.", "Sepetini meyveyle doldurdu."),
- ("dozen", "düzine.", "I bought a dozen eggs.", "Bir düzine yumurta aldım."),
+ ("dozen", "on iki tane, düzine.", "I bought a dozen eggs.", "Bir düzine yumurta aldım."),
  ("bitter", "acı (tat); kırgın.", "The coffee tastes bitter.", "Kahvenin tadı acı."),
  ("sticky", "yapışkan.", "My hands are sticky with honey.", "Ellerim baldan yapış yapış."),
  ("plain", "sade.", "I prefer plain yoghurt.", "Sade yoğurdu tercih ederim."),
@@ -464,7 +464,7 @@ _gb2(47, "Kurallar ve ahlak", "Dürüstlük, sahtecilik, izinler ve resmî zorun
   "Experts say it is. Counterfeit goods are often produced in dangerous conditions, and the profits can support criminal groups.", "Fake medicines are even more serious. In some countries, a large share of medicines sold online are not genuine. They may contain no active ingredient at all, or something harmful.",
   "In many European countries, travellers are not permitted to bring large quantities of counterfeit goods home, and in France, even buying them can be an offence.", "Companies are required to check their suppliers, and safety inspectors regularly visit markets and warehouses.",
   "Online sellers must also obey stricter rules. Some platforms now require ID and business registration before anyone can sell.", "So the next time someone swears that a cheap watch is genuine, use your judgement. If it seems too cheap to be true, it probably is."],
- [("Gümrük memurları her yıl ne ele geçiriyor?", "What do customs officers seize every year?", "Millions of fake products."),
+ [("Gümrük memurları her yıl neleri ele geçiriyor?", "What do customs officers seize every year?", "Millions of fake products."),
   ("Sahte ürünlerin kârı neyi destekleyebilir?", "What can the profits from counterfeit goods support?", "Criminal groups."),
   ("Bazı platformlar satıcılardan ne istiyor?", "What do some platforms now require from sellers?", "ID and business registration.")],
  ["Şimdi sıra sizde. İş yerinizdeki ya da okulunuzdaki kuralları, bugünkü resmî kalıplarla İngilizce anlatın."] + SIRA,
@@ -519,7 +519,7 @@ _gb2(48, "Gelecek ve umut", "Gerçekçi ve iyimser bakış, engeller ve bir şey
 ]
 
 _ON = {
- "B2G-37": [("population exchange", "nüfus mübadelesi."), ("tobacco", "tütün."), ("newcomer", "yeni gelen.")],
+ "B2G-37": [("population exchange", "nüfus mübadelesi."), ("tobacco", "tütün yaprağı."), ("newcomer", "yeni gelen.")],
  "B2G-38": [("lentil", "mercimek."), ("tomato paste", "domates salçası."), ("blend", "blenderdan geçirmek."), ("stuffed vine leaves", "yaprak sarması.")],
  "B2G-39": [("resist", "direnmek."), ("radish", "turp."), ("environment", "çevre, ortam.")],
  "B2G-40": [("monk", "keşiş."), ("campaigner", "kampanyacı."), ("book fair", "kitap fuarı.")],
@@ -528,7 +528,7 @@ _ON = {
  "B2G-43": [("hieroglyphs", "hiyeroglifler."), ("script", "yazı sistemi."), ("illegally", "yasa dışı yoldan.")],
  "B2G-44": [("share", "hisse."), ("return", "getiri."), ("household", "hane.")],
  "B2G-45": [("squat", "çömelme hareketi."), ("sole", "taban."), ("gravity", "yer çekimi."), ("bone mass", "kemik kütlesi.")],
- "B2G-46": [("vineyard", "üzüm bağı."), ("voice command", "sesli komut."), ("grant", "hibe.")],
+ "B2G-46": [("vineyard", "üzüm bahçesi."), ("voice command", "sesli komut."), ("grant", "hibe.")],
  "B2G-47": [("seize", "el koymak."), ("ingredient", "bileşen."), ("forgery", "sahtecilik.")],
  "B2G-48": [("hopeless", "umutsuz."), ("accessible", "erişilebilir."), ("wheelchair basketball", "tekerlekli sandalye basketbolu.")],
 }
