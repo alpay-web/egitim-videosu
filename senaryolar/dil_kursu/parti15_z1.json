@@ -1,0 +1,135 @@
+{
+"baslik": "dil kursu parti 15 düzeltme",
+"telaffuz": {
+"A1": "a bir",
+"A2": "a iki",
+"B1": "be bir",
+"B2": "be iki",
+"C1": "ce bir",
+"IELTS": "ayelts",
+"YDS": "ye de se",
+"Green": "Grin",
+"Kate": "Keyt",
+"Scrum": "Skram",
+"podcast'inden": "podkestinden",
+"Mr Brown": "Mister Braun",
+"Jack": "Cek",
+"Tom'un": "Tomun"
+},
+"sahneler": [
+{
+"baslik": "c1",
+"tur": "metin",
+"metin": "Türkçesi şöyle: staj; yerleştirme.",
+"anlatim": "Türkçesi şöyle: staj; yerleştirme."
+},
+{
+"baslik": "c2",
+"tur": "metin",
+"metin": "iş ilanı, reklam.",
+"anlatim": "iş ilanı, reklam."
+},
+{
+"baslik": "c3",
+"tur": "metin",
+"metin": "Ders: Bahçe ve doğa.",
+"anlatim": "Ders: Bahçe ve doğa."
+},
+{
+"baslik": "c4",
+"tur": "metin",
+"metin": "bale, dans gösterisi.",
+"anlatim": "bale, dans gösterisi."
+},
+{
+"baslik": "c5",
+"tur": "metin",
+"metin": "Türkçesi şöyle: vize.",
+"anlatim": "Türkçesi şöyle: vize."
+},
+{
+"baslik": "c6",
+"tur": "metin",
+"metin": "Vizeye ihtiyacım var mı?",
+"anlatim": "Vizeye ihtiyacım var mı?"
+},
+{
+"baslik": "c7",
+"tur": "metin",
+"metin": "Büyükanneme çok düşkünüm.",
+"anlatim": "Büyükanneme çok düşkünüm."
+},
+{
+"baslik": "c8",
+"tur": "metin",
+"metin": "Gömülü bir hazine buldular.",
+"anlatim": "Gömülü bir hazine buldular."
+},
+{
+"baslik": "c9",
+"tur": "metin",
+"metin": "Caminin altın renkli bir kubbesi var.",
+"anlatim": "Caminin altın renkli bir kubbesi var."
+},
+{
+"baslik": "c10",
+"tur": "metin",
+"metin": "Fiilin yalın hâliyle kurulan edilgen yapı şöyledir:",
+"anlatim": "Fiilin yalın hâliyle kurulan edilgen yapı şöyledir:"
+},
+{
+"baslik": "c11",
+"tur": "metin",
+"metin": "Türkçesi şöyle: dirsek.",
+"anlatim": "Türkçesi şöyle: dirsek."
+},
+{
+"baslik": "c12",
+"tur": "metin",
+"metin": "Ölçülen şey yönetilir.",
+"anlatim": "Ölçülen şey yönetilir."
+},
+{
+"baslik": "c13",
+"tur": "metin",
+"metin": "Türkçesi şöyle: gişe rekortmeni.",
+"anlatim": "Türkçesi şöyle: gişe rekortmeni."
+},
+{
+"baslik": "c14",
+"tur": "metin",
+"metin": "Patlamış mısır alalım mı?",
+"anlatim": "Patlamış mısır alalım mı?"
+},
+{
+"baslik": "c15",
+"tur": "metin",
+"metin": "süregelen, devam eden.",
+"anlatim": "süregelen, devam eden."
+},
+{
+"baslik": "c16",
+"tur": "metin",
+"metin": "Veri etiketleme üç ay sürdü.",
+"anlatim": "Veri etiketleme üç ay sürdü."
+},
+{
+"baslik": "c17",
+"tur": "metin",
+"metin": "Aidat aylık ödeniyor.",
+"anlatim": "Aidat aylık ödeniyor."
+},
+{
+"baslik": "c18",
+"tur": "metin",
+"metin": "kullanıcı hikâyesi haritalama.",
+"anlatim": "kullanıcı hikâyesi haritalama."
+},
+{
+"baslik": "c19",
+"tur": "metin",
+"metin": "Türkçesi şöyle: yayına al.",
+"anlatim": "Türkçesi şöyle: yayına al."
+}
+]
+}

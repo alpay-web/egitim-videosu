@@ -182,7 +182,7 @@ _gb2(28, "Bahçe ve doğa", "Sera, bitkiler, ısınan dünya ve ne olursa olsun 
 
 # ------------------------------------------------------------------ B2G-29
 _gb2(29, "Sanat ve eğlence", "Bale, opera, animasyon ve geçmişteki alışkanlıkları anlatan iki yol.", ["bf_emma", "am_michael"], "af_heart", "bm_lewis", [
- ("ballet", "bale.", "We went to the ballet last night.", "Dün gece baleye gittik."),
+ ("ballet", "bale, dans gösterisi.", "We went to the ballet last night.", "Dün gece baleye gittik."),
  ("opera", "opera.", "She sings opera.", "Opera söylüyor."),
  ("composer", "besteci.", "Mozart was a great composer.", "Mozart büyük bir besteciydi."),
  ("compose", "bestelemek; oluşturmak.", "He composed the music for the film.", "Filmin müziğini besteledi."),
@@ -416,7 +416,7 @@ _gb2(34, "Gelenekler ve bayramlar", "Kutlamalar, kutsal mekânlar ve edilgen fii
 ], Y([
   "T|Bugünkü yapı: edilgen fiilimsiler.",
   "T|Ek almış fiilin edilgen hâli şöyle kurulur:", "E|being done. I love being invited to weddings.",
-  "T|Mastarın edilgen hâli şöyle kurulur:", "E|to be done. Everyone wants to be remembered."],
+  "T|Fiilin yalın hâliyle kurulan edilgen yapı şöyledir:", "E|to be done. Everyone wants to be remembered."],
  [["to weddings.", "I love being invited to weddings.", "I love being invited to weddings."],
   ["to be remembered.", "Everyone wants to be remembered.", "Everyone wants to be remembered after they die."]],
  [("Düğünlere davet edilmeyi severim.", "I love being invited to weddings."),
@@ -527,7 +527,7 @@ _gb2(36, "Değerlendirme ve bulgular", "Ölçüm, yorum, kesinlik ve güçlü ka
 ]
 
 _ON = {
- "B2G-25": [("advertisement", "ilan."), ("start-up", "girişim şirketi."), ("identical", "aynı, tıpatıp.")],
+ "B2G-25": [("advertisement", "iş ilanı, reklam."), ("start-up", "girişim şirketi."), ("identical", "aynı, tıpatıp.")],
  "B2G-26": [("evening school", "akşam okulu."), ("master's degree", "yüksek lisans."), ("praise", "övmek.")],
  "B2G-27": [("tester", "test eden kişi."), ("progress", "ilerleme."), ("combined", "birlikte, toplam.")],
  "B2G-28": [("community garden", "ortak bahçe."), ("harvest", "hasat."), ("Fertile Crescent", "Bereketli Hilal.")],
