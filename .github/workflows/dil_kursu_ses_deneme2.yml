@@ -1,0 +1,52 @@
+name: Dil kursu - yeni ses adayları
+# Yalnızca dil-kursu-pilot dalında, tetik dosyası değişince çalışır; ana dalı etkilemez.
+on:
+  push:
+    branches: [dil-kursu-pilot]
+    paths: ["dil_kursu/ses_deneme2/tetik.txt"]
+permissions:
+  contents: write
+jobs:
+  motor:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      matrix:
+        motor: [yazgi, trendyol, phonon, qwen3, voxcpm_tr, voxcpm_en]
+    steps:
+      - run: sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL || true
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - name: Kurulum
+        run: |
+          sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg sox > /dev/null
+          pip install -q soundfile numpy huggingface_hub
+          CPU="--extra-index-url https://download.pytorch.org/whl/cpu"
+          case "${{ matrix.motor }}" in
+            yazgi) pip install -q torch $CPU && pip install -q "yazgi-tts[hub] @ https://huggingface.co/erkamk/yazgi-tts-1/resolve/main/dist/yazgi_tts-0.1.0-py3-none-any.whl" $CPU ;;
+            trendyol) pip install -q torch torchaudio $CPU && pip install -q "git+https://github.com/Boran-Sert/Turkish-TTS" $CPU ;;
+            phonon) pip install -q ptts ;;
+            qwen3) pip install -q torch torchaudio $CPU && pip install -q qwen-tts $CPU ;;
+            voxcpm_*) pip install -q torch torchaudio $CPU && pip install -q voxcpm $CPU ;;
+          esac
+      - name: Üret
+        run: python dil_kursu/ses_deneme2/uret2.py ${{ matrix.motor }} cikti 2>&1 | grep -v -E "it/s\]|s/it\]" | tail -60
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: {name: "ses-${{ matrix.motor }}", path: cikti/}
+  yayinla:
+    needs: motor
+    if: ${{ !cancelled() }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with: {path: hepsi}
+      - name: Yayınla
+        env: {GH_TOKEN: "${{ github.token }}"}
+        run: |
+          cd hepsi && zip -q -r ../yeni_sesler.zip . && cd ..
+          gh release delete ses-deneme-yeni --yes --cleanup-tag -R "$GITHUB_REPOSITORY" || true
+          gh release create ses-deneme-yeni yeni_sesler.zip --prerelease -R "$GITHUB_REPOSITORY" \
+            --title "Dil kursu: yeni ses adayları" --notes "dil-kursu-pilot dalından" --target dil-kursu-pilot
