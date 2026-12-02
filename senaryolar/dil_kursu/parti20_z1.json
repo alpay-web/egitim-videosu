@@ -1,0 +1,117 @@
+{
+"baslik": "dil kursu parti 20 düzeltme",
+"telaffuz": {
+"A1": "a bir",
+"A2": "a iki",
+"B1": "be bir",
+"B2": "be iki",
+"C1": "ce, bir",
+"IELTS": "ayelts",
+"YDS": "ye de se",
+"Green": "Grin",
+"Kate": "Keyt",
+"Scrum": "Skram",
+"podcast'inden": "podkestinden",
+"Mr Brown": "Mister Braun",
+"Jack": "Cek",
+"Tom'un": "Tomun"
+},
+"sahneler": [
+{
+"baslik": "c1",
+"tur": "metin",
+"metin": "İlaç klinik deneylerde.",
+"anlatim": "İlaç klinik deneylerde."
+},
+{
+"baslik": "c2",
+"tur": "metin",
+"metin": "Böbrek nakline ihtiyacı var.",
+"anlatim": "Böbrek nakline ihtiyacı var."
+},
+{
+"baslik": "c3",
+"tur": "metin",
+"metin": "Alkol karaciğere zarar verir.",
+"anlatim": "Alkol karaciğere zarar verir."
+},
+{
+"baslik": "c4",
+"tur": "metin",
+"metin": "O ilacı, eğer alacaksanız, çok az alın.",
+"anlatim": "O ilacı, eğer alacaksanız, çok az alın."
+},
+{
+"baslik": "c5",
+"tur": "metin",
+"metin": "Büyük büyükanne kaç yaşında dul kaldı?",
+"anlatim": "Büyük büyükanne kaç yaşında dul kaldı?"
+},
+{
+"baslik": "c6",
+"tur": "metin",
+"metin": "eğitim ücreti; özel ders.",
+"anlatim": "eğitim ücreti; özel ders."
+},
+{
+"baslik": "c7",
+"tur": "metin",
+"metin": "sözlü; ağızla ilgili.",
+"anlatim": "sözlü; ağızla ilgili."
+},
+{
+"baslik": "c8",
+"tur": "metin",
+"metin": "Oyun nazımla yazılmış.",
+"anlatim": "Oyun nazımla yazılmış."
+},
+{
+"baslik": "c9",
+"tur": "metin",
+"metin": "Sonunda sağduyu galip geldi.",
+"anlatim": "Sonunda sağduyu galip geldi."
+},
+{
+"baslik": "c10",
+"tur": "metin",
+"metin": "Konuşmacı başlangıçta ne hedefliyordu?",
+"anlatim": "Konuşmacı başlangıçta ne hedefliyordu?"
+},
+{
+"baslik": "c11",
+"tur": "metin",
+"metin": "Konuşmacının yeni hedeflerinden biri ne?",
+"anlatim": "Konuşmacının yeni hedeflerinden biri ne?"
+},
+{
+"baslik": "c12",
+"tur": "metin",
+"metin": "temerrüt hâlinde kayıp oranı.",
+"anlatim": "temerrüt hâlinde kayıp oranı."
+},
+{
+"baslik": "c13",
+"tur": "metin",
+"metin": "Gıdanın yeniden dağıtımı uygulamaları dükkânları ihtiyaç sahipleriyle buluşturuyor.",
+"anlatim": "Gıdanın yeniden dağıtımı uygulamaları dükkânları ihtiyaç sahipleriyle buluşturuyor."
+},
+{
+"baslik": "c14",
+"tur": "metin",
+"metin": "tarihi şehir merkezi.",
+"anlatim": "tarihi şehir merkezi."
+},
+{
+"baslik": "c15",
+"tur": "metin",
+"metin": "Eski şehir dar sokaklarla dolu.",
+"anlatim": "Eski şehir dar sokaklarla dolu."
+},
+{
+"baslik": "c16",
+"tur": "metin",
+"metin": "Türkçesi şöyle: biyobelirteç.",
+"anlatim": "Türkçesi şöyle: biyobelirteç."
+}
+]
+}
