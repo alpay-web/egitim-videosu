@@ -1,0 +1,22 @@
+name: Dil kursu - deneme seslerini yayınla
+on:
+  push:
+    branches: [dil-kursu-pilot]
+    paths: ["dil_kursu/ses_deneme2/yayin.txt"]
+permissions:
+  contents: write
+  actions: read
+jobs:
+  yayinla:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Yayınla
+        env: {GH_TOKEN: "${{ github.token }}"}
+        run: |
+          RUN=$(head -1 dil_kursu/ses_deneme2/yayin.txt)
+          mkdir hepsi && cd hepsi
+          for a in $(tail -n +2 ../dil_kursu/ses_deneme2/yayin.txt); do gh run download "$RUN" -R "$GITHUB_REPOSITORY" -n "$a" -D "$a" || true; done
+          zip -q -r ../ara.zip . && cd ..
+          gh release delete ses-deneme-ara --yes --cleanup-tag -R "$GITHUB_REPOSITORY" || true
+          gh release create ses-deneme-ara ara.zip --prerelease -R "$GITHUB_REPOSITORY" --title "Dil kursu: ara deneme sesleri" --notes "ara yayın" --target dil-kursu-pilot
