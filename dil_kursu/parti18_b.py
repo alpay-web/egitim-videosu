@@ -143,7 +143,7 @@ ders("B1-39", "B1", "Oxford 3000 · B1 · IELTS konusu: bisiklet ve scooter", 39
  K("e-scooter", "elektrikli scooter.", "E-scooters are popular in the city.", "Elektrikli scooterlar şehirde popüler."),
  K("cycle path", "bisiklet yolu.", "There's a cycle path along the coast.", "Sahil boyunca bir bisiklet yolu var."),
  K("bike lock", "bisiklet kilidi.", "Always use a bike lock.", "Her zaman bisiklet kilidi kullanın."),
- K("saddle", "sele.", "Can you raise the saddle?", "Seleyi yükseltebilir misin?"),
+ K("saddle", "bisiklet selesi.", "Can you raise the saddle?", "Seleyi yükseltebilir misin?"),
  K("handlebars", "gidon.", "Hold the handlebars firmly.", "Gidonu sıkıca tutun."),
  K("brake", "fren; fren yapmak.", "The brakes don't work properly.", "Frenler düzgün çalışmıyor."),
  K("gear", "vites.", "Change to a lower gear on hills.", "Yokuşlarda daha düşük vitese geçin."),
