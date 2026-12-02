@@ -1,5 +1,2 @@
 46960758731
-ses-yazgi
-ses-trendyol
-ses-phonon
-ses-qwen3
+ses-voxcpm_en
