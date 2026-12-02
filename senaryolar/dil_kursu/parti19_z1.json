@@ -1,0 +1,183 @@
+{
+"baslik": "dil kursu parti 19 düzeltme",
+"telaffuz": {
+"A1": "a bir",
+"A2": "a iki",
+"B1": "be bir",
+"B2": "be iki",
+"C1": "ce, bir",
+"IELTS": "ayelts",
+"YDS": "ye de se",
+"Green": "Grin",
+"Kate": "Keyt",
+"Scrum": "Skram",
+"podcast'inden": "podkestinden",
+"Mr Brown": "Mister Braun",
+"Jack": "Cek",
+"Tom'un": "Tomun"
+},
+"sahneler": [
+{
+"baslik": "c1",
+"tur": "metin",
+"metin": "Bu ders, Genel İngilizce, C1 seviyesi, birinci ders.",
+"anlatim": "Bu ders, Genel İngilizce, C1 seviyesi, birinci ders."
+},
+{
+"baslik": "c2",
+"tur": "metin",
+"metin": "orta çağdan kalma.",
+"anlatim": "orta çağdan kalma."
+},
+{
+"baslik": "c3",
+"tur": "metin",
+"metin": "Bu ders, Genel İngilizce, C1 seviyesi, ikinci ders.",
+"anlatim": "Bu ders, Genel İngilizce, C1 seviyesi, ikinci ders."
+},
+{
+"baslik": "c4",
+"tur": "metin",
+"metin": "Sokak enkazla kaplıydı.",
+"anlatim": "Sokak enkazla kaplıydı."
+},
+{
+"baslik": "c5",
+"tur": "metin",
+"metin": "yas tutma, derin üzüntü.",
+"anlatim": "yas tutma, derin üzüntü."
+},
+{
+"baslik": "c6",
+"tur": "metin",
+"metin": "Şiddetli rüzgârlar kıyıyı vurdu.",
+"anlatim": "Şiddetli rüzgârlar kıyıyı vurdu."
+},
+{
+"baslik": "c7",
+"tur": "metin",
+"metin": "Gemi adanın yakınında battı.",
+"anlatim": "Gemi adanın yakınında battı."
+},
+{
+"baslik": "c8",
+"tur": "metin",
+"metin": "Türkçesi şöyle: gemideki oda.",
+"anlatim": "Türkçesi şöyle: gemideki oda."
+},
+{
+"baslik": "c9",
+"tur": "metin",
+"metin": "Bu ders, Genel İngilizce, C1 seviyesi, altıncı ders.",
+"anlatim": "Bu ders, Genel İngilizce, C1 seviyesi, altıncı ders."
+},
+{
+"baslik": "c10",
+"tur": "metin",
+"metin": "Bu ders, Genel İngilizce, C1 seviyesi, dokuzuncu ders.",
+"anlatim": "Bu ders, Genel İngilizce, C1 seviyesi, dokuzuncu ders."
+},
+{
+"baslik": "c11",
+"tur": "metin",
+"metin": "Cerrah lazer kullandı.",
+"anlatim": "Cerrah lazer kullandı."
+},
+{
+"baslik": "c12",
+"tur": "metin",
+"metin": "Konu: Bir vakfın yönetimi, adaylıklar ve resmî ileri düzey ilgi cümleleri.",
+"anlatim": "Konu: Bir vakfın yönetimi, adaylıklar ve resmî ileri düzey ilgi cümleleri."
+},
+{
+"baslik": "c13",
+"tur": "metin",
+"metin": "şehrin dış mahallelerine ait.",
+"anlatim": "şehrin dış mahallelerine ait."
+},
+{
+"baslik": "c14",
+"tur": "metin",
+"metin": "kıyıda bulunan, sahil.",
+"anlatim": "kıyıda bulunan, sahil."
+},
+{
+"baslik": "c15",
+"tur": "metin",
+"metin": "Türkçesi şöyle: arayüz sürümlemesi.",
+"anlatim": "Türkçesi şöyle: arayüz sürümlemesi."
+},
+{
+"baslik": "c16",
+"tur": "metin",
+"metin": "Sanal gerçeklik başlıkları ucuzluyor.",
+"anlatim": "Sanal gerçeklik başlıkları ucuzluyor."
+},
+{
+"baslik": "c17",
+"tur": "metin",
+"metin": "Türkçesi şöyle: mercan ağarması.",
+"anlatim": "Türkçesi şöyle: mercan ağarması."
+},
+{
+"baslik": "c18",
+"tur": "metin",
+"metin": "kolileri açmak, eşyaları yerleştirmek.",
+"anlatim": "kolileri açmak, eşyaları yerleştirmek."
+},
+{
+"baslik": "c19",
+"tur": "metin",
+"metin": "Türkçesi şöyle: toplamak, kolilemek.",
+"anlatim": "Türkçesi şöyle: toplamak, kolilemek."
+},
+{
+"baslik": "c20",
+"tur": "metin",
+"metin": "eller direksiyondan çekilmiş.",
+"anlatim": "eller direksiyondan çekilmiş."
+},
+{
+"baslik": "c21",
+"tur": "metin",
+"metin": "Bu ders, C1 seviyesi, kırk ikinci ders.",
+"anlatim": "Bu ders, C1 seviyesi, kırk ikinci ders."
+},
+{
+"baslik": "c22",
+"tur": "metin",
+"metin": "Kur dalgalanmaları fiyatlarımızı etkiliyor.",
+"anlatim": "Kur dalgalanmaları fiyatlarımızı etkiliyor."
+},
+{
+"baslik": "c23",
+"tur": "metin",
+"metin": "Türkçesi şöyle: sayısal, nicel.",
+"anlatim": "Türkçesi şöyle: sayısal, nicel."
+},
+{
+"baslik": "c24",
+"tur": "metin",
+"metin": "Sayısal verilere ihtiyacımız var.",
+"anlatim": "Sayısal verilere ihtiyacımız var."
+},
+{
+"baslik": "c25",
+"tur": "metin",
+"metin": "Türkçesi şöyle: kur dalgalanmaları.",
+"anlatim": "Türkçesi şöyle: kur dalgalanmaları."
+},
+{
+"baslik": "c26",
+"tur": "metin",
+"metin": "Dosyayı farkında olmadan sildi.",
+"anlatim": "Dosyayı farkında olmadan sildi."
+},
+{
+"baslik": "c27",
+"tur": "metin",
+"metin": "Antibiyotikler gelişigüzel kullanıldı.",
+"anlatim": "Antibiyotikler gelişigüzel kullanıldı."
+}
+]
+}
