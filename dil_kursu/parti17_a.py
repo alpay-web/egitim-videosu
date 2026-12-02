@@ -143,7 +143,7 @@ _gb2(52, "Gece canlıları", "Yarasalar, kökler, açlık, karanlık ve iki seç
  ("pile", "yığın; yığmak.", "There's a pile of leaves in the garden.", "Bahçede bir yaprak yığını var."),
  ("alien", "uzaylı; yabancı.", "The film is about aliens.", "Film uzaylılar hakkında."),
  ("darkness", "karanlık.", "The room was in complete darkness.", "Oda zifiri karanlıktaydı."),
- ("arrow", "yayla atılan ok.", "Follow the arrows to the exit.", "Çıkışa giden okları takip edin."),
+ ("arrow", "yön işareti; yay ile atılan ince çubuk.", "Follow the arrows to the exit.", "Çıkışa giden okları takip edin."),
  ("hook", "kanca, olta iğnesi.", "Hang your coat on the hook.", "Ceketini askıya as."),
  ("biological", "biyolojik.", "Sleep is a biological need.", "Uyku biyolojik bir ihtiyaçtır."),
 ], Y([

@@ -142,7 +142,7 @@ ders("BA-37", "BA", "BABOK v3 ve kurumsal mimari · İş İngilizcesi", 37, "İ�
  K("enterprise architect", "kurumsal mimar.", "The enterprise architect reviewed our design.", "Kurumsal mimar tasarımımızı inceledi."),
  K("capability map", "yetenek haritası.", "The capability map shows what the business does.", "Yetenek haritası şirketin ne yaptığını gösterir."),
  K("capability gap", "yetenek açığı.", "We found a capability gap in data analysis.", "Veri analizinde bir yetenek açığı bulduk."),
- K("heat map", "ısı haritası.", "The heat map shows weak areas in red.", "Isı haritası zayıf alanları kırmızıyla gösteriyor."),
+ K("heat map", "ısı haritası.", "The heat map shows weak areas in red.", "Bu renkli harita zayıf alanları kırmızıyla gösteriyor."),
  K("value stream", "değer akışı.", "We mapped the loan value stream.", "Kredi değer akışını haritaladık."),
  K("operating model", "işletim modeli.", "The operating model describes how we work.", "İşletim modeli nasıl çalıştığımızı anlatır."),
  K("target operating model", "hedef işletim modeli.", "The target operating model is ready.", "Hedef işletim modeli hazır."),

@@ -1,0 +1,33 @@
+{
+"baslik": "dil kursu parti 17 düzeltme 2",
+"telaffuz": {
+"A1": "a bir",
+"A2": "a iki",
+"B1": "be bir",
+"B2": "be iki",
+"C1": "ce bir",
+"IELTS": "ayelts",
+"YDS": "ye de se",
+"Green": "Grin",
+"Kate": "Keyt",
+"Scrum": "Skram",
+"podcast'inden": "podkestinden",
+"Mr Brown": "Mister Braun",
+"Jack": "Cek",
+"Tom'un": "Tomun"
+},
+"sahneler": [
+{
+"baslik": "c1",
+"tur": "metin",
+"metin": "yön işareti; yay ile atılan ince çubuk.",
+"anlatim": "yön işareti; yay ile atılan ince çubuk."
+},
+{
+"baslik": "c2",
+"tur": "metin",
+"metin": "Bu renkli harita zayıf alanları kırmızıyla gösteriyor.",
+"anlatim": "Bu renkli harita zayıf alanları kırmızıyla gösteriyor."
+}
+]
+}
