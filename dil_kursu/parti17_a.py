@@ -143,7 +143,7 @@ _gb2(52, "Gece canlıları", "Yarasalar, kökler, açlık, karanlık ve iki seç
  ("pile", "yığın; yığmak.", "There's a pile of leaves in the garden.", "Bahçede bir yaprak yığını var."),
  ("alien", "uzaylı; yabancı.", "The film is about aliens.", "Film uzaylılar hakkında."),
  ("darkness", "karanlık.", "The room was in complete darkness.", "Oda zifiri karanlıktaydı."),
- ("arrow", "ok.", "Follow the arrows to the exit.", "Çıkışa giden okları takip edin."),
+ ("arrow", "yayla atılan ok.", "Follow the arrows to the exit.", "Çıkışa giden okları takip edin."),
  ("hook", "kanca, olta iğnesi.", "Hang your coat on the hook.", "Ceketini askıya as."),
  ("biological", "biyolojik.", "Sleep is a biological need.", "Uyku biyolojik bir ihtiyaçtır."),
 ], Y([
@@ -444,7 +444,7 @@ _gb2(59, "Gündelik kazalar", "Sürüklemek, dökmek, yırtmak, bozulmak ve baş
  ("blow", "üflemek, esmek; darbe.", "The wind blew my hat off.", "Rüzgâr şapkamı uçurdu."),
  ("flash", "flaş; çakmak.", "The camera flash was too bright.", "Fotoğraf makinesinin flaşı çok parlaktı."),
  ("shot", "atış; fotoğraf karesi.", "That's a great shot!", "Harika bir kare!"),
- ("mount", "monte etmek; tırmanmak.", "We mounted the TV on the wall.", "Televizyonu duvara monte ettik."),
+ ("mount", "duvara takmak; tırmanmak.", "We mounted the TV on the wall.", "Televizyonu duvara monte ettik."),
  ("pitch", "saha; kurmak.", "We pitched our tent near the lake.", "Çadırımızı gölün yakınına kurduk."),
 ], Y([
   "T|Bugünkü yapı: başa gelen olayları anlatmak.",
@@ -524,7 +524,7 @@ _ON = {
  "B2G-52": [("echo", "yankı."), ("hibernate", "kış uykusuna yatmak."), ("upside down", "baş aşağı."), ("sonar", "sonar.")],
  "B2G-53": [("poll", "seçim sandığı, anket."), ("presence", "varlık, huzur."), ("human rights", "insan hakları.")],
  "B2G-54": [("trade fair", "ticaret fuarı."), ("banner", "afiş."), ("charger", "şarj aleti.")],
- "B2G-55": [("blood clot", "kan pıhtısı."), ("rehabilitation", "rehabilitasyon."), ("stiffness", "sertlik, tutukluk."), ("transplant", "nakil.")],
+ "B2G-55": [("blood clot", "kan pıhtısı."), ("rehabilitation", "rehabilitasyon."), ("stiffness", "sertlik, tutukluk."), ("transplant", "organ nakli.")],
  "B2G-56": [("genre", "tür."), ("guitar", "gitar."), ("cassette", "kaset.")],
  "B2G-57": [("trait", "özellik."), ("openness", "açıklık."), ("misuse", "kötüye kullanım.")],
  "B2G-58": [("in advance", "önceden."), ("apologetic", "özür diler bir tavırla."), ("loyal", "sadık.")],

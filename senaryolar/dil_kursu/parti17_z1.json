@@ -1,0 +1,69 @@
+{
+"baslik": "dil kursu parti 17 düzeltme",
+"telaffuz": {
+"A1": "a bir",
+"A2": "a iki",
+"B1": "be bir",
+"B2": "be iki",
+"C1": "ce bir",
+"IELTS": "ayelts",
+"YDS": "ye de se",
+"Green": "Grin",
+"Kate": "Keyt",
+"Scrum": "Skram",
+"podcast'inden": "podkestinden",
+"Mr Brown": "Mister Braun",
+"Jack": "Cek",
+"Tom'un": "Tomun"
+},
+"sahneler": [
+{
+"baslik": "c1",
+"tur": "metin",
+"metin": "yayla atılan ok.",
+"anlatim": "yayla atılan ok."
+},
+{
+"baslik": "c2",
+"tur": "metin",
+"metin": "Gerekmek anlamındaki fiilden sonra ek almış fiil gelirse, anlam edilgendir:",
+"anlatim": "Gerekmek anlamındaki fiilden sonra ek almış fiil gelirse, anlam edilgendir:"
+},
+{
+"baslik": "c3",
+"tur": "metin",
+"metin": "Türkçesi şöyle: organ nakli.",
+"anlatim": "Türkçesi şöyle: organ nakli."
+},
+{
+"baslik": "c4",
+"tur": "metin",
+"metin": "Gösteri çok eğlendiriciydi.",
+"anlatim": "Gösteri çok eğlendiriciydi."
+},
+{
+"baslik": "c5",
+"tur": "metin",
+"metin": "Rüzgâr şapkamı uçurdu.",
+"anlatim": "Rüzgâr şapkamı uçurdu."
+},
+{
+"baslik": "c6",
+"tur": "metin",
+"metin": "duvara takmak; tırmanmak.",
+"anlatim": "duvara takmak; tırmanmak."
+},
+{
+"baslik": "c7",
+"tur": "metin",
+"metin": "Isı haritası zayıf alanları kırmızıyla gösteriyor.",
+"anlatim": "Isı haritası zayıf alanları kırmızıyla gösteriyor."
+},
+{
+"baslik": "c8",
+"tur": "metin",
+"metin": "vicdan; bilinçli, farkında.",
+"anlatim": "vicdan; bilinçli, farkında."
+}
+]
+}
