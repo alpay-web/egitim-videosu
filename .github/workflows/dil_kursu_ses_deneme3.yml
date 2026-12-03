@@ -24,8 +24,8 @@ jobs:
           CPU="--extra-index-url https://download.pytorch.org/whl/cpu"
           pip install -q soundfile numpy huggingface_hub torch torchaudio $CPU
           case "${{ matrix.motor }}" in
-            moss) git clone -q --depth 1 https://github.com/OpenMOSS/MOSS-TTS; pip install -q -e "./MOSS-TTS" $CPU || true; pip install -q transformers accelerate einops safetensors sentencepiece $CPU ;;
-            zonos) pip install -q "git+https://github.com/Zyphra/Zonos.git" $CPU ;;
+            moss) git clone -q --depth 1 https://github.com/OpenMOSS/MOSS-TTS; pip install -q "torch==2.9.1" "torchaudio==2.9.1" $CPU; pip install -q "transformers==5.0.0" "safetensors==0.6.2" "torchcodec==0.8.1" accelerate einops sentencepiece; pip install -q --no-deps -e ./MOSS-TTS ;;
+            zonos) git clone -q --depth 1 https://github.com/Zyphra/Zonos; pip install -q -e ./Zonos $CPU ;;
             voxcpm_*) pip install -q voxcpm $CPU ;;
           esac
       - name: Üret
