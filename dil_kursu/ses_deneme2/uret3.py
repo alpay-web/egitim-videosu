@@ -40,7 +40,10 @@ def moss(cikti, ref):
     torch.set_num_threads(4)
     ad = "OpenMOSS-Team/MOSS-TTS-Local-Transformer-v1.5"
     p = AutoProcessor.from_pretrained(ad, trust_remote_code=True)
-    m = AutoModel.from_pretrained(ad, trust_remote_code=True, dtype=torch.bfloat16).eval()
+    m = AutoModel.from_pretrained(ad, trust_remote_code=True, dtype=torch.bfloat16, attn_implementation="sdpa").eval()
+    for c in [m.config] + [getattr(m.config, k) for k in dir(m.config) if k.endswith("_config") and hasattr(getattr(m.config, k), "_attn_implementation")]:
+        try: c._attn_implementation = "sdpa"
+        except Exception: pass
     def soyle(t):
         kw = {"reference": [ref]} if ref and ref != "yok" else {}
         conv = [[p.build_user_message(text=t, language="Turkish", **kw)]]
