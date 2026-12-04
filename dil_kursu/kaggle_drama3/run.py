@@ -13,13 +13,17 @@ sh(f"wget -q -O {T}/ref.wav {RAW}/ses_deneme2/ref_tr_kadin.wav && wget -q -O {T}
 A = f"{T}/audio.cpp"
 sh(f"cd {T} && git clone -q --depth 1 --branch drama-3-native https://github.com/JarodMica/audio.cpp && cd audio.cpp && git -c submodule.external/audio.cpp-server-frontends.url=https://github.com/0xShug0/audio.cpp-server-frontends.git submodule update --init --recursive --depth 1 2>&1 | tail -5", timeout=1200)
 sh(f"sed -n 200,420p {A}/docs/models/fish_drama3.md; grep -n -i -E 'voice-ref|ref-text|prompt' {A}/docs/tts.md | head -40")
-sh(f"bash {A}/scripts/build_linux.sh --help 2>&1 | head -80")
-sh("ls -la /usr/local/cuda/lib64/stubs /usr/local/cuda/targets/x86_64-linux/lib/stubs 2>/dev/null | grep -i cuda; ls -la /usr/lib/x86_64-linux-gnu/libcuda* /usr/lib64-nvidia/libcuda* 2>/dev/null")
-stub = next((p for p in ["/usr/local/cuda/targets/x86_64-linux/lib/stubs/libcuda.so", "/usr/local/cuda/lib64/stubs/libcuda.so", "/usr/lib/x86_64-linux-gnu/libcuda.so", "/usr/lib/x86_64-linux-gnu/libcuda.so.1"] if os.path.exists(p)), "")
-LOG.write(f"cuda sürücü kütüphanesi: {stub}\n")
-EK = f'-DCUDA_cuda_driver_LIBRARY={stub}' if stub else ''
-os.environ["CMAKE_ARGS"] = EK
-rc, _ = sh(f"cd {A} && bash scripts/build_linux.sh --backend cuda --cuda-arch 75 --model-set custom --models fish_drama3 --target audiocpp_cli --jobs $(nproc) --cmake-arg='{EK}' 2>&1 | tail -60", timeout=5400)
+_, bul = sh("ldconfig -p | grep -i libcuda; find / -xdev -name 'libcuda.so*' 2>/dev/null | head -20")
+adaylar = [l.split("=>")[-1].strip() for l in bul.splitlines() if "libcuda.so" in l and "=>" in l] + [l.strip() for l in bul.splitlines() if l.startswith("/") and "libcuda.so" in l]
+adaylar = [p for p in adaylar if os.path.exists(p)]
+adaylar.sort(key=lambda p: "stubs" in p)
+stub = ""
+if adaylar:
+    os.makedirs(f"{T}/culib", exist_ok=True)
+    stub = f"{T}/culib/libcuda.so"
+    if not os.path.exists(stub): os.symlink(os.path.realpath(adaylar[0]), stub)
+LOG.write(f"cuda sürücü kütüphanesi: {adaylar[:4]} -> {stub}\n")
+EK = f"-DCUDA_cuda_driver_LIBRARY={stub} -DCMAKE_EXE_LINKER_FLAGS=-L{T}/culib -DCMAKE_SHARED_LINKER_FLAGS=-L{T}/culib" if stub else ""
 def cli_bul():
     for p in glob.glob(f"{A}/build*/**/audiocpp_cli", recursive=True):
         if os.path.isfile(p) and os.access(p, os.X_OK): return p
@@ -50,8 +54,7 @@ ORT = f"--task tts --family fish_drama3 --backend cuda --model {GG} --max-tokens
 for i, s in enumerate(M["tr"], 1):
     t0 = time.time()
     rc, out = sh(f'CUDA_VISIBLE_DEVICES=0 {CLI} {ORT} --text "{s}" --out {W}/ses/tr{i:02d}_varsayilan.wav 2>&1 | tail -25', timeout=1800)
-    rc, out = sh(f'CUDA_VISIBLE_DEVICES=0 {CLI} {ORT} --text "{s}" --voice-ref {T}/ref.wav --out {W}/ses/tr{i:02d}_ref.wav 2>&1 | tail -25', timeout=1800)
-    if i == 2 and not glob.glob(f"{W}/ses/*.wav"):
+    if i == 1 and not glob.glob(f"{W}/ses/*.wav"):
         break
 sh(f"ls -la {W}/ses")
 LOG.write("BİTTİ\n")
