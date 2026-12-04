@@ -31,6 +31,6 @@ jobs:
         run: |
           mkdir -p out && kaggle kernels output alpaygokce/drama3-turkce-deneme -p out || true
           ls -la out out/ses 2>/dev/null; tail -120 out/log.txt 2>/dev/null || true
-          zip -q -r kaggle_drama3.zip out || exit 0
+          python -m zipfile -c kaggle_drama3.zip out
           gh release delete ses-kaggle-drama3 --yes --cleanup-tag -R "$GITHUB_REPOSITORY" || true
           gh release create ses-kaggle-drama3 kaggle_drama3.zip --prerelease -R "$GITHUB_REPOSITORY" --title "Dil kursu: Kaggle Drama 3 denemesi" --notes "dil-kursu-pilot" --target dil-kursu-pilot
