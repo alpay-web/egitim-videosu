@@ -1,0 +1,36 @@
+name: Dil kursu - Kaggle Drama 3 denemesi
+on:
+  push:
+    branches: [dil-kursu-pilot]
+    paths: ["dil_kursu/kaggle_drama3/tetik.txt"]
+permissions:
+  contents: write
+jobs:
+  kaggle:
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    env:
+      KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q "kaggle>=1.8"
+      - name: Çekirdeği gönder
+        run: |
+          cd dil_kursu/kaggle_drama3
+          kaggle kernels push -p . --accelerator NvidiaTeslaT4 || kaggle kernels push -p .
+      - name: Bitmesini bekle
+        run: |
+          for i in $(seq 1 330); do
+            S=$(kaggle kernels status alpaygokce/drama3-turkce-deneme 2>&1 | tail -1); echo "$(date +%H:%M) $S"
+            echo "$S" | grep -qiE "complete|error|cancel" && break
+            sleep 60
+          done
+      - name: Çıktıyı al ve yayınla
+        if: always()
+        env: {GH_TOKEN: "${{ github.token }}"}
+        run: |
+          mkdir -p out && kaggle kernels output alpaygokce/drama3-turkce-deneme -p out || true
+          ls -la out out/ses 2>/dev/null; tail -120 out/log.txt 2>/dev/null || true
+          zip -q -r kaggle_drama3.zip out || exit 0
+          gh release delete ses-kaggle-drama3 --yes --cleanup-tag -R "$GITHUB_REPOSITORY" || true
+          gh release create ses-kaggle-drama3 kaggle_drama3.zip --prerelease -R "$GITHUB_REPOSITORY" --title "Dil kursu: Kaggle Drama 3 denemesi" --notes "dil-kursu-pilot" --target dil-kursu-pilot
