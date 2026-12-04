@@ -11,7 +11,7 @@ RAW = "https://raw.githubusercontent.com/alpay-web/egitim-videosu/dil-kursu-pilo
 sh(f"wget -q -O {T}/ref.wav {RAW}/ses_deneme2/ref_tr_kadin.wav && wget -q -O {T}/metin.json {RAW}/ses_deneme2/metin.json && ls -la {T}")
 # 1) audio.cpp (Drama 3 dalı) derle
 A = f"{T}/audio.cpp"
-sh(f"cd {T} && git clone -q --depth 1 --branch drama-3-native https://github.com/JarodMica/audio.cpp && cd audio.cpp && git -c submodule.external/audio.cpp-server-frontends.url=https://github.com/0xShug0/audio.cpp-server-frontends.git submodule update --init --recursive --depth 1 2>&1 | tail -5", timeout=1200)
+sh(f"cd {T} && git clone -q --depth 1 --branch docs/drama3-chunk-tuning https://github.com/JarodMica/audio.cpp && cd audio.cpp && git -c submodule.external/audio.cpp-server-frontends.url=https://github.com/0xShug0/audio.cpp-server-frontends.git submodule update --init --recursive --depth 1 2>&1 | tail -5", timeout=1200)
 sh(f"sed -n 200,420p {A}/docs/models/fish_drama3.md; grep -n -i -E 'voice-ref|ref-text|prompt' {A}/docs/tts.md | head -40")
 _, bul = sh("ldconfig -p | grep -i libcuda; find / -xdev -name 'libcuda.so*' 2>/dev/null | head -20")
 adaylar = [l.split("=>")[-1].strip() for l in bul.splitlines() if "libcuda.so" in l and "=>" in l] + [l.strip() for l in bul.splitlines() if l.startswith("/") and "libcuda.so" in l]
@@ -50,11 +50,25 @@ sh(f"ls -la {T}/model; du -sh {T}/model; free -g")
 M = json.load(open(f"{T}/metin.json", encoding="utf-8"))
 os.makedirs(f"{W}/ses", exist_ok=True)
 GG = f"{T}/model/{sec}"
-ORT = f"--task tts --family fish_drama3 --backend cuda --model {GG} --max-tokens 1500 --seed 123 --threads 4 --session-option moe_cpu_expert_layers=12 --session-option fish_drama3.context_length=2048"
-for i, s in enumerate(M["tr"], 1):
+ORT = f"--task tts --family fish_drama3 --backend cuda --model {GG} --max-tokens 1500 --seed 123 --threads 4 --session-option fish_drama3.cpu_expert_layers=12 --session-option fish_drama3.context_length=2048"
+REF_TR = "Merhaba, ben bu kursun anlatıcısıyım. Her gün biraz pratik yaparak İngilizcenizi adım adım geliştireceğiz. Acele etmeyin; dinleyin, tekrar edin ve kendinize güvenin."
+KLON = f'--voice-ref {T}/ref.wav --request-option reference_text="{REF_TR}"'
+SURE = {}
+def uret(ad, s, ek=""):
     t0 = time.time()
-    rc, out = sh(f'CUDA_VISIBLE_DEVICES=0 {CLI} {ORT} --text "{s}" --out {W}/ses/tr{i:02d}_varsayilan.wav 2>&1 | tail -25', timeout=1800)
-    if i == 1 and not glob.glob(f"{W}/ses/*.wav"):
-        break
+    sh(f'CUDA_VISIBLE_DEVICES=0 {CLI} {ORT} {ek} --text "{s}" --out {W}/ses/{ad}.wav 2>&1 | tail -25', timeout=1500)
+    if os.path.exists(f"{W}/ses/{ad}.wav"):
+        SURE[ad] = round(time.time() - t0, 1)
+        json.dump(SURE, open(f"{W}/sureler.json", "w"), indent=1)
+        return True
+    return False
+if uret("tr01_varsayilan", M["tr"][0]):
+    for i, s in enumerate(M["tr"], 1):
+        uret(f"tr{i:02d}_klon", s, KLON)
+    for i, s in enumerate(M["tr"][1:], 2):
+        uret(f"tr{i:02d}_varsayilan", s)
+    for i, s in enumerate(M["en"], 1):
+        uret(f"en{i:02d}_varsayilan", s)
+sh("ffprobe -v error -show_entries format=duration -of csv=p=0 " + " ".join(sorted(glob.glob(f"{W}/ses/*.wav"))) + " 2>&1 | head -40")
 sh(f"ls -la {W}/ses")
 LOG.write("BİTTİ\n")
