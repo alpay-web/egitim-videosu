@@ -50,25 +50,44 @@ sh(f"ls -la {T}/model; du -sh {T}/model; free -g")
 M = json.load(open(f"{T}/metin.json", encoding="utf-8"))
 os.makedirs(f"{W}/ses", exist_ok=True)
 GG = f"{T}/model/{sec}"
-ORT = f"--task tts --family fish_drama3 --backend cuda --model {GG} --max-tokens 1500 --seed 123 --threads 4 --session-option fish_drama3.cpu_expert_layers=12 --session-option fish_drama3.context_length=2048"
+TABAN = f"--family fish_drama3 --backend cuda --model {GG} --max-tokens 1500 --seed 123 --threads 4 --session-option fish_drama3.context_length=2048"
+# T4 gerçekte 14.9 GB: 12 katman sığmadı (kodek için 747 MB kalmadı). Sırayla daha az GPU belleği isteyen ayarlar.
+SECENEKLER = ["--session-option fish_drama3.cpu_expert_layers=16",
+              "--session-option fish_drama3.cpu_expert_layers=20",
+              "--session-option fish_drama3.cpu_expert_layers=24 --session-option fish_drama3.codec_backend=cpu"]
+ORT = "--task tts " + TABAN + " " + SECENEKLER[0]
 REF_TR = "Merhaba, ben bu kursun anlatıcısıyım. Her gün biraz pratik yaparak İngilizcenizi adım adım geliştireceğiz. Acele etmeyin; dinleyin, tekrar edin ve kendinize güvenin."
-KLON = f'--voice-ref {T}/ref.wav --request-option reference_text="{REF_TR}"'
+KLON = f'--task clon --voice-ref {T}/ref.wav --request-option reference_text="{REF_TR}"'
 SURE = {}
 def uret(ad, s, ek=""):
     t0 = time.time()
-    sh(f'CUDA_VISIBLE_DEVICES=0 {CLI} {ORT} {ek} --text "{s}" --out {W}/ses/{ad}.wav 2>&1 | tail -25', timeout=1500)
+    o = ORT.replace("--task tts ", "") if "--task " in ek else ORT
+    sh(f'CUDA_VISIBLE_DEVICES=0 {CLI} {o} {ek} --text "{s}" --out {W}/ses/{ad}.wav 2>&1 | tail -25', timeout=1500)
     if os.path.exists(f"{W}/ses/{ad}.wav"):
         SURE[ad] = round(time.time() - t0, 1)
         json.dump(SURE, open(f"{W}/sureler.json", "w"), indent=1)
         return True
     return False
-if uret("tr01_varsayilan", M["tr"][0]):
+ok = False
+for sec_ in SECENEKLER:
+    ORT = "--task tts " + TABAN + " " + sec_
+    LOG.write(f"\n### deneme ayarı: {sec_}\n")
+    if uret("tr01_varsayilan", M["tr"][0]):
+        ok = True; LOG.write(f"### ÇALIŞAN AYAR: {sec_}\n"); break
+if ok:
+    if not uret("tr01_klon", M["tr"][0], KLON):
+        KLON = KLON.replace("--task clon ", "--task tts ")
+        LOG.write("### clon görevi olmadı, tts + voice-ref deneniyor\n")
+        o2 = ORT.replace("--task tts ", "")
+        ORT = o2
     for i, s in enumerate(M["tr"], 1):
+        if i == 1 and os.path.exists(f"{W}/ses/tr01_klon.wav"): continue
         uret(f"tr{i:02d}_klon", s, KLON)
+    ORT = "--task tts " + TABAN + " " + sec_
     for i, s in enumerate(M["tr"][1:], 2):
         uret(f"tr{i:02d}_varsayilan", s)
     for i, s in enumerate(M["en"], 1):
         uret(f"en{i:02d}_varsayilan", s)
-sh("ffprobe -v error -show_entries format=duration -of csv=p=0 " + " ".join(sorted(glob.glob(f"{W}/ses/*.wav"))) + " 2>&1 | head -40")
+for f in sorted(glob.glob(f"{W}/ses/*.wav")): sh(f"ffprobe -v error -show_entries format=duration -of csv=p=0 {f}")
 sh(f"ls -la {W}/ses")
 LOG.write("BİTTİ\n")
