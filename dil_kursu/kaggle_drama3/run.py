@@ -63,6 +63,7 @@ def uret(ad, s, ek=""):
     t0 = time.time()
     o = ORT.replace("--task tts ", "") if "--task " in ek else ORT
     if "--seed " in ek: o = o.replace("--seed 123 ", "")
+    o = o.replace("--max-tokens 1500", f"--max-tokens {min(1500, len(s) * 3 + 80)}")  # kaçak üretimi önle
     sh(f'CUDA_VISIBLE_DEVICES=0 {CLI} {o} {ek} --text "{s}" --out {W}/ses/{ad}.wav 2>&1 | tail -25', timeout=1500)
     if os.path.exists(f"{W}/ses/{ad}.wav"):
         SURE[ad] = round(time.time() - t0, 1)
