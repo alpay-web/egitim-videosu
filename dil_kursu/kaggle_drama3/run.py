@@ -62,23 +62,57 @@ SURE = {}
 def uret(ad, s, ek=""):
     t0 = time.time()
     o = ORT.replace("--task tts ", "") if "--task " in ek else ORT
+    if "--seed " in ek: o = o.replace("--seed 123 ", "")
     sh(f'CUDA_VISIBLE_DEVICES=0 {CLI} {o} {ek} --text "{s}" --out {W}/ses/{ad}.wav 2>&1 | tail -25', timeout=1500)
     if os.path.exists(f"{W}/ses/{ad}.wav"):
         SURE[ad] = round(time.time() - t0, 1)
         json.dump(SURE, open(f"{W}/sureler.json", "w"), indent=1)
         return True
     return False
-# Tur 2: başka seslerin kopyası (lisanslı yapay seslerden referans)
-sh(f"mkdir -p {T}/refs && cd {T}/refs && wget -q {RAW}/ses_deneme2/refs/refs.json && ls -la")
-REFS = json.load(open(f"{T}/refs/refs.json", encoding="utf-8"))
-ORT = "--task tts " + TABAN + " --session-option fish_drama3.cpu_expert_layers=20"
-for ad, r in REFS.items():
-    sh(f"cd {T}/refs && wget -q {RAW}/ses_deneme2/refs/{ad}.wav")
-    rm = r["metin"]
-    ek = f'--task clon --voice-ref {T}/refs/{ad}.wav --request-option reference_text="{rm}"'
-    for i, s_ in enumerate(M[r["dil"]], 1):
-        if not uret(f"{ad}_{i:02d}", s_, ek) and i == 1:
-            break
+sh(f"wget -q -O {T}/gorev.txt {RAW}/kaggle_drama3/gorev.txt; cat {T}/gorev.txt")
+GOREV = open(f"{T}/gorev.txt").read().strip() if os.path.exists(f"{T}/gorev.txt") else "refs"
+if GOREV == "refs":
+    # Tur 2: başka seslerin kopyası (lisanslı yapay seslerden referans)
+    sh(f"mkdir -p {T}/refs && cd {T}/refs && wget -q {RAW}/ses_deneme2/refs/refs.json && ls -la")
+    REFS = json.load(open(f"{T}/refs/refs.json", encoding="utf-8"))
+    ORT = "--task tts " + TABAN + " --session-option fish_drama3.cpu_expert_layers=20"
+    for ad, r in REFS.items():
+        sh(f"cd {T}/refs && wget -q {RAW}/ses_deneme2/refs/{ad}.wav")
+        rm = r["metin"]
+        ek = f'--task clon --voice-ref {T}/refs/{ad}.wav --request-option reference_text="{rm}"'
+        for i, s_ in enumerate(M[r["dil"]], 1):
+            if not uret(f"{ad}_{i:02d}", s_, ek) and i == 1:
+                break
+elif GOREV == "telaffuz":
+    # Seçilen ses (Ses 2: kadın referansın kopyası) ile okunuş adaylarını üret, Whisper large-v3 ile kontrol et
+    ORT = "--task tts " + TABAN + " --session-option fish_drama3.cpu_expert_layers=20"
+    sh(f"wget -q -O {T}/test.json {RAW}/telaffuz/test.json && wget -q -O {T}/normal.py {RAW}/telaffuz/normal.py && wget -q -O {T}/sozluk.json {RAW}/telaffuz/sozluk.json")
+    TEST = json.load(open(f"{T}/test.json", encoding="utf-8"))
+    for k, x in enumerate(TEST, 1):
+        for tohum in (123, 7):
+            uret(f"t{k:02d}_s{tohum}", x["metin"], KLON + f" --seed {tohum}")
+    sh("pip -q install faster-whisper")
+    import subprocess as _sp
+    kod = f"""
+import json, glob, os, sys, difflib, re
+sys.path.insert(0, '{T}'); import normal
+from faster_whisper import WhisperModel
+m = WhisperModel('large-v3', device='cuda', compute_type='float16')
+TEST = json.load(open('{T}/test.json', encoding='utf-8')); out = []
+def kanon(s):
+    s = normal.okunus(s).lower().replace('â','a').replace('î','i').replace('û','u')
+    return re.sub(r"[^a-zçğıöşü ]", " ", s).split()
+for k, x in enumerate(TEST, 1):
+    for f in sorted(glob.glob(f'{W}/ses/t{{k:02d}}_s*.wav')):
+        seg, _ = m.transcribe(f, language='tr', beam_size=5)
+        y = ' '.join(s.text.strip() for s in seg)
+        r = difflib.SequenceMatcher(None, kanon(x['orijinal']), kanon(y)).ratio()
+        out.append(dict(x, dosya=os.path.basename(f), whisper=y, puan=round(r, 3)))
+        print(round(r,2), x['anahtar'], x['aday'], '|', y, flush=True)
+json.dump(out, open('{W}/telaffuz_sonuc.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+"""
+    open(f"{T}/wh.py", "w", encoding="utf-8").write(kod)
+    sh(f"CUDA_VISIBLE_DEVICES=1 python {T}/wh.py 2>&1 | grep -v Warning | tail -120", timeout=3600)
 for f in sorted(glob.glob(f"{W}/ses/*.wav")): sh(f"ffprobe -v error -show_entries format=duration -of csv=p=0 {f}")
 sh(f"ls -la {W}/ses")
 LOG.write("BİTTİ\n")

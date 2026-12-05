@@ -1,0 +1,290 @@
+[
+ {
+  "anahtar": "C1",
+  "aday": "ce bir",
+  "orijinal": "Bu ders, C1 seviyesi, ikinci ders.",
+  "metin": "Bu ders, ce bir seviyesi, ikinci ders."
+ },
+ {
+  "anahtar": "C1",
+  "aday": "si bir",
+  "orijinal": "Bu ders, C1 seviyesi, ikinci ders.",
+  "metin": "Bu ders, si bir seviyesi, ikinci ders."
+ },
+ {
+  "anahtar": "C1",
+  "aday": "Ce, bir",
+  "orijinal": "Bu ders, C1 seviyesi, ikinci ders.",
+  "metin": "Bu ders, Ce, bir seviyesi, ikinci ders."
+ },
+ {
+  "anahtar": "B1",
+  "aday": "be bir",
+  "orijinal": "Bu ders, B1 seviyesi, ikinci ders.",
+  "metin": "Bu ders, be bir seviyesi, ikinci ders."
+ },
+ {
+  "anahtar": "B1",
+  "aday": "bi bir",
+  "orijinal": "Bu ders, B1 seviyesi, ikinci ders.",
+  "metin": "Bu ders, bi bir seviyesi, ikinci ders."
+ },
+ {
+  "anahtar": "B2",
+  "aday": "be iki",
+  "orijinal": "Bu ders, B2 seviyesi, ikinci ders.",
+  "metin": "Bu ders, be iki seviyesi, ikinci ders."
+ },
+ {
+  "anahtar": "B2",
+  "aday": "bi iki",
+  "orijinal": "Bu ders, B2 seviyesi, ikinci ders.",
+  "metin": "Bu ders, bi iki seviyesi, ikinci ders."
+ },
+ {
+  "anahtar": "A1",
+  "aday": "a bir",
+  "orijinal": "Bu ders, A1 seviyesi, ikinci ders.",
+  "metin": "Bu ders, a bir seviyesi, ikinci ders."
+ },
+ {
+  "anahtar": "A2",
+  "aday": "a iki",
+  "orijinal": "Bu ders, A2 seviyesi, ikinci ders.",
+  "metin": "Bu ders, a iki seviyesi, ikinci ders."
+ },
+ {
+  "anahtar": "IELTS",
+  "aday": "ayelts",
+  "orijinal": "IELTS konuşma sınavında çok sık sorulur.",
+  "metin": "Ayelts konuşma sınavında çok sık sorulur."
+ },
+ {
+  "anahtar": "IELTS",
+  "aday": "ay elts",
+  "orijinal": "IELTS konuşma sınavında çok sık sorulur.",
+  "metin": "Ay elts konuşma sınavında çok sık sorulur."
+ },
+ {
+  "anahtar": "IELTS",
+  "aday": "IELTS",
+  "orijinal": "IELTS konuşma sınavında çok sık sorulur.",
+  "metin": "IELTS konuşma sınavında çok sık sorulur."
+ },
+ {
+  "anahtar": "YDS",
+  "aday": "ye de se",
+  "orijinal": "Şimdi YDS tarzı bir kelime sorusu.",
+  "metin": "Şimdi ye de se tarzı bir kelime sorusu."
+ },
+ {
+  "anahtar": "YDS",
+  "aday": "YDS",
+  "orijinal": "Şimdi YDS tarzı bir kelime sorusu.",
+  "metin": "Şimdi YDS tarzı bir kelime sorusu."
+ },
+ {
+  "anahtar": "YDS",
+  "aday": "Ye-De-Se",
+  "orijinal": "Şimdi YDS tarzı bir kelime sorusu.",
+  "metin": "Şimdi Ye-De-Se tarzı bir kelime sorusu."
+ },
+ {
+  "anahtar": "Kate",
+  "aday": "Keyt",
+  "orijinal": "Kate nasıl bir hata yaptı?",
+  "metin": "Keyt nasıl bir hata yaptı?"
+ },
+ {
+  "anahtar": "Kate",
+  "aday": "Kate",
+  "orijinal": "Kate nasıl bir hata yaptı?",
+  "metin": "Kate nasıl bir hata yaptı?"
+ },
+ {
+  "anahtar": "Sam",
+  "aday": "Sem",
+  "orijinal": "Sam'in ailesi nerede kaldı?",
+  "metin": "Semin ailesi nerede kaldı?"
+ },
+ {
+  "anahtar": "Sam",
+  "aday": "Sam",
+  "orijinal": "Sam'in ailesi nerede kaldı?",
+  "metin": "Samin ailesi nerede kaldı?"
+ },
+ {
+  "anahtar": "Tom",
+  "aday": "Tom",
+  "orijinal": "Tom hangi çalgıyı çalıyor?",
+  "metin": "Tom hangi çalgıyı çalıyor?"
+ },
+ {
+  "anahtar": "Brown",
+  "aday": "Braun",
+  "orijinal": "Mr Brown şehirde ne zamandır yaşıyor?",
+  "metin": "Mister Braun şehirde ne zamandır yaşıyor?"
+ },
+ {
+  "anahtar": "Brown",
+  "aday": "Brown",
+  "orijinal": "Mr Brown şehirde ne zamandır yaşıyor?",
+  "metin": "Mister Brown şehirde ne zamandır yaşıyor?"
+ },
+ {
+  "anahtar": "Anna",
+  "aday": "Ana",
+  "orijinal": "Anna ilk gün nasıl hissetti?",
+  "metin": "Ana ilk gün nasıl hissetti?"
+ },
+ {
+  "anahtar": "Jack",
+  "aday": "Cek",
+  "orijinal": "Burası Jack'in yaptığı ev.",
+  "metin": "Burası Cekin yaptığı ev."
+ },
+ {
+  "anahtar": "Green",
+  "aday": "Grin",
+  "orijinal": "Bayan Green hızlı konuşuyor mu?",
+  "metin": "Bayan Grin hızlı konuşuyor mu?"
+ },
+ {
+  "anahtar": "Scrum",
+  "aday": "Skram",
+  "orijinal": "Günlük Scrum toplantısı on beş dakika sürüyor.",
+  "metin": "Günlük Skram toplantısı on beş dakika sürüyor."
+ },
+ {
+  "anahtar": "podcast",
+  "aday": "podkest",
+  "orijinal": "Şimdi bir psikoloji podcast'inden kısa bir bölüm dinleyeceksiniz.",
+  "metin": "Şimdi bir psikoloji podkestinden kısa bir bölüm dinleyeceksiniz."
+ },
+ {
+  "anahtar": "podcast",
+  "aday": "podcast",
+  "orijinal": "Şimdi bir psikoloji podcast'inden kısa bir bölüm dinleyeceksiniz.",
+  "metin": "Şimdi bir psikoloji podcastinden kısa bir bölüm dinleyeceksiniz."
+ },
+ {
+  "anahtar": "web",
+  "aday": "veb",
+  "orijinal": "Pek çok web sitesi tık tuzağına dayanıyor.",
+  "metin": "Pek çok veb sitesi tık tuzağına dayanıyor."
+ },
+ {
+  "anahtar": "web",
+  "aday": "web",
+  "orijinal": "Pek çok web sitesi tık tuzağına dayanıyor.",
+  "metin": "Pek çok web sitesi tık tuzağına dayanıyor."
+ },
+ {
+  "anahtar": "BBC",
+  "aday": "bi bi si",
+  "orijinal": "BBC bir kamu yayın kuruluşudur.",
+  "metin": "Bi bi si bir kamu yayın kuruluşudur."
+ },
+ {
+  "anahtar": "UNESCO",
+  "aday": "Yunesko",
+  "orijinal": "UNESCO tarihi alanlar için çalışıyor; amacı onları korumak.",
+  "metin": "Yunesko tarihi alanlar için çalışıyor; amacı onları korumak."
+ },
+ {
+  "anahtar": "AB",
+  "aday": "a be",
+  "orijinal": "AB dışından gelen mallar için gümrük vergisi ödemeniz gerekiyor.",
+  "metin": "A be dışından gelen mallar için gümrük vergisi ödemeniz gerekiyor."
+ },
+ {
+  "anahtar": "hâlâ",
+  "aday": "hâlâ",
+  "orijinal": "Açlık hâlâ küresel bir sorun.",
+  "metin": "Açlık hâlâ küresel bir sorun."
+ },
+ {
+  "anahtar": "hâlâ",
+  "aday": "hala",
+  "orijinal": "Açlık hâlâ küresel bir sorun.",
+  "metin": "Açlık hala küresel bir sorun."
+ },
+ {
+  "anahtar": "resmî",
+  "aday": "resmî",
+  "orijinal": "resmî tatil, millî bayram.",
+  "metin": "Resmî tatil, millî bayram."
+ },
+ {
+  "anahtar": "resmî",
+  "aday": "resmi",
+  "orijinal": "resmî tatil, millî bayram.",
+  "metin": "Resmi tatil, millî bayram."
+ },
+ {
+  "anahtar": "hikâye",
+  "aday": "hikâye",
+  "orijinal": "Bu hikâye sprinte hazır mı?",
+  "metin": "Bu hikâye sprinte hazır mı?"
+ },
+ {
+  "anahtar": "hikâye",
+  "aday": "hikaye",
+  "orijinal": "Bu hikâye sprinte hazır mı?",
+  "metin": "Bu hikaye sprinte hazır mı?"
+ },
+ {
+  "anahtar": "kâr",
+  "aday": "kâr",
+  "orijinal": "Şirket iki milyon kâr etti.",
+  "metin": "Şirket iki milyon kâr etti."
+ },
+ {
+  "anahtar": "kâr",
+  "aday": "kâar",
+  "orijinal": "Şirket iki milyon kâr etti.",
+  "metin": "Şirket iki milyon kâar etti."
+ },
+ {
+  "anahtar": "zekâ",
+  "aday": "zekâ",
+  "orijinal": "Yapay zekâ iş piyasasını değiştiriyor.",
+  "metin": "Yapay zekâ iş piyasasını değiştiriyor."
+ },
+ {
+  "anahtar": "zekâ",
+  "aday": "zeka",
+  "orijinal": "Yapay zekâ iş piyasasını değiştiriyor.",
+  "metin": "Yapay zeka iş piyasasını değiştiriyor."
+ },
+ {
+  "anahtar": "sayı",
+  "aday": null,
+  "orijinal": "Köprü 1973'te inşa edildi.",
+  "metin": "Köprü bin dokuz yüz yetmiş üçte inşa edildi."
+ },
+ {
+  "anahtar": "sayı",
+  "aday": null,
+  "orijinal": "Bu ev 1990'da inşa edildi.",
+  "metin": "Bu ev bin dokuz yüz doksanda inşa edildi."
+ },
+ {
+  "anahtar": "C1",
+  "aday": "ce bir",
+  "orijinal": "Bu ders, Genel İngilizce, C1 seviyesi, 13. ders.",
+  "metin": "Bu ders, Genel İngilizce, ce bir seviyesi, on üçüncü ders."
+ },
+ {
+  "anahtar": "C1",
+  "aday": "si bir",
+  "orijinal": "Bu ders, Genel İngilizce, C1 seviyesi, 13. ders.",
+  "metin": "Bu ders, Genel İngilizce, si bir seviyesi, on üçüncü ders."
+ },
+ {
+  "anahtar": "C1",
+  "aday": "Ce, bir",
+  "orijinal": "Bu ders, Genel İngilizce, C1 seviyesi, 13. ders.",
+  "metin": "Bu ders, Genel İngilizce, Ce, bir seviyesi, on üçüncü ders."
+ }
+]
