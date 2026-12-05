@@ -1,0 +1,15 @@
+name: Dil kursu - Kaggle durum
+on:
+  push:
+    branches: [dil-kursu-pilot]
+    paths: ["dil_kursu/kaggle_drama3/durum.txt"]
+jobs:
+  durum:
+    runs-on: ubuntu-latest
+    env:
+      KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
+    steps:
+      - run: pip install -q "kaggle>=1.8"
+      - run: |
+          kaggle kernels status alpaygokce/drama3-turkce-deneme || true
+          kaggle kernels logs alpaygokce/drama3-turkce-deneme 2>&1 | tail -c 20000 || true
