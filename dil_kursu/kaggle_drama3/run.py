@@ -30,7 +30,7 @@ def cli_bul():
     return ""
 CLI = cli_bul()
 if not CLI:
-    rc, _ = sh(f"cd {A} && cmake -S . -B build/el -DCMAKE_BUILD_TYPE=Release -DENGINE_ENABLE_CUDA=ON -DCMAKE_CUDA_ARCHITECTURES=75 {EK} -DAUDIOCPP_MODEL_SET=custom -DAUDIOCPP_MODELS=fish_drama3 2>&1 | tail -30 && cmake --build build/el --target audiocpp_cli -j $(nproc) 2>&1 | tail -40", timeout=5400)
+    rc, _ = sh(f"cd {A} && cmake -S . -B build/el -DCMAKE_BUILD_TYPE=Release -DENGINE_ENABLE_CUDA=ON -DCMAKE_CUDA_ARCHITECTURES=60 {EK} -DAUDIOCPP_MODEL_SET=custom -DAUDIOCPP_MODELS=fish_drama3 2>&1 | tail -30 && cmake --build build/el --target audiocpp_cli -j $(nproc) 2>&1 | tail -40", timeout=5400)
     CLI = cli_bul()
 LOG.write(f"CLI = {CLI}\n")
 if not CLI:
@@ -72,7 +72,7 @@ def uret(ad, s, ek=""):
     return False
 sh(f"wget -q -O {T}/gorev.txt {RAW}/kaggle_drama3/gorev.txt; cat {T}/gorev.txt")
 GOREV = open(f"{T}/gorev.txt").read().strip() if os.path.exists(f"{T}/gorev.txt") else "refs"
-if GOREV == "refs":
+if "refs" in GOREV:
     # Tur 2: başka seslerin kopyası (lisanslı yapay seslerden referans)
     sh(f"mkdir -p {T}/refs && cd {T}/refs && wget -q {RAW}/ses_deneme2/refs/refs.json && ls -la")
     REFS = json.load(open(f"{T}/refs/refs.json", encoding="utf-8"))
@@ -84,7 +84,7 @@ if GOREV == "refs":
         for i, s_ in enumerate(M[r["dil"]], 1):
             if not uret(f"{ad}_{i:02d}", s_, ek) and i == 1:
                 break
-elif GOREV == "telaffuz":
+if "telaffuz" in GOREV:
     # Seçilen ses (Ses 2: kadın referansın kopyası) ile okunuş adaylarını üret, Whisper large-v3 ile kontrol et
     ORT = "--task tts " + TABAN + " --session-option fish_drama3.cpu_expert_layers=20"
     sh(f"wget -q -O {T}/test.json {RAW}/telaffuz/test.json && wget -q -O {T}/normal.py {RAW}/telaffuz/normal.py && wget -q -O {T}/sozluk.json {RAW}/telaffuz/sozluk.json")
@@ -93,6 +93,7 @@ elif GOREV == "telaffuz":
         for tohum in (123, 7):
             uret(f"t{k:02d}_s{tohum}", x["metin"], KLON + f" --seed {tohum}")
     sh("pip -q install faster-whisper")
+    _, _g = sh("nvidia-smi -L"); WGPU = "1" if _g.count("GPU ") > 1 else "0"
     import subprocess as _sp
     kod = f"""
 import json, glob, os, sys, difflib, re
@@ -113,7 +114,7 @@ for k, x in enumerate(TEST, 1):
 json.dump(out, open('{W}/telaffuz_sonuc.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 """
     open(f"{T}/wh.py", "w", encoding="utf-8").write(kod)
-    sh(f"CUDA_VISIBLE_DEVICES=1 python {T}/wh.py 2>&1 | grep -v Warning | tail -120", timeout=3600)
+    sh(f"CUDA_VISIBLE_DEVICES={WGPU} python {T}/wh.py 2>&1 | grep -v Warning | tail -120", timeout=3600)
 for f in sorted(glob.glob(f"{W}/ses/*.wav")): sh(f"ffprobe -v error -show_entries format=duration -of csv=p=0 {f}")
 sh(f"ls -la {W}/ses")
 LOG.write("BİTTİ\n")
