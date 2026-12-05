@@ -13,7 +13,7 @@ jobs:
       - run: pip install -q "kaggle>=1.8"
       - working-directory: dil_kursu/kaggle_test
         run: |
-          kaggle kernels push -p . || true
-          for i in $(seq 1 20); do sleep 30; S=$(kaggle kernels status alpaygokce/kuyruk-test 2>&1 | tail -1); echo "$(date +%H:%M:%S) $S"; echo "$S" | grep -qiE "complete|error|cancel" && break; done
-          kaggle kernels logs alpaygokce/kuyruk-test 2>&1 | tail -c 3000 || true
+          kaggle kernels push -p . --accelerator NvidiaTeslaT4 || true
+          for i in $(seq 1 20); do sleep 30; S=$(kaggle kernels status alpaygokce/kuyruk-test-gpu 2>&1 | tail -1); echo "$(date +%H:%M:%S) $S"; echo "$S" | grep -qiE "complete|error|cancel" && break; done
+          kaggle kernels logs alpaygokce/kuyruk-test-gpu 2>&1 | tail -c 3000 || true
           kaggle kernels list --mine 2>&1 | head -20 || true
