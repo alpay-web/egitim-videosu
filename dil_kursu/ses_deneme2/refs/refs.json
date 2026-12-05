@@ -1,0 +1,22 @@
+{
+ "tr_erkek_1": {
+  "dil": "tr",
+  "metin": "Şimdi yeni kelimeleri öğreneceğiz. Önce kelimeyi duyacaksınız, sonra örnek cümleyi. Şimdi bir iş analistinin İngilizce yolculuğunu anlattığı kısa bir bölüm dinleyeceksiniz. Sıra sizde. Yirmi saniyeniz var. Başlayın."
+ },
+ "tr_erkek_2": {
+  "dil": "tr",
+  "metin": "Şimdi yeni kelimeleri öğreneceğiz. Önce kelimeyi duyacaksınız, sonra örnek cümleyi. Şimdi bir iş analistinin İngilizce yolculuğunu anlattığı kısa bir bölüm dinleyeceksiniz. Sıra sizde. Yirmi saniyeniz var. Başlayın."
+ },
+ "en_erkek_Hugh": {
+  "dil": "en",
+  "metin": "When I began this course, my goal was modest: to understand meetings in English without feeling lost. In terms of time, I could only give it about thirty minutes a day, usually on the way to work."
+ },
+ "en_erkek_Easton": {
+  "dil": "en",
+  "metin": "When I began this course, my goal was modest: to understand meetings in English without feeling lost. In terms of time, I could only give it about thirty minutes a day, usually on the way to work."
+ },
+ "en_kadin_Maeve": {
+  "dil": "en",
+  "metin": "When I began this course, my goal was modest: to understand meetings in English without feeling lost. In terms of time, I could only give it about thirty minutes a day, usually on the way to work."
+ }
+}

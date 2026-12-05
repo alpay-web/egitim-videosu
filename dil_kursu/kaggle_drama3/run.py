@@ -68,26 +68,17 @@ def uret(ad, s, ek=""):
         json.dump(SURE, open(f"{W}/sureler.json", "w"), indent=1)
         return True
     return False
-ok = False
-for sec_ in SECENEKLER:
-    ORT = "--task tts " + TABAN + " " + sec_
-    LOG.write(f"\n### deneme ayarı: {sec_}\n")
-    if uret("tr01_varsayilan", M["tr"][0]):
-        ok = True; LOG.write(f"### ÇALIŞAN AYAR: {sec_}\n"); break
-if ok:
-    if not uret("tr01_klon", M["tr"][0], KLON):
-        KLON = KLON.replace("--task clon ", "--task tts ")
-        LOG.write("### clon görevi olmadı, tts + voice-ref deneniyor\n")
-        o2 = ORT.replace("--task tts ", "")
-        ORT = o2
-    for i, s in enumerate(M["tr"], 1):
-        if i == 1 and os.path.exists(f"{W}/ses/tr01_klon.wav"): continue
-        uret(f"tr{i:02d}_klon", s, KLON)
-    ORT = "--task tts " + TABAN + " " + sec_
-    for i, s in enumerate(M["tr"][1:], 2):
-        uret(f"tr{i:02d}_varsayilan", s)
-    for i, s in enumerate(M["en"], 1):
-        uret(f"en{i:02d}_varsayilan", s)
+# Tur 2: başka seslerin kopyası (lisanslı yapay seslerden referans)
+sh(f"mkdir -p {T}/refs && cd {T}/refs && wget -q {RAW}/ses_deneme2/refs/refs.json && ls -la")
+REFS = json.load(open(f"{T}/refs/refs.json", encoding="utf-8"))
+ORT = "--task tts " + TABAN + " --session-option fish_drama3.cpu_expert_layers=20"
+for ad, r in REFS.items():
+    sh(f"cd {T}/refs && wget -q {RAW}/ses_deneme2/refs/{ad}.wav")
+    rm = r["metin"]
+    ek = f'--task clon --voice-ref {T}/refs/{ad}.wav --request-option reference_text="{rm}"'
+    for i, s_ in enumerate(M[r["dil"]], 1):
+        if not uret(f"{ad}_{i:02d}", s_, ek) and i == 1:
+            break
 for f in sorted(glob.glob(f"{W}/ses/*.wav")): sh(f"ffprobe -v error -show_entries format=duration -of csv=p=0 {f}")
 sh(f"ls -la {W}/ses")
 LOG.write("BİTTİ\n")
