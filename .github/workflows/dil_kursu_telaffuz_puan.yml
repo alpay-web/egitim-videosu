@@ -13,7 +13,7 @@ jobs:
       GH_TOKEN: ${{ github.token }}
     steps:
       - uses: actions/checkout@v4
-      - run: pip install -q faster-whisper
+      - run: pip install -q faster-whisper soundfile scipy
       - run: |
           id=$(gh api repos/${{ github.repository }}/releases/tags/ses-kaggle-drama3 --jq '.assets[0].id')
           gh api -H "Accept: application/octet-stream" repos/${{ github.repository }}/releases/assets/$id > k.zip
