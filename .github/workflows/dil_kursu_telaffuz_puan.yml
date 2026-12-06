@@ -1,0 +1,24 @@
+name: Dil kursu - Telaffuz puanlama
+on:
+  push:
+    branches: [dil-kursu-pilot]
+    paths: ["dil_kursu/telaffuz/puanla.py"]
+permissions:
+  contents: write
+jobs:
+  puan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q faster-whisper
+      - run: |
+          id=$(gh api repos/${{ github.repository }}/releases/tags/ses-kaggle-drama3 --jq '.assets[0].id')
+          gh api -H "Accept: application/octet-stream" repos/${{ github.repository }}/releases/assets/$id > k.zip
+          python -m zipfile -e k.zip kg
+          python dil_kursu/telaffuz/puanla.py kg/out/ses
+      - run: |
+          gh release delete telaffuz-sonuc -y --cleanup-tag 2>/dev/null || true
+          gh release create telaffuz-sonuc telaffuz_sonuc.json --target dil-kursu-pilot --prerelease -t telaffuz-sonuc -n "Whisper puanları"
