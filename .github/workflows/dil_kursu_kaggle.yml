@@ -17,7 +17,7 @@ jobs:
       - name: Çekirdeği gönder
         run: |
           cd dil_kursu/kaggle_drama3
-          kaggle kernels push -p . --accelerator NvidiaTeslaP100 || kaggle kernels push -p .
+          kaggle kernels push -p . --accelerator NvidiaTeslaT4 || kaggle kernels push -p .
       - name: Bitmesini bekle
         run: |
           for i in $(seq 1 330); do

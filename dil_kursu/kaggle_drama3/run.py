@@ -30,7 +30,7 @@ def cli_bul():
     return ""
 CLI = cli_bul()
 if not CLI:
-    rc, _ = sh(f"cd {A} && cmake -S . -B build/el -DCMAKE_BUILD_TYPE=Release -DENGINE_ENABLE_CUDA=ON -DCMAKE_CUDA_ARCHITECTURES=60 {EK} -DAUDIOCPP_MODEL_SET=custom -DAUDIOCPP_MODELS=fish_drama3 2>&1 | tail -30 && cmake --build build/el --target audiocpp_cli -j $(nproc) 2>&1 | tail -40", timeout=5400)
+    rc, _ = sh(f"cd {A} && cmake -S . -B build/el -DCMAKE_BUILD_TYPE=Release -DENGINE_ENABLE_CUDA=ON -DCMAKE_CUDA_ARCHITECTURES=75 {EK} -DAUDIOCPP_MODEL_SET=custom -DAUDIOCPP_MODELS=fish_drama3 2>&1 | tail -30 && cmake --build build/el --target audiocpp_cli -j $(nproc) 2>&1 | tail -40", timeout=5400)
     CLI = cli_bul()
 LOG.write(f"CLI = {CLI}\n")
 if not CLI:
