@@ -5,3 +5,4 @@
 - Videolar: 3 saatlik parçalar, dersler + günlük tekrarlar (uygulamadaki dinleme sırası), tek oynatma listesi (~83 video).
 - Görüntü: sabit kapak + o an çalan dersin adı/seviyesi; açıklamada bölüm zaman damgaları.
 - Okunuş onayı: C1 = "Ce, bir", B1 = "be bir", B2 = "be iki" (7 Aralık).
+- İngilizce hız: %85 (atempo 0.85; yavaş tekrarlar en az %75). Kullanıcı seçimi 7 Aralık.
