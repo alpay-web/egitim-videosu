@@ -115,6 +115,29 @@ json.dump(out, open('{W}/telaffuz_sonuc.json', 'w', encoding='utf-8'), ensure_as
 """
     open(f"{T}/wh.py", "w", encoding="utf-8").write(kod)
     sh(f"CUDA_VISIBLE_DEVICES={WGPU} python {T}/wh.py 2>&1 | grep -v Warning | tail -120", timeout=3600)
+if "onizleme" in GOREV:
+    # Tek oturumda çok istek: model bir kez yüklenir (--request-sequence)
+    sh(f"wget -q -O {T}/istek.json {RAW}/onizleme/istek.json && wget -q -O {T}/ref_en.wav {RAW}/ses_deneme2/refs/en_erkek_Easton.wav")
+    IST = json.load(open(f"{T}/istek.json", encoding="utf-8"))["istekler"]
+    seq = []
+    for r in IST:
+        seq.append({"id": r["id"], "text": r["text"], "seed": r["seed"], "max_tokens": r["max_tokens"],
+                    "voice_ref": f"{T}/ref.wav" if r["voice_ref"] == "REF_TR" else f"{T}/ref_en.wav",
+                    "options": {"reference_text": r["reference_text"]}})
+    json.dump({"requests": seq}, open(f"{T}/seq.json", "w", encoding="utf-8"), ensure_ascii=False)
+    os.makedirs(f"{W}/ses", exist_ok=True)
+    t0 = time.time()
+    sh(f"CUDA_VISIBLE_DEVICES=0 {CLI} --task clon --family fish_drama3 --backend cuda --model {GG} --threads 4 "
+       f"--session-option fish_drama3.cpu_expert_layers=20 --session-option fish_drama3.context_length=2048 "
+       f"--request-sequence {T}/seq.json --out-dir {W}/ses --batch-manifest-out {W}/manifest.json --metrics 2>&1 | tail -60", timeout=7200)
+    LOG.write(f"### toplu üretim {round(time.time()-t0)} sn, {len(glob.glob(W + '/ses/*.wav'))} dosya\n")
+    if not glob.glob(f"{W}/ses/*.wav"):
+        LOG.write("### toplu üretim olmadı, tek tek deneniyor\n")
+        ORT = "--task tts " + TABAN + " --session-option fish_drama3.cpu_expert_layers=20"
+        for r in IST:
+            ref = f"{T}/ref.wav" if r["voice_ref"] == "REF_TR" else f"{T}/ref_en.wav"
+            rt = r["reference_text"]
+            uret(r["id"], r["text"], f'--task clon --voice-ref {ref} --request-option reference_text="{rt}"')
 for f in sorted(glob.glob(f"{W}/ses/*.wav")): sh(f"ffprobe -v error -show_entries format=duration -of csv=p=0 {f}")
 sh(f"ls -la {W}/ses")
 LOG.write("BİTTİ\n")

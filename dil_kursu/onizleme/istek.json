@@ -1,0 +1,258 @@
+{
+ "ders": "A1-01",
+ "olay_sayisi": 84,
+ "istekler": [
+  {
+   "id": "tr000",
+   "text": "İngilizce sesli kursa hoş geldiniz.",
+   "voice_ref": "REF_TR",
+   "reference_text": "Merhaba, ben bu kursun anlatıcısıyım. Her gün biraz pratik yaparak İngilizcenizi adım adım geliştireceğiz. Acele etmeyin; dinleyin, tekrar edin ve kendinize güvenin.",
+   "seed": 123,
+   "max_tokens": 185,
+   "_orijinal": "İngilizce sesli kursa hoş geldiniz."
+  },
+  {
+   "id": "tr001",
+   "text": "Bu ders, a bir seviyesi, birinci ders.",
+   "voice_ref": "REF_TR",
+   "reference_text": "Merhaba, ben bu kursun anlatıcısıyım. Her gün biraz pratik yaparak İngilizcenizi adım adım geliştireceğiz. Acele etmeyin; dinleyin, tekrar edin ve kendinize güvenin.",
+   "seed": 123,
+   "max_tokens": 194,
+   "_orijinal": "Bu ders, A1 seviyesi, birinci ders."
+  },
+  {
+   "id": "tr002",
+   "text": "Konu: Kendini ve aileni tanıtmak.",
+   "voice_ref": "REF_TR",
+   "reference_text": "Merhaba, ben bu kursun anlatıcısıyım. Her gün biraz pratik yaparak İngilizcenizi adım adım geliştireceğiz. Acele etmeyin; dinleyin, tekrar edin ve kendinize güvenin.",
+   "seed": 123,
+   "max_tokens": 179,
+   "_orijinal": "Konu: Kendini ve aileni tanıtmak."
+  },
+  {
+   "id": "tr003",
+   "text": "Bugün on iki yeni kelime öğreneceksiniz.",
+   "voice_ref": "REF_TR",
+   "reference_text": "Merhaba, ben bu kursun anlatıcısıyım. Her gün biraz pratik yaparak İngilizcenizi adım adım geliştireceğiz. Acele etmeyin; dinleyin, tekrar edin ve kendinize güvenin.",
+   "seed": 123,
+   "max_tokens": 200,
+   "_orijinal": "Bugün on iki yeni kelime öğreneceksiniz."
+  },
+  {
+   "id": "tr004",
+   "text": "Kural basit: İngilizce bir kelime ya da cümle duyduğunuzda, duraklamada yüksek sesle tekrar edin.",
+   "voice_ref": "REF_TR",
+   "reference_text": "Merhaba, ben bu kursun anlatıcısıyım. Her gün biraz pratik yaparak İngilizcenizi adım adım geliştireceğiz. Acele etmeyin; dinleyin, tekrar edin ve kendinize güvenin.",
+   "seed": 123,
+   "max_tokens": 371,
+   "_orijinal": "Kural basit: İngilizce bir kelime ya da cümle duyduğunuzda, duraklamada yüksek sesle tekrar edin."
+  },
+  {
+   "id": "tr005",
+   "text": "Size bir soru sorduğumda cevabı duraklamada sesli söyleyin, sonra doğrusunu dinleyip kendinizi kontrol edin.",
+   "voice_ref": "REF_TR",
+   "reference_text": "Merhaba, ben bu kursun anlatıcısıyım. Her gün biraz pratik yaparak İngilizcenizi adım adım geliştireceğiz. Acele etmeyin; dinleyin, tekrar edin ve kendinize güvenin.",
+   "seed": 123,
+   "max_tokens": 404,
+   "_orijinal": "Size bir soru sorduğumda cevabı duraklamada sesli söyleyin, sonra doğrusunu dinleyip kendinizi kontrol edin."
+  },
+  {
+   "id": "tr006",
+   "text": "Hata yapmaktan korkmayın.",
+   "voice_ref": "REF_TR",
+   "reference_text": "Merhaba, ben bu kursun anlatıcısıyım. Her gün biraz pratik yaparak İngilizcenizi adım adım geliştireceğiz. Acele etmeyin; dinleyin, tekrar edin ve kendinize güvenin.",
+   "seed": 123,
+   "max_tokens": 155,
+   "_orijinal": "Hata yapmaktan korkmayın."
+  },
+  {
+   "id": "tr007",
+   "text": "Hatırlamaya çalışmak, öğrenmenin ta kendisidir.",
+   "voice_ref": "REF_TR",
+   "reference_text": "Merhaba, ben bu kursun anlatıcısıyım. Her gün biraz pratik yaparak İngilizcenizi adım adım geliştireceğiz. Acele etmeyin; dinleyin, tekrar edin ve kendinize güvenin.",
+   "seed": 123,
+   "max_tokens": 221,
+   "_orijinal": "Hatırlamaya çalışmak, öğrenmenin ta kendisidir."
+  },
+  {
+   "id": "tr008",
+   "text": "Hadi başlayalım.",
+   "voice_ref": "REF_TR",
+   "reference_text": "Merhaba, ben bu kursun anlatıcısıyım. Her gün biraz pratik yaparak İngilizcenizi adım adım geliştireceğiz. Acele etmeyin; dinleyin, tekrar edin ve kendinize güvenin.",
+   "seed": 123,
+   "max_tokens": 128,
+   "_orijinal": "Hadi başlayalım."
+  },
+  {
+   "id": "tr009",
+   "text": "İlk kelime.",
+   "voice_ref": "REF_TR",
+   "reference_text": "Merhaba, ben bu kursun anlatıcısıyım. Her gün biraz pratik yaparak İngilizcenizi adım adım geliştireceğiz. Acele etmeyin; dinleyin, tekrar edin ve kendinize güvenin.",
+   "seed": 123,
+   "max_tokens": 113,
+   "_orijinal": "İlk kelime."
+  },
+  {
+   "id": "tr010",
+   "text": "Ad, isim.",
+   "voice_ref": "REF_TR",
+   "reference_text": "Merhaba, ben bu kursun anlatıcısıyım. Her gün biraz pratik yaparak İngilizcenizi adım adım geliştireceğiz. Acele etmeyin; dinleyin, tekrar edin ve kendinize güvenin.",
+   "seed": 123,
+   "max_tokens": 107,
+   "_orijinal": "ad, isim."
+  },
+  {
+   "id": "tr011",
+   "text": "Örnek cümle.",
+   "voice_ref": "REF_TR",
+   "reference_text": "Merhaba, ben bu kursun anlatıcısıyım. Her gün biraz pratik yaparak İngilizcenizi adım adım geliştireceğiz. Acele etmeyin; dinleyin, tekrar edin ve kendinize güvenin.",
+   "seed": 123,
+   "max_tokens": 116,
+   "_orijinal": "Örnek cümle."
+  },
+  {
+   "id": "tr012",
+   "text": "Benim adım Elif.",
+   "voice_ref": "REF_TR",
+   "reference_text": "Merhaba, ben bu kursun anlatıcısıyım. Her gün biraz pratik yaparak İngilizcenizi adım adım geliştireceğiz. Acele etmeyin; dinleyin, tekrar edin ve kendinize güvenin.",
+   "seed": 123,
+   "max_tokens": 128,
+   "_orijinal": "Benim adım Elif."
+  },
+  {
+   "id": "tr013",
+   "text": "Şimdi siz tekrar edin.",
+   "voice_ref": "REF_TR",
+   "reference_text": "Merhaba, ben bu kursun anlatıcısıyım. Her gün biraz pratik yaparak İngilizcenizi adım adım geliştireceğiz. Acele etmeyin; dinleyin, tekrar edin ve kendinize güvenin.",
+   "seed": 123,
+   "max_tokens": 146,
+   "_orijinal": "Şimdi siz tekrar edin."
+  },
+  {
+   "id": "tr014",
+   "text": "Yeni kelime.",
+   "voice_ref": "REF_TR",
+   "reference_text": "Merhaba, ben bu kursun anlatıcısıyım. Her gün biraz pratik yaparak İngilizcenizi adım adım geliştireceğiz. Acele etmeyin; dinleyin, tekrar edin ve kendinize güvenin.",
+   "seed": 123,
+   "max_tokens": 116,
+   "_orijinal": "Yeni kelime."
+  },
+  {
+   "id": "tr015",
+   "text": "Aile.",
+   "voice_ref": "REF_TR",
+   "reference_text": "Merhaba, ben bu kursun anlatıcısıyım. Her gün biraz pratik yaparak İngilizcenizi adım adım geliştireceğiz. Acele etmeyin; dinleyin, tekrar edin ve kendinize güvenin.",
+   "seed": 123,
+   "max_tokens": 95,
+   "_orijinal": "aile."
+  },
+  {
+   "id": "tr016",
+   "text": "Ailemi seviyorum.",
+   "voice_ref": "REF_TR",
+   "reference_text": "Merhaba, ben bu kursun anlatıcısıyım. Her gün biraz pratik yaparak İngilizcenizi adım adım geliştireceğiz. Acele etmeyin; dinleyin, tekrar edin ve kendinize güvenin.",
+   "seed": 123,
+   "max_tokens": 131,
+   "_orijinal": "Ailemi seviyorum."
+  },
+  {
+   "id": "tr017",
+   "text": "Hatırlayalım.",
+   "voice_ref": "REF_TR",
+   "reference_text": "Merhaba, ben bu kursun anlatıcısıyım. Her gün biraz pratik yaparak İngilizcenizi adım adım geliştireceğiz. Acele etmeyin; dinleyin, tekrar edin ve kendinize güvenin.",
+   "seed": 123,
+   "max_tokens": 119,
+   "_orijinal": "Hatırlayalım."
+  },
+  {
+   "id": "tr018",
+   "text": "İngilizcesi nedir?",
+   "voice_ref": "REF_TR",
+   "reference_text": "Merhaba, ben bu kursun anlatıcısıyım. Her gün biraz pratik yaparak İngilizcenizi adım adım geliştireceğiz. Acele etmeyin; dinleyin, tekrar edin ve kendinize güvenin.",
+   "seed": 123,
+   "max_tokens": 134,
+   "_orijinal": "İngilizcesi nedir?"
+  },
+  {
+   "id": "tr019",
+   "text": "Sıradaki kelime.",
+   "voice_ref": "REF_TR",
+   "reference_text": "Merhaba, ben bu kursun anlatıcısıyım. Her gün biraz pratik yaparak İngilizcenizi adım adım geliştireceğiz. Acele etmeyin; dinleyin, tekrar edin ve kendinize güvenin.",
+   "seed": 123,
+   "max_tokens": 128,
+   "_orijinal": "Sıradaki kelime."
+  },
+  {
+   "id": "tr020",
+   "text": "Anne.",
+   "voice_ref": "REF_TR",
+   "reference_text": "Merhaba, ben bu kursun anlatıcısıyım. Her gün biraz pratik yaparak İngilizcenizi adım adım geliştireceğiz. Acele etmeyin; dinleyin, tekrar edin ve kendinize güvenin.",
+   "seed": 123,
+   "max_tokens": 95,
+   "_orijinal": "anne."
+  },
+  {
+   "id": "tr021",
+   "text": "Annem öğretmen.",
+   "voice_ref": "REF_TR",
+   "reference_text": "Merhaba, ben bu kursun anlatıcısıyım. Her gün biraz pratik yaparak İngilizcenizi adım adım geliştireceğiz. Acele etmeyin; dinleyin, tekrar edin ve kendinize güvenin.",
+   "seed": 123,
+   "max_tokens": 125,
+   "_orijinal": "Annem öğretmen."
+  },
+  {
+   "id": "en000",
+   "text": "name",
+   "voice_ref": "REF_EN",
+   "reference_text": "When I began this course, my goal was modest: to understand meetings in English without feeling lost. In terms of time, I could only give it about thirty minutes a day, usually on the way to work.",
+   "seed": 123,
+   "max_tokens": 92,
+   "_orijinal": "name"
+  },
+  {
+   "id": "en001",
+   "text": "My name is Elif.",
+   "voice_ref": "REF_EN",
+   "reference_text": "When I began this course, my goal was modest: to understand meetings in English without feeling lost. In terms of time, I could only give it about thirty minutes a day, usually on the way to work.",
+   "seed": 123,
+   "max_tokens": 128,
+   "_orijinal": "My name is Elif."
+  },
+  {
+   "id": "en002",
+   "text": "family",
+   "voice_ref": "REF_EN",
+   "reference_text": "When I began this course, my goal was modest: to understand meetings in English without feeling lost. In terms of time, I could only give it about thirty minutes a day, usually on the way to work.",
+   "seed": 123,
+   "max_tokens": 98,
+   "_orijinal": "family"
+  },
+  {
+   "id": "en003",
+   "text": "I love my family.",
+   "voice_ref": "REF_EN",
+   "reference_text": "When I began this course, my goal was modest: to understand meetings in English without feeling lost. In terms of time, I could only give it about thirty minutes a day, usually on the way to work.",
+   "seed": 123,
+   "max_tokens": 131,
+   "_orijinal": "I love my family."
+  },
+  {
+   "id": "en004",
+   "text": "mother",
+   "voice_ref": "REF_EN",
+   "reference_text": "When I began this course, my goal was modest: to understand meetings in English without feeling lost. In terms of time, I could only give it about thirty minutes a day, usually on the way to work.",
+   "seed": 123,
+   "max_tokens": 98,
+   "_orijinal": "mother"
+  },
+  {
+   "id": "en005",
+   "text": "My mother is a teacher.",
+   "voice_ref": "REF_EN",
+   "reference_text": "When I began this course, my goal was modest: to understand meetings in English without feeling lost. In terms of time, I could only give it about thirty minutes a day, usually on the way to work.",
+   "seed": 123,
+   "max_tokens": 149,
+   "_orijinal": "My mother is a teacher."
+  }
+ ]
+}
