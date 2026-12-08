@@ -12,4 +12,6 @@ jobs:
       - run: pip install -q "kaggle>=1.8"
       - run: |
           kaggle kernels status alpaygokce/drama3-turkce-deneme || true
+          kaggle kernels status alpaygokce/drama3-uretim || true
+          kaggle kernels logs alpaygokce/drama3-uretim 2>&1 | grep -E "
           kaggle kernels logs alpaygokce/drama3-turkce-deneme 2>&1 | tail -c 20000 || true
