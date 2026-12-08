@@ -1,0 +1,32 @@
+name: Dil kursu - Kaggle üretim çıktısı
+on:
+  push:
+    branches: [dil-kursu-pilot]
+    paths: ["dil_kursu/uretim/cikti.txt"]
+permissions:
+  contents: write
+jobs:
+  cikti:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    env:
+      KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q "kaggle>=1.8"
+      - run: |
+          kaggle kernels status alpaygokce/drama3-uretim
+          kaggle kernels output alpaygokce/drama3-uretim -p out -q || kaggle kernels output alpaygokce/drama3-uretim -p out
+          ls -la out out/paket 2>/dev/null | tail -20 || true
+          NO=$(grep -o "### parça [0-9]*" out/log.txt | head -1 | awk '{print $3}')
+          echo "parça $NO"
+          TAG=$(printf "uretim-parca-%02d" "$NO")
+          gh release delete $TAG -y --cleanup-tag 2>/dev/null || true
+          tar cf ${TAG}.tar -C out paket log.txt
+          ls -la ${TAG}.tar
+          gh release create $TAG ${TAG}.tar --target dil-kursu-pilot --prerelease -t $TAG -n "Drama 3 üretim parçası $NO"
+          if [ -f out/audiocpp_el.tar.gz ]; then
+            gh release delete audiocpp-bin -y --cleanup-tag 2>/dev/null || true
+            gh release create audiocpp-bin out/audiocpp_el.tar.gz --target dil-kursu-pilot --prerelease -t audiocpp-bin -n "Derlenmiş audio.cpp (Kaggle T4)"
+          fi
