@@ -1,0 +1,41 @@
+name: Dil kursu - Üretim kalite denetimi
+on:
+  push:
+    branches: [dil-kursu-pilot]
+    paths: ["dil_kursu/uretim/qc.txt"]
+permissions:
+  contents: write
+jobs:
+  qc:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    strategy:
+      fail-fast: false
+      matrix: { dilim: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9] }
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q faster-whisper soundfile scipy
+      - run: |
+          N=$(head -1 dil_kursu/uretim/qc.txt); TAG=$(printf "uretim-parca-%02d" $N)
+          id=$(gh api repos/${{ github.repository }}/releases/tags/$TAG --jq '.assets[] | select(.name|endswith(".tar")) | .id' | head -1)
+          gh api -H "Accept: application/octet-stream" repos/${{ github.repository }}/releases/assets/$id > p.tar
+          mkdir -p a s && tar xf p.tar -C a && for t in a/paket/*.tar; do tar xf $t -C s; done; ls s | wc -l
+          python dil_kursu/uretim/qc.py $N ${{ matrix.dilim }} 10 s
+      - uses: actions/upload-artifact@v4
+        with: { name: "qc-${{ matrix.dilim }}", path: "qc_*.json" }
+  topla:
+    needs: qc
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { path: qcler, merge-multiple: true }
+      - run: |
+          N=$(head -1 dil_kursu/uretim/qc.txt); TAG=$(printf "uretim-parca-%02d" $N)
+          python -c "import json,glob;a=[x for f in sorted(glob.glob('qcler/*.json')) for x in json.load(open(f))];json.dump(a,open('qc.json','w'),ensure_ascii=False);print(len(a),'kayıt; <0.8:',sum(1 for x in a if x['puan']<0.8))"
+          mv qc.json $(printf "qc_%02d.json" $N)
+          gh release upload $TAG $(printf "qc_%02d.json" $N) --clobber
