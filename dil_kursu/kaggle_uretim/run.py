@@ -3,7 +3,12 @@
 import subprocess, os, json, time, sys, glob, tarfile
 W = "/kaggle/working"; T = "/tmp/d3"; os.makedirs(T, exist_ok=True)
 BASLA = time.time(); SINIR = 9.3 * 3600          # oturumu 12 saat sınırının epey altında bitir
-LOG = open(f"{W}/log.txt", "a", buffering=1)
+class _Ikili:  # günlüğü hem dosyaya hem stdout'a yaz (kaggle kernels logs ile izlenebilsin)
+    def __init__(self, f): self.f = f
+    def write(self, s):
+        self.f.write(s)
+        if "###" in s or "CLI =" in s or "BİTTİ" in s or "DERLEME" in s: print(s.strip(), flush=True)
+LOG = _Ikili(open(f"{W}/log.txt", "a", buffering=1))
 def sh(cmd, timeout=None, kuyruk=8000):
     LOG.write(f"\n$ {cmd}\n"); t0 = time.time()
     p = subprocess.run(cmd, shell=True, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True, timeout=timeout)
