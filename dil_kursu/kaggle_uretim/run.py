@@ -62,10 +62,10 @@ ALT = 250
 yarim = [IST[0::2], IST[1::2]]
 def komut(g, dosya, cikis):
     return (f"CUDA_VISIBLE_DEVICES={g} {CLI} --task clon --family fish_drama3 --backend cuda --model {GG} --threads 2 "
-            f"--session-option fish_drama3.cpu_expert_layers=16 --session-option fish_drama3.context_length=2048 "
+            f"--session-option fish_drama3.cpu_expert_layers=20 --session-option fish_drama3.context_length=2048 "
             f"--request-sequence {dosya} --out-dir {cikis} --metrics")
 os.makedirs(f"{W}/paket", exist_ok=True)
-sira = [0, 0]; calisan = {}; uretilen = 0
+sira = [0, 0]; calisan = {}; uretilen = 0; hata = [0, 0]
 def baslat(g):
     k = sira[g]; parti = yarim[g][k * ALT:(k + 1) * ALT]
     if not parti or time.time() - BASLA > SINIR: return False
@@ -93,11 +93,18 @@ while calisan:
         LOG.write(f"### GPU{g} alt parti {k}: {m}/{n} ses, {sure:.0f} sn, çıkış {p.returncode}\n")
         if m < n: sh(f"tail -30 {T}/cli_{g}_{k}.log")
         paketle(g, c, k); del calisan[g]
-        if m == 0 and k == 0 and len(calisan) == 1:   # bu GPU hiç üretemedi: kalan işi diğerine ver
-            diger = 1 - g; kalan = yarim[g][ALT * 0:]
-            LOG.write(f"### GPU{g} çalışmadı, {len(kalan)} istek GPU{diger}'e aktarıldı\n")
-            yarim[diger] = yarim[diger] + kalan; yarim[g] = []
-            continue
+        if m == 0:   # bu GPU hiç üretemedi: durdur, kalan işini (varsa) çalışan diğer GPU'ya ver
+            hata[g] += 1
+            if hata[g] >= 2:
+                diger = 1 - g; kalan = yarim[g][sira[g] * ALT:]; yarim[g] = []
+                if diger in calisan:
+                    yarim[diger] = yarim[diger] + kalan
+                    LOG.write(f"### GPU{g} durduruldu, {len(kalan)} istek GPU{diger}'e aktarıldı\n")
+                else:
+                    LOG.write(f"### GPU{g} durduruldu, diğer GPU da çalışmıyor\n")
+                continue
+        else:
+            hata[g] = 0
         baslat(g)
 LOG.write(f"### toplam {uretilen}/{len(IST)} ses, {time.time()-BASLA:.0f} sn\n")
 sh(f"ls -la {W}/paket | tail -5; du -sh {W}/paket")
