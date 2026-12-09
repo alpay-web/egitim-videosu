@@ -125,6 +125,8 @@ def zaman(t):
 # Birimlerin süreleri önbellekte tutulur; video sınırları sırayla belirlenir.
 SUREF = OUT / "sureler.json"
 SURE = json.load(open(SUREF)) if SUREF.exists() else {}
+_AYAR_IZI = f"en_tempo={EN_TEMPO};en_min={EN_MIN}"
+if SURE.get("_ayar") != _AYAR_IZI: SURE = {"_ayar": _AYAR_IZI}   # ayar değiştiyse süreler yeniden ölçülür
 def sure(b):
     k = f"{b[0]}{'_g' if b[1] else ''}"
     if k not in SURE:
