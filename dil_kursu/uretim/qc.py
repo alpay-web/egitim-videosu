@@ -9,7 +9,9 @@ IST = {r["id"]: r for f in glob.glob(os.path.join(os.path.dirname(__file__), "pa
 dosyalar = sorted(glob.glob(f"{D}/*.flac"))[I::K]
 m = WhisperModel("large-v3-turbo", device="cpu", compute_type="int8", cpu_threads=4)
 def kanon(s, dil):
-    s = (normal.okunus(s) if dil == "tr" else s).lower()
+    s = normal.okunus(s) if dil == "tr" else s
+    if dil == "tr": s = s.replace("I", "ı").replace("İ", "i")   # Türkçe küçük harf
+    s = s.lower()
     s = s.replace("â", "a").replace("î", "i").replace("û", "u").replace("’", "'")
     return re.sub(r"[^a-zçğıöşü0-9' ]", " ", s).split()
 out = []
@@ -22,7 +24,9 @@ for f in dosyalar:
     dil = "tr" if r["v"] == "TR" else "en"
     seg, _ = m.transcribe(resample_poly(x, 16000, sr).astype("float32"), language=dil, beam_size=3, vad_filter=False)
     y = " ".join(s.text.strip() for s in seg)
-    p = difflib.SequenceMatcher(None, kanon(r["o"], dil), kanon(y, dil)).ratio()
+    ka, kb = kanon(r["o"], dil), kanon(y, dil)
+    p = difflib.SequenceMatcher(None, ka, kb).ratio()
+    if len(ka) == 1: p = max(p, difflib.SequenceMatcher(None, ka[0], "".join(kb)).ratio())  # tek kelime: harf benzerliği
     out.append({"id": iid, "puan": round(p, 3), "sure": round(sure, 2), "krk": len(r["text"]), "whisper": y})
 json.dump(out, open(f"qc_{N:02d}_{I}.json", "w", encoding="utf-8"), ensure_ascii=False)
 print(len(out), "dosya; düşük puan:", sum(1 for o in out if o["puan"] < 0.8))
