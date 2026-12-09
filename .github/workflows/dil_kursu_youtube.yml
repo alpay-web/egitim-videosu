@@ -1,0 +1,40 @@
+name: Dil kursu - YouTube bölümleri
+on:
+  push:
+    branches: [dil-kursu-pilot]
+    paths: ["dil_kursu/youtube/derle.txt"]
+permissions:
+  contents: write
+jobs:
+  derle:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get install -y -q ffmpeg fonts-dejavu-core >/dev/null; pip install -q numpy soundfile pillow
+      - name: Sesleri indir
+        run: |
+          mkdir -p ses
+          for TAG in $(gh release list -R ${{ github.repository }} -L 100 --json tagName --jq '.[].tagName' | grep '^uretim-parca-' | sort); do
+            id=$(gh api repos/${{ github.repository }}/releases/tags/$TAG --jq '.assets[]|select(.name|endswith(".tar"))|.id' | head -1)
+            [ -z "$id" ] && continue
+            gh api -H "Accept: application/octet-stream" repos/${{ github.repository }}/releases/assets/$id > p.tar
+            mkdir -p a && tar xf p.tar -C a && for t in a/paket/*.tar; do tar xf $t -C ses; done; rm -rf a p.tar
+          done
+          ls ses | wc -l; df -h . | tail -1
+      - name: Derle
+        run: |
+          read ILK ADET < dil_kursu/youtube/derle.txt
+          gh release download youtube-sureler -p sureler.json -D cikti 2>/dev/null || mkdir -p cikti
+          cd dil_kursu && python youtube/derle.py ../ses ../cikti $ILK $ADET
+      - name: Yayınla
+        run: |
+          for f in cikti/Ingilizce_Sesli_Kurs_Bolum_*.mp4; do
+            ad=$(basename $f .mp4); no=${ad##*_}; TAG=youtube-bolum-$no
+            gh release delete $TAG -y --cleanup-tag 2>/dev/null || true
+            gh release create $TAG $f cikti/${ad}_youtube.txt cikti/eksik.json --target dil-kursu-pilot --prerelease -t "YouTube Bölüm $no" -n "$(cat cikti/${ad}_youtube.txt)"
+          done
+          gh release delete youtube-sureler -y --cleanup-tag 2>/dev/null || true
+          gh release create youtube-sureler cikti/sureler.json --target dil-kursu-pilot --prerelease -t youtube-sureler -n "Birim süreleri (derleme önbelleği)"

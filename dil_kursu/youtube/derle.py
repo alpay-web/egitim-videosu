@@ -149,22 +149,28 @@ for vn in range(ILK, min(ILK + ADET, len(videolar) + 1)):
         x = birim_sesi(*b); p = OUT / f"_k{vn}_{i}.png"; kare(b[0], b[1], p, vn)
         liste += [f"file '{p}'", f"duration {len(x) / SR:.3f}"]
         bolum.append(f"{zaman(t)} {b[0]} · {DERS[b[0]]['baslik']}" + (" (günlük tekrar)" if b[1] else ""))
-        parcalar.append(x); t += len(x) / SR
+        parcalar.append(x); t += len(x) / SR; del x
     liste.append(liste[-2])
     ad = f"Ingilizce_Sesli_Kurs_Bolum_{vn:02d}"
-    wav = OUT / f"_{ad}.wav"; sf.write(wav, np.concatenate(parcalar), SR)
+    wav = OUT / f"_{ad}.wav"; sf.write(wav, np.concatenate(parcalar), SR, subtype="PCM_16")
+    del parcalar; CACHE.clear()          # ffmpeg için belleği boşalt
     (OUT / f"_{ad}.txt").write_text("\n".join(liste) + "\n")
-    subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", str(OUT / f"_{ad}.txt"), "-i", str(wav),
-                    "-vf", "fps=2,format=yuv420p", "-c:v", "libx264", "-preset", "veryfast", "-tune", "stillimage", "-crf", "26",
-                    "-af", "highpass=f=60,loudnorm=I=-16:TP=-1.5:LRA=11", "-ar", "48000", "-c:a", "aac", "-b:a", "128k",
-                    "-movflags", "+faststart", "-shortest", str(OUT / f"{ad}.mp4")], check=True)
+    m4a = OUT / f"_{ad}.m4a"
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(wav), "-af", "highpass=f=60,loudnorm=I=-16:TP=-1.5:LRA=11",
+                    "-ar", "48000", "-c:a", "aac", "-b:a", "128k", str(m4a)], check=True)
+    wav.unlink()
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", str(OUT / f"_{ad}.txt"), "-i", str(m4a),
+                    "-map", "0:v", "-map", "1:a", "-vf", "fps=2,format=yuv420p", "-c:v", "libx264", "-preset", "veryfast",
+                    "-tune", "stillimage", "-crf", "26", "-c:a", "copy", "-movflags", "+faststart", "-shortest",
+                    str(OUT / f"{ad}.mp4")], check=True)
+    m4a.unlink()
     ilk, son = birim[0][0], birim[-1][0]
     aciklama = [f"İngilizce Sesli Kurs · Bölüm {vn} ({ilk}–{son})",
                 "Başlangıçtan ileri seviyeye; YDS, IELTS ve iş İngilizcesi. Dinleyin, duraklamalarda tekrar edin.", "",
                 "Bölümler:"] + bolum
     (OUT / f"{ad}_youtube.txt").write_text("\n".join(aciklama) + "\n", encoding="utf-8")
     for f in OUT.glob(f"_k{vn}_*.png"): f.unlink()
-    wav.unlink(); (OUT / f"_{ad}.txt").unlink()
+    (OUT / f"_{ad}.txt").unlink()
     print(ad, zaman(t), len(birim), "birim", flush=True)
 print("eksik ses:", len(EKSIK), sorted(EKSIK)[:20])
 json.dump(sorted(EKSIK), open(OUT / "eksik.json", "w"))
