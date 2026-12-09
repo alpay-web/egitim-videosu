@@ -1,14 +1,14 @@
 # YouTube derlemesi: Drama 3 seslerinden dersleri (ders + günlük tekrar) kurs sırasıyla birleştirir,
 # en fazla 3 saatlik videolar yapar (kapak + o an çalan dersin adı) ve bölüm zaman damgalarını yazar.
 # Kullanım: python derle.py <ses_dizini(flac)> <cikti_dizini> <ilk_video_no> <video_sayisi>
-import hashlib, json, subprocess, sys
+import gzip, hashlib, json, subprocess, sys
 from pathlib import Path
 import numpy as np, soundfile as sf
 from PIL import Image, ImageDraw, ImageFont
 
 KOK = Path(__file__).resolve().parent.parent
-sys.path.insert(0, str(KOK))
-import icerik, motor  # noqa: E402
+# Ders olay listeleri yerelde (icerik.py + motor.py) üretilip plan.json.gz'ye yazıldı; burada kaynak verilere gerek yok.
+PLAN = json.load(gzip.open(Path(__file__).with_name("plan.json.gz"), "rt", encoding="utf-8"))
 
 SES, OUT = Path(sys.argv[1]), Path(sys.argv[2]); OUT.mkdir(parents=True, exist_ok=True)
 ILK, ADET = int(sys.argv[3]), int(sys.argv[4])
@@ -16,7 +16,7 @@ AYAR = json.load(open(KOK / "uretim" / "ayar.json", encoding="utf-8"))
 SR = 24000; HEDEF_RMS = 10 ** (-20 / 20); SINIR = 3 * 3600
 EN_TEMPO, EN_MIN = AYAR["en_tempo"], AYAR["en_tempo_min"]
 SESMAP = AYAR["ses_haritasi"]
-DERS = {icerik.sira_no(d): d for d in icerik.DERSLER}
+DERS = PLAN
 BIRIMLER = [(sn, g) for sn in AYAR["sira"] for g in (False, True)]   # ders, sonra günlük tekrarı
 
 
@@ -72,13 +72,12 @@ def klip(v, c, tempo=1.0):
 
 
 def birim_sesi(sn, gunluk):
-    d = DERS[sn]
-    if "_plan" in d and gunluk: return None
-    ev = d["_plan"] if "_plan" in d else motor.plan_gunluk(d) if gunluk else motor.plan(d, icerik.isinma_icin(d))
+    ev = DERS[sn]["gunluk" if gunluk else "ders"]
+    if ev is None: return None
     p, son = [], 0.0
     for x in ev:
         if x[0] == "T":
-            cs = motor.cumlelere_bol(x[1])
+            cs = x[1]
             for j, c in enumerate(cs):
                 a = klip("TR", c); p.append(a); son = len(a) / SR
                 if j < len(cs) - 1: p.append(sessiz(0.35))
