@@ -292,5 +292,285 @@
 "puan": 0.5,
 "o": "iş akışı.",
 "whisper": "Iş akışı"
+},
+{
+"id": "e_6a1fbf4845b1",
+"parca": 2,
+"puan": 0.4,
+"o": "D. set up.",
+"whisper": "D, Setup."
+},
+{
+"id": "m_a5264e4e5b84",
+"parca": 2,
+"puan": 0.5,
+"o": "see, seen.",
+"whisper": "See, scene."
+},
+{
+"id": "tr_edd02b54cc9c",
+"parca": 2,
+"puan": 0.5,
+"o": "yarım, yarı.",
+"whisper": "Yarım yeri."
+},
+{
+"id": "e_db0ddce358ac",
+"parca": 2,
+"puan": 0.4,
+"o": "A. set up.",
+"whisper": "A Setup"
+},
+{
+"id": "tr_544544d0f838",
+"parca": 2,
+"puan": 0.571,
+"o": "Tekneyle seyahat ettik.",
+"whisper": "Tekne ile seyahat ettik."
+},
+{
+"id": "tr_8206202e0840",
+"parca": 2,
+"puan": 0.4,
+"o": "dede, büyükbaba.",
+"whisper": "Dede, büyük baba."
+},
+{
+"id": "e_744aa42d6909",
+"parca": 2,
+"puan": 0.0,
+"o": "sea",
+"whisper": "C."
+},
+{
+"id": "m_efd5da4e38e6",
+"parca": 2,
+"puan": 0.5,
+"o": "be, been.",
+"whisper": "Be bin."
+},
+{
+"id": "tr_cb6dc1ab9ffb",
+"parca": 2,
+"puan": 0.0,
+"o": "sözde, sözümona.",
+"whisper": "Söz de sözüm ona."
+},
+{
+"id": "tr_f3f3b2a57a97",
+"parca": 2,
+"puan": 0.5,
+"o": "pirinç, pilav.",
+"whisper": "Pirinç Pilaf"
+},
+{
+"id": "e_4862ed311cfe",
+"parca": 2,
+"puan": 0.5,
+"o": "B. resilient.",
+"whisper": "Be resilient."
+},
+{
+"id": "e_7effdf8a0c98",
+"parca": 2,
+"puan": 0.4,
+"o": "cough",
+"whisper": "Cough Cough Cough Cough"
+},
+{
+"id": "m_8ef5542bec99",
+"parca": 2,
+"puan": 0.5,
+"o": "eat, eaten.",
+"whisper": "Eat Eton."
+},
+{
+"id": "m_e4b2d5a95a65",
+"parca": 2,
+"puan": 0.444,
+"o": "draw",
+"whisper": "Drool."
+},
+{
+"id": "tr_cb930568c9aa",
+"parca": 2,
+"puan": 0.5,
+"o": "ilke, prensip.",
+"whisper": "Ilke, Prensip"
+},
+{
+"id": "tr_f0b261123243",
+"parca": 2,
+"puan": 0.571,
+"o": "prensipte, ilke olarak.",
+"whisper": "Prensip de ilke olarak."
+},
+{
+"id": "m_fb8a0e474732",
+"parca": 2,
+"puan": 0.0,
+"o": "set up",
+"whisper": "Setup."
+},
+{
+"id": "tr_b125dbe158f4",
+"parca": 2,
+"puan": 0.571,
+"o": "köy.",
+"whisper": "Okay."
+},
+{
+"id": "tr_ddccd60fe58b",
+"parca": 2,
+"puan": 0.5,
+"o": "kategori, sınıf.",
+"whisper": "Kategori Sınıf"
+},
+{
+"id": "tr_cdbb9ecaabaa",
+"parca": 2,
+"puan": 0.5,
+"o": "sayı, numara.",
+"whisper": "Sıya numara."
+},
+{
+"id": "e_85b28d9085ce",
+"parca": 2,
+"puan": 0.222,
+"o": "bought",
+"whisper": "Bye."
+},
+{
+"id": "m_a64eeead0d5b",
+"parca": 2,
+"puan": 0.444,
+"o": "guide",
+"whisper": "Died."
+},
+{
+"id": "m_e6c0dcca549d",
+"parca": 2,
+"puan": 0.333,
+"o": "cough",
+"whisper": "Cough, cough, cough, cough, cough"
+},
+{
+"id": "tr_9e9e06a9099c",
+"parca": 2,
+"puan": 0.333,
+"o": "Ders: Edat öbekleri.",
+"whisper": "Ders Eda Töbekleri"
+},
+{
+"id": "m_6a9119582c24",
+"parca": 2,
+"puan": 0.5,
+"o": "B. affect.",
+"whisper": "B. Effect."
+},
+{
+"id": "m_eebea01d27c6",
+"parca": 2,
+"puan": 0.0,
+"o": "well-being",
+"whisper": "Wellbeing."
+},
+{
+"id": "tr_40752b01b154",
+"parca": 2,
+"puan": 0.571,
+"o": "gökyüzü.",
+"whisper": "Törküze"
+},
+{
+"id": "tr_42f511a41bd5",
+"parca": 2,
+"puan": 0.571,
+"o": "Ders: Yurt dışına seyahat.",
+"whisper": "Ders Yurtdışına Seyahat"
+},
+{
+"id": "tr_afe00c3c2210",
+"parca": 2,
+"puan": 0.571,
+"o": "yurttaşlık ile ilgili, kentsel.",
+"whisper": "Yurttaşlıkla ilgili, kentsel."
+},
+{
+"id": "e_613dade1abef",
+"parca": 2,
+"puan": 0.0,
+"o": "set up",
+"whisper": "Setup."
+},
+{
+"id": "m_78dffe3ba7e4",
+"parca": 2,
+"puan": 0.0,
+"o": "set up.",
+"whisper": "Setup."
+},
+{
+"id": "tr_844c5f68d270",
+"parca": 2,
+"puan": 0.571,
+"o": "oğul.",
+"whisper": "Old."
+},
+{
+"id": "tr_ce6ad9c497cb",
+"parca": 2,
+"puan": 0.133,
+"o": "Konuşmacıyla aynı vurgu ve tonlamayla sesli tekrar edin.",
+"whisper": "Merhaba, ben bu kursun anlatıcısıyım. Her gün biraz pratik yaparak İngilizcenizi adım adım geliştireceğiz. Acele etmeyin, dinleyin, tekrar edin ve kendinize güvenin."
+},
+{
+"id": "e_15695f7b2c3f",
+"parca": 2,
+"puan": 0.444,
+"o": "guide",
+"whisper": "Died."
+},
+{
+"id": "m_fed9d47e2ec7",
+"parca": 2,
+"puan": 0.0,
+"o": "sea",
+"whisper": "C."
+},
+{
+"id": "tr_103a6df24d26",
+"parca": 2,
+"puan": 0.4,
+"o": "Satrançta iyiyim.",
+"whisper": "Sağ tranşta iyiyim."
+},
+{
+"id": "tr_875f6cf53d7e",
+"parca": 2,
+"puan": 0.571,
+"o": "Yiyecekler afetzedelere dağıtıldı.",
+"whisper": "Yiyecekler afet zedelere dağıtıldı."
+},
+{
+"id": "tr_b8286167bdbe",
+"parca": 2,
+"puan": 0.067,
+"o": "Soru sormak için bu kelime cümlenin başına geçer:",
+"whisper": "Merhaba, ben bu kursun anlatıcısıyım. Her gün biraz pratik yaparak İngilizcenizi adım adım geliştireceğiz. Acele etmeyin, dinleyin, tekrar edin ve kendinize güvenin."
+},
+{
+"id": "tr_d04de85c75a3",
+"parca": 2,
+"puan": 0.5,
+"o": "uyum, uyma.",
+"whisper": "Uyum, uyuma."
+},
+{
+"id": "tr_d19794cd0d53",
+"parca": 2,
+"puan": 0.4,
+"o": "çevrimiçi, internette.",
+"whisper": "Çevrim İçi İnternette"
 }
 ]
