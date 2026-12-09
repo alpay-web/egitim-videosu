@@ -18,12 +18,13 @@ REL = "https://github.com/alpay-web/egitim-videosu/releases/download"
 sh("nvidia-smi -L; free -g; nproc; df -h /tmp /kaggle/working")
 _P = subprocess.run(f"wget -q -O - {REPO}/uretim/parca.txt", shell=True, capture_output=True, text=True).stdout.split()
 BENCH = _P[0] == "bench"
-NO = 2 if BENCH else int(_P[0])
-LOG.write(f"### parça {NO}\n")
+NOLAR = [2] if BENCH else [int(x) for x in _P if x.isdigit()]
+NO = NOLAR[0]
+LOG.write(f"### parça {NO}\n### parçalar {NOLAR}\n")
 sh(f"cd {T} && wget -q -O ref_tr.wav {REPO}/ses_deneme2/ref_tr_kadin.wav && wget -q -O ref_E.wav {REPO}/ses_deneme2/refs/en_erkek_Easton.wav "
-   f"&& wget -q -O ref_M.wav {REPO}/ses_deneme2/refs/en_kadin_Maeve.wav && wget -q -O ayar.json {REPO}/uretim/ayar.json "
-   f"&& wget -q -O parca.json {REPO}/uretim/parca_{NO:02d}.json && ls -la")
-AYAR = json.load(open(f"{T}/ayar.json", encoding="utf-8")); IST = json.load(open(f"{T}/parca.json", encoding="utf-8"))["istekler"]
+   f"&& wget -q -O ref_M.wav {REPO}/ses_deneme2/refs/en_kadin_Maeve.wav && wget -q -O ayar.json {REPO}/uretim/ayar.json && "
+   + " && ".join(f"wget -q -O parca_{n:02d}.json {REPO}/uretim/parca_{n:02d}.json" for n in NOLAR) + " && ls -la")
+AYAR = json.load(open(f"{T}/ayar.json", encoding="utf-8")); IST = [r for n in NOLAR for r in json.load(open(f"{T}/parca_{n:02d}.json", encoding="utf-8"))["istekler"]]
 # 1) audio.cpp: önceki oturumda derlenmiş ikiliyi kullan, yoksa derle
 A = f"{T}/audio.cpp"; EL = f"{A}/build/el"
 def cli_bul():
@@ -95,10 +96,12 @@ if BENCH:  # hız ölçümü: aynı 24 istek, farklı ayarlar
     LOG.write(f"### BENCH F_iki_GPU ({en}): {n}/48 ses, {time.time()-t0:.0f} sn\n")
     sh(f"tail -5 {T}/f0.log {T}/f1.log; free -g")
     LOG.write("BİTTİ\n"); sys.exit(0)
-yarim = [IST[0::2], IST[1::2]]
+yarim = [IST, []]   # ölçüm: iki süreç aynı anda çok yavaşlıyor (bellek/disk), tek süreç daha verimli
 def komut(g, dosya, cikis):
-    return (f"CUDA_VISIBLE_DEVICES={g} {CLI} --task clon --family fish_drama3 --backend cuda --model {GG} --threads 2 "
-            f"--session-option fish_drama3.cpu_expert_layers=20 --session-option fish_drama3.context_length=2048 "
+    return (f"CUDA_VISIBLE_DEVICES={g} {CLI} --task clon --family fish_drama3 --backend cuda --model {GG} --threads 4 "
+            f"--session-option fish_drama3.cpu_expert_layers=0 --session-option fish_drama3.disk_experts=true "
+            f"--session-option fish_drama3.expert_cache_size=16 --session-option fish_drama3.disk_expert_read_threads=4 "
+            f"--session-option fish_drama3.perf_mode=cuda_perf --session-option fish_drama3.context_length=2048 "
             f"--request-sequence {dosya} --out-dir {cikis} --metrics")
 os.makedirs(f"{W}/paket", exist_ok=True)
 sira = [0, 0]; calisan = {}; uretilen = 0; hata = [0, 0]
@@ -119,7 +122,7 @@ def paketle(g, c, k):
         for f in glob.glob(f"{c}/*.flac"): tf.add(f, arcname=os.path.basename(f))
     uretilen += len(wavlar)
     subprocess.run(f"rm -rf {c}", shell=True)
-for g in (0, 1): baslat(g)
+baslat(0)
 while calisan:
     time.sleep(20)
     for g in list(calisan):

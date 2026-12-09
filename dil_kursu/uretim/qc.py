@@ -5,7 +5,7 @@ from scipy.signal import resample_poly
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "telaffuz")); import normal
 from faster_whisper import WhisperModel
 N, I, K, D = int(sys.argv[1]), int(sys.argv[2]), int(sys.argv[3]), sys.argv[4]
-IST = {r["id"]: r for r in json.load(open(os.path.join(os.path.dirname(__file__), f"parca_{N:02d}.json"), encoding="utf-8"))["istekler"]}
+IST = {r["id"]: r for f in glob.glob(os.path.join(os.path.dirname(__file__), "parca_*.json")) for r in json.load(open(f, encoding="utf-8"))["istekler"]}
 dosyalar = sorted(glob.glob(f"{D}/*.flac"))[I::K]
 m = WhisperModel("large-v3-turbo", device="cpu", compute_type="int8", cpu_threads=4)
 def kanon(s, dil):
