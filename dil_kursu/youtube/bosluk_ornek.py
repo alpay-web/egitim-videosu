@@ -1,7 +1,7 @@
 import glob, subprocess, numpy as np, soundfile as sf, sys, os
 sys.path.insert(0, os.path.dirname(__file__)); from kelime_bosluk import bosluk_ekle
 from faster_whisper import WhisperModel
-m = WhisperModel("large-v3-turbo", device="cpu", compute_type="int8")
+m = WhisperModel("large-v3", device="cpu", compute_type="int8")
 SR = 24000
 def oku(f):
     r = subprocess.run(["ffmpeg", "-v", "error", "-i", f, "-af", "atempo=0.85", "-ar", str(SR), "-ac", "1", "-f", "f32le", "-"], capture_output=True, check=True)
@@ -19,7 +19,7 @@ for f in sorted(glob.glob(f"{D}/*.flac")):
     print(os.path.basename(f), len(w), "kelime")
     klip.append((x, w))
 p = [np.zeros(int(0.4 * SR), np.float32)]
-for ek in (0.0, 0.05, 0.08, 0.12):
+for ek in (0.0, 0.12, 0.15):
     p += [bip(), np.zeros(int(0.6 * SR), np.float32)]
     for x, w in klip: p += [bosluk_ekle(x, SR, w, ek), np.zeros(int(0.8 * SR), np.float32)]
 sf.write("bosluk_ornek.wav", np.concatenate(p), SR)
