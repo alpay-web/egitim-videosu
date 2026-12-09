@@ -1,0 +1,19 @@
+name: Dil kursu - Kelime aralığı örneği
+on:
+  push:
+    branches: [dil-kursu-pilot]
+    paths: ["dil_kursu/youtube/bosluk_ornek.py"]
+permissions:
+  contents: write
+jobs:
+  ornek:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get install -y -q ffmpeg >/dev/null; pip install -q faster-whisper soundfile scipy
+      - run: python dil_kursu/youtube/bosluk_ornek.py
+      - run: |
+          gh release delete bosluk-ornek -y --cleanup-tag 2>/dev/null || true
+          gh release create bosluk-ornek Ingilizce_kelime_araligi_karsilastirma.mp3 --target dil-kursu-pilot --prerelease -t bosluk-ornek -n "Kelime aralığı örneği"
