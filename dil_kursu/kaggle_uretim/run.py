@@ -19,6 +19,8 @@ sh("nvidia-smi -L; free -g; nproc; df -h /tmp /kaggle/working")
 _P = subprocess.run(f"wget -q -O - {REPO}/uretim/parca.txt", shell=True, capture_output=True, text=True).stdout.split()
 BENCH = _P[0] == "bench"
 NOLAR = [2] if BENCH else [int(x) for x in _P if x.isdigit()]
+for x in _P:  # "sure=6.9": kalan kotaya göre oturum süresi (saat)
+    if x.startswith("sure="): SINIR = float(x[5:]) * 3600
 NO = NOLAR[0]
 LOG.write(f"### parça {NO}\n### parçalar {NOLAR}\n")
 sh(f"cd {T} && wget -q -O ref_tr.wav {REPO}/ses_deneme2/ref_tr_kadin.wav && wget -q -O ref_E.wav {REPO}/ses_deneme2/refs/en_erkek_Easton.wav "
