@@ -16,7 +16,9 @@ def sh(cmd, timeout=None, kuyruk=8000):
 REPO = "https://raw.githubusercontent.com/alpay-web/egitim-videosu/dil-kursu-pilot/dil_kursu"
 REL = "https://github.com/alpay-web/egitim-videosu/releases/download"
 sh("nvidia-smi -L; free -g; nproc; df -h /tmp /kaggle/working")
-NO = int(subprocess.run(f"wget -q -O - {REPO}/uretim/parca.txt", shell=True, capture_output=True, text=True).stdout.split()[0])
+_P = subprocess.run(f"wget -q -O - {REPO}/uretim/parca.txt", shell=True, capture_output=True, text=True).stdout.split()
+BENCH = _P[0] == "bench"
+NO = 2 if BENCH else int(_P[0])
 LOG.write(f"### parça {NO}\n")
 sh(f"cd {T} && wget -q -O ref_tr.wav {REPO}/ses_deneme2/ref_tr_kadin.wav && wget -q -O ref_E.wav {REPO}/ses_deneme2/refs/en_erkek_Easton.wav "
    f"&& wget -q -O ref_M.wav {REPO}/ses_deneme2/refs/en_kadin_Maeve.wav && wget -q -O ayar.json {REPO}/uretim/ayar.json "
@@ -64,6 +66,35 @@ def istek(r):
     return {"id": r["id"], "text": r["text"], "seed": 123, "max_tokens": r["max_tokens"], "voice_ref": REF[r["v"]],
             "options": {"reference_text": AYAR["ref_metin"][r["v"]]}}
 ALT = 250
+if BENCH:  # hız ölçümü: aynı 24 istek, farklı ayarlar
+    ornek = IST[:24]; os.makedirs(f"{W}/bench", exist_ok=True)
+    TEMEL = f"{CLI} --task clon --family fish_drama3 --backend cuda --model {GG} --threads 4 --session-option fish_drama3.context_length=2048"
+    AYARLAR = {
+        "A_cpu20": "--session-option fish_drama3.cpu_expert_layers=20",
+        "B_cpu20_perf": "--session-option fish_drama3.cpu_expert_layers=20 --session-option fish_drama3.perf_mode=cuda_perf",
+        "C_disk32_perf": "--session-option fish_drama3.cpu_expert_layers=0 --session-option fish_drama3.disk_experts=true --session-option fish_drama3.expert_cache_size=32 --session-option fish_drama3.disk_expert_read_threads=4 --session-option fish_drama3.perf_mode=cuda_perf",
+        "D_disk16_perf": "--session-option fish_drama3.cpu_expert_layers=0 --session-option fish_drama3.disk_experts=true --session-option fish_drama3.expert_cache_size=16 --session-option fish_drama3.disk_expert_read_threads=4 --session-option fish_drama3.perf_mode=cuda_perf",
+        "E_cpu24_perf": "--session-option fish_drama3.cpu_expert_layers=24 --session-option fish_drama3.perf_mode=cuda_perf",
+    }
+    json.dump({"requests": [istek(r) for r in ornek]}, open(f"{T}/bench.json", "w", encoding="utf-8"), ensure_ascii=False)
+    sonuc = {}
+    for ad, ek in AYARLAR.items():
+        c = f"{W}/bench/{ad}"; os.makedirs(c, exist_ok=True); t0 = time.time()
+        rc, out = sh(f"CUDA_VISIBLE_DEVICES=0 {TEMEL} {ek} --request-sequence {T}/bench.json --out-dir {c} 2>&1 | grep -v 'CUDA graphs' | tail -15", timeout=2400)
+        n = len(glob.glob(f"{c}/*.wav")); sonuc[ad] = {"sn": round(time.time() - t0), "ses": n}
+        LOG.write(f"### BENCH {ad}: {n}/24 ses, {time.time()-t0:.0f} sn\n")
+        subprocess.run(f"rm -rf {c}/*/", shell=True)
+    # iki GPU aynı anda (en iyi disk ayarıyla)
+    en = min((v["sn"], k) for k, v in sonuc.items() if v["ses"] == 24)[1] if any(v["ses"] == 24 for v in sonuc.values()) else "A_cpu20"
+    t0 = time.time(); ps = []
+    for g in (0, 1):
+        c = f"{W}/bench/F_iki_{g}"; os.makedirs(c, exist_ok=True)
+        ps.append(subprocess.Popen(f"CUDA_VISIBLE_DEVICES={g} {TEMEL.replace('--threads 4', '--threads 2')} {AYARLAR[en]} --request-sequence {T}/bench.json --out-dir {c} > {T}/f{g}.log 2>&1", shell=True))
+    for p in ps: p.wait()
+    n = sum(len(glob.glob(f"{W}/bench/F_iki_{g}/*.wav")) for g in (0, 1))
+    LOG.write(f"### BENCH F_iki_GPU ({en}): {n}/48 ses, {time.time()-t0:.0f} sn\n")
+    sh(f"tail -5 {T}/f0.log {T}/f1.log; free -g")
+    LOG.write("BİTTİ\n"); sys.exit(0)
 yarim = [IST[0::2], IST[1::2]]
 def komut(g, dosya, cikis):
     return (f"CUDA_VISIBLE_DEVICES={g} {CLI} --task clon --family fish_drama3 --backend cuda --model {GG} --threads 2 "
