@@ -572,5 +572,271 @@
 "puan": 0.4,
 "o": "çevrimiçi, internette.",
 "whisper": "Çevrim İçi İnternette"
+},
+{
+"id": "e_3528c2e97fff",
+"parca": 4,
+"puan": 0.5,
+"o": "benefits realisation",
+"whisper": "Benefits Realization"
+},
+{
+"id": "m_eda7c27a005b",
+"parca": 4,
+"puan": 0.0,
+"o": "seat belt",
+"whisper": "Seatbelt."
+},
+{
+"id": "tr_3b986ad2c1f8",
+"parca": 4,
+"puan": 0.4,
+"o": "Ders: Yükseköğretim.",
+"whisper": "Ders Yüksek Öğretim"
+},
+{
+"id": "tr_69e375fdfa5c",
+"parca": 4,
+"puan": 0.0,
+"o": "risk kaydı.",
+"whisper": "Giz Kaida."
+},
+{
+"id": "tr_7bd5de14dcc3",
+"parca": 4,
+"puan": 0.333,
+"o": "Eczane istasyonun karşısında.",
+"whisper": "Edzane İstasyonu'nun karşısında."
+},
+{
+"id": "m_ee313464599a",
+"parca": 4,
+"puan": 0.5,
+"o": "benefits realisation",
+"whisper": "Benefits Realization"
+},
+{
+"id": "tr_524cc509b828",
+"parca": 4,
+"puan": 0.0,
+"o": "Dikkatlice sür.",
+"whisper": "Dikkatli cesur."
+},
+{
+"id": "tr_61d456128668",
+"parca": 4,
+"puan": 0.4,
+"o": "Çevrimiçi ödeyebilirsiniz.",
+"whisper": "Çevrim içi ödeyebilirsiniz."
+},
+{
+"id": "e_25efb91c344f",
+"parca": 4,
+"puan": 0.5,
+"o": "A. deter.",
+"whisper": "A. Detur."
+},
+{
+"id": "m_8161f25deb4a",
+"parca": 4,
+"puan": 0.5,
+"o": "D. whose.",
+"whisper": "D. Who's"
+},
+{
+"id": "tr_1cc8646f40de",
+"parca": 4,
+"puan": 0.333,
+"o": "Ders: İlgi zamirleri.",
+"whisper": "Ders İlgiz Amirleri"
+},
+{
+"id": "m_11d4fa497102",
+"parca": 4,
+"puan": 0.5,
+"o": "What's your favourite colour?",
+"whisper": "What's your favorite color?"
+},
+{
+"id": "m_fff1c488db1e",
+"parca": 4,
+"puan": 0.0,
+"o": "pay back",
+"whisper": "Payback."
+},
+{
+"id": "tr_2c3b8c39a8fa",
+"parca": 4,
+"puan": 0.571,
+"o": "krediyle satın almak.",
+"whisper": "Kredi ile satın almak"
+},
+{
+"id": "e_c653683294f1",
+"parca": 4,
+"puan": 0.5,
+"o": "What's your favourite colour?",
+"whisper": "What's your favorite color?"
+},
+{
+"id": "tr_2b73ea7f3060",
+"parca": 4,
+"puan": 0.4,
+"o": "onay, rıza.",
+"whisper": "Onay, že za."
+},
+{
+"id": "tr_77cde16b75be",
+"parca": 4,
+"puan": 0.5,
+"o": "çocuk (günlük dil).",
+"whisper": "Çocuk"
+},
+{
+"id": "tr_095bca0cca37",
+"parca": 4,
+"puan": 0.5,
+"o": "denemek (giysi).",
+"whisper": "Denemek Giyisi"
+},
+{
+"id": "tr_cf6096c44cc1",
+"parca": 4,
+"puan": 0.25,
+"o": "maaş.",
+"whisper": "Mosh"
+},
+{
+"id": "tr_ecfd9036f05e",
+"parca": 4,
+"puan": 0.5,
+"o": "unsur, öğe.",
+"whisper": "Unsur. Ö."
+},
+{
+"id": "tr_fc740d0a5145",
+"parca": 4,
+"puan": 0.0,
+"o": "ödünç almak.",
+"whisper": "Ödün çalmak"
+},
+{
+"id": "e_2757faf87c2c",
+"parca": 4,
+"puan": 0.4,
+"o": "a seat belt.",
+"whisper": "A seatbelt."
+},
+{
+"id": "m_02eed36b0c7c",
+"parca": 4,
+"puan": 0.4,
+"o": "owe",
+"whisper": "Oh"
+},
+{
+"id": "tr_7998941ceeaa",
+"parca": 4,
+"puan": 0.5,
+"o": "iş gerekçesi.",
+"whisper": "Iş Gerekçesi"
+},
+{
+"id": "e_a1554b0f25a4",
+"parca": 4,
+"puan": 0.571,
+"o": "wear a seat belt.",
+"whisper": "Wear a seatbelt."
+},
+{
+"id": "m_113cec9e4063",
+"parca": 4,
+"puan": 0.5,
+"o": "A. whose.",
+"whisper": "A. Who's"
+},
+{
+"id": "tr_11ea80b138aa",
+"parca": 4,
+"puan": 0.5,
+"o": "işlemek (suç).",
+"whisper": "Üçlemek, suç."
+},
+{
+"id": "tr_8d96ac28609e",
+"parca": 4,
+"puan": 0.571,
+"o": "Modayla çok ilgileniyor.",
+"whisper": "Moda ile çok ilgileniyor."
+},
+{
+"id": "e_8c20a470ec6e",
+"parca": 4,
+"puan": 0.5,
+"o": "owe",
+"whisper": "O"
+},
+{
+"id": "e_a80297837925",
+"parca": 4,
+"puan": 0.0,
+"o": "seat belt",
+"whisper": "Seatbelt."
+},
+{
+"id": "tr_69d3b14dfd37",
+"parca": 4,
+"puan": 0.5,
+"o": "kazanmak (para).",
+"whisper": "Tazanmak para."
+},
+{
+"id": "tr_ca55d563e586",
+"parca": 4,
+"puan": 0.571,
+"o": "soğan.",
+"whisper": "So."
+},
+{
+"id": "tr_d0009ca16002",
+"parca": 4,
+"puan": 0.5,
+"o": "maç.",
+"whisper": "Match."
+},
+{
+"id": "m_ed3897b85234",
+"parca": 4,
+"puan": 0.5,
+"o": "C. whose.",
+"whisper": "C. Who's"
+},
+{
+"id": "tr_69d9eef1b2da",
+"parca": 4,
+"puan": 0.4,
+"o": "Yeni hedefleri ne?",
+"whisper": "Yeni hedeflerine"
+},
+{
+"id": "tr_7006143dae1e",
+"parca": 4,
+"puan": 0.4,
+"o": "tarih (ders, bilim).",
+"whisper": "Tarih derim."
+},
+{
+"id": "tr_78852b9b2573",
+"parca": 4,
+"puan": 0.571,
+"o": "E-posta adresin ne?",
+"whisper": "e-posta adresini"
+},
+{
+"id": "tr_edb52f286938",
+"parca": 4,
+"puan": 0.571,
+"o": "Geri ödeme süresi ne?",
+"whisper": "Geri ödeme süresine"
 }
 ]
