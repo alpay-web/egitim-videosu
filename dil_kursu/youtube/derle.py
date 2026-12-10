@@ -130,9 +130,14 @@ if SURE.get("_ayar") != _AYAR_IZI: SURE = {"_ayar": _AYAR_IZI}   # ayar değişt
 def sure(b):
     k = f"{b[0]}{'_g' if b[1] else ''}"
     if k not in SURE:
-        x = birim_sesi(*b); SURE[k] = None if x is None else len(x) / SR
+        once = len(EKSIK); x = birim_sesi(*b)
+        if x is not None and len(EKSIK) > once: return len(x) / SR   # eksik sesli süre önbelleğe yazılmaz
+        SURE[k] = None if x is None else len(x) / SR
         json.dump(SURE, open(SUREF, "w"))
     return SURE[k]
+
+def tam_mi(b):  # birimin bütün sesleri üretilmiş mi (süre önbellekten gelse bile kontrol et)
+    once = len(EKSIK); x = birim_sesi(*b); return x is None or len(EKSIK) == once
 
 videolar, cur, top = [], [], 0.0
 for b in BIRIMLER:
@@ -140,10 +145,13 @@ for b in BIRIMLER:
     s = sure(b)
     if s is None: continue
     if cur and top + s > SINIR: videolar.append(cur); cur, top = [], 0.0
+    if len(videolar) >= ILK - 1 and not tam_mi(b):
+        print("sesi eksik birim:", b, "— bu bölüm henüz derlenmez"); cur = []; break
     cur.append(b); top += s
 else:
     if cur: videolar.append(cur)
 
+EKSIK.clear()
 for vn in range(ILK, min(ILK + ADET, len(videolar) + 1)):
     birim = videolar[vn - 1]; parcalar, liste, bolum, t = [], [], [], 0.0
     for i, b in enumerate(birim):
