@@ -838,5 +838,446 @@
 "puan": 0.571,
 "o": "Geri ödeme süresi ne?",
 "whisper": "Geri ödeme süresine"
+},
+{
+"id": "e_b6807d77ab20",
+"parca": 5,
+"puan": 0.0,
+"o": "mock-up",
+"whisper": "Mockup."
+},
+{
+"id": "e_d97bc0ec2b91",
+"parca": 5,
+"puan": 0.571,
+"o": "arrange a viewing",
+"whisper": "A range of viewing."
+},
+{
+"id": "e_fbd6712e94a0",
+"parca": 5,
+"puan": 0.4,
+"o": "C. turn out.",
+"whisper": "C. Turnout."
+},
+{
+"id": "tr_266e1983ab7a",
+"parca": 5,
+"puan": 0.182,
+"o": "vücut.",
+"whisper": "Widget"
+},
+{
+"id": "tr_9127fce8e46a",
+"parca": 5,
+"puan": 0.571,
+"o": "hoşça kal, güle güle.",
+"whisper": "Hoşçakal, güle güle."
+},
+{
+"id": "tr_a12966440d30",
+"parca": 5,
+"puan": 0.5,
+"o": "bilim, fen.",
+"whisper": "Bilim sen."
+},
+{
+"id": "tr_bc05119897ce",
+"parca": 5,
+"puan": 0.0,
+"o": "Hikâyeyi bitirirken:",
+"whisper": "Merhaba, ben bu kursun anlatıcısıyım. Her gün biraz pratik yaparak İngilizcenizi adım adım geliştireceğiz."
+},
+{
+"id": "tr_bfc11b972e59",
+"parca": 5,
+"puan": 0.5,
+"o": "web sitesi.",
+"whisper": "Web sitesi"
+},
+{
+"id": "e_c48ffcb8cea1",
+"parca": 5,
+"puan": 0.4,
+"o": "E. break down.",
+"whisper": "E. Breakdown."
+},
+{
+"id": "m_8f41cd7f4d38",
+"parca": 5,
+"puan": 0.5,
+"o": "core",
+"whisper": "Cool."
+},
+{
+"id": "m_c671c6ecd4b6",
+"parca": 5,
+"puan": 0.286,
+"o": "The novel, which was",
+"whisper": "The novel, which was payful is having us next to Nate mean. May Mount Semphill had a payful is having us next to Nate."
+},
+{
+"id": "tr_5f02ee3285f0",
+"parca": 5,
+"puan": 0.5,
+"o": "güzergâh, yol.",
+"whisper": "Yüzergah, yol"
+},
+{
+"id": "tr_9c79d3cbd210",
+"parca": 5,
+"puan": 0.4,
+"o": "prens.",
+"whisper": "Piraz."
+},
+{
+"id": "tr_4f8b264f502c",
+"parca": 5,
+"puan": 0.0,
+"o": "Doğrudan söylenen söz şöyle olsun:",
+"whisper": "Merhaba, ben bu kursun anlatıcısıyım. Her gün biraz pratik yaparak İngilizcenizi adım adım geliştireceğiz. Acele etmeyin, dinleyin, tek..."
+},
+{
+"id": "tr_6eec0834efcf",
+"parca": 5,
+"puan": 0.5,
+"o": "uçağı kaçırmak.",
+"whisper": "Ucağı kaçırmak"
+},
+{
+"id": "tr_7484d1b8e6cd",
+"parca": 5,
+"puan": 0.5,
+"o": "uğruna, hatırına.",
+"whisper": "Oluruna, hatırına."
+},
+{
+"id": "tr_c8ee99c85db5",
+"parca": 5,
+"puan": 0.5,
+"o": "etkileşimde bulunmak.",
+"whisper": "Etkilişimde bulunmak."
+},
+{
+"id": "tr_ed825025b443",
+"parca": 5,
+"puan": 0.5,
+"o": "bağlam diyagramı.",
+"whisper": "Bağlam Diagramı"
+},
+{
+"id": "tr_5fae114281d3",
+"parca": 5,
+"puan": 0.5,
+"o": "hiciv, taşlama.",
+"whisper": "Hicif Taşlama"
+},
+{
+"id": "tr_696cef8429ec",
+"parca": 5,
+"puan": 0.0,
+"o": "Dikkat: birden fazla diş için kelime değişir:",
+"whisper": "Merhaba, ben bu kursun anlatıcısıyım. Her gün biraz pratik yaparak İngilizcenizi adım adım geliştireceğiz. Acele etmeyin, dinleyin, tekrar edin ve kendinize..."
+},
+{
+"id": "tr_c2c045d22df9",
+"parca": 5,
+"puan": 0.5,
+"o": "ilgili, meraklı.",
+"whisper": "Iğgili, meraklı."
+},
+{
+"id": "tr_e91d3d6c2ba4",
+"parca": 5,
+"puan": 0.571,
+"o": "doğa.",
+"whisper": "Toa."
+},
+{
+"id": "e_6661f2706c04",
+"parca": 5,
+"puan": 0.5,
+"o": "B. loyal.",
+"whisper": "be loyal"
+},
+{
+"id": "e_f899e50cca22",
+"parca": 5,
+"puan": 0.5,
+"o": "The sea.",
+"whisper": "The C."
+},
+{
+"id": "m_47d2a9405325",
+"parca": 5,
+"puan": 0.5,
+"o": "its food.",
+"whisper": "It's food."
+},
+{
+"id": "m_68df7b718913",
+"parca": 5,
+"puan": 0.0,
+"o": "break down.",
+"whisper": "Breakdown."
+},
+{
+"id": "m_9d9a3e2cb0e3",
+"parca": 5,
+"puan": 0.0,
+"o": "mock-up",
+"whisper": "Mockup."
+},
+{
+"id": "tr_752406ee05e9",
+"parca": 5,
+"puan": 0.5,
+"o": "internet, ağ.",
+"whisper": "İnternet. A."
+},
+{
+"id": "tr_9acf9b2995e7",
+"parca": 5,
+"puan": 0.0,
+"o": "Sonuç bildirmek için:",
+"whisper": "Merhaba, ben bu kursun anlatıcısıyım. Her gün biraz pratik yaparak İngilizcenizi adım adım geliştireceğiz."
+},
+{
+"id": "tr_9f76435adca6",
+"parca": 5,
+"puan": 0.571,
+"o": "oy birliğiyle alınan.",
+"whisper": "Oy birliği ile alınan"
+},
+{
+"id": "tr_afe3810270e5",
+"parca": 5,
+"puan": 0.333,
+"o": "yer.",
+"whisper": "Yaş"
+},
+{
+"id": "tr_bb1aafad6bdb",
+"parca": 5,
+"puan": 0.571,
+"o": "Amatör bir ligde oynuyor.",
+"whisper": "Amatör birlikte oynuyor."
+},
+{
+"id": "tr_c32677ea1deb",
+"parca": 5,
+"puan": 0.0,
+"o": "Zıtlık bildirmek için:",
+"whisper": "Merhaba, ben bu kursun anlatıcısıyım. Her gün biraz pratik yaparak İngilizcenizi adım adım geliştireceğiz."
+},
+{
+"id": "tr_0dd88468eb75",
+"parca": 5,
+"puan": 0.0,
+"o": "yan etki.",
+"whisper": "Yanetki."
+},
+{
+"id": "tr_4145283419f3",
+"parca": 5,
+"puan": 0.5,
+"o": "öğün, yemek.",
+"whisper": "Döğün Yemek"
+},
+{
+"id": "tr_49c93fa31d99",
+"parca": 5,
+"puan": 0.333,
+"o": "Can neyde iyi?",
+"whisper": "Cam neydi iyi?"
+},
+{
+"id": "tr_6d8549e3a76b",
+"parca": 5,
+"puan": 0.5,
+"o": "izlenebilirlik matrisi.",
+"whisper": "İZLENEBİLİRLİK MATRISİ"
+},
+{
+"id": "tr_8d5cfddd89bc",
+"parca": 5,
+"puan": 0.0,
+"o": "Hikâyeye başlarken:",
+"whisper": "Merhaba, ben bu kursun anlatıcısıyım. Her gün biraz pratik yaparak İngilizcenizi adım adım geliştireceğiz."
+},
+{
+"id": "tr_be9735e6e75f",
+"parca": 5,
+"puan": 0.571,
+"o": "Türkiye yemekleriyle ünlüdür.",
+"whisper": "Türkiye Yemekleri ile ünlüdür."
+},
+{
+"id": "e_b1855e75f1ec",
+"parca": 5,
+"puan": 0.5,
+"o": "D. fare.",
+"whisper": "D, fair."
+},
+{
+"id": "m_03d3c727fbda",
+"parca": 5,
+"puan": 0.5,
+"o": "in Rize.",
+"whisper": "In Ries."
+},
+{
+"id": "m_358ae2a1816c",
+"parca": 5,
+"puan": 0.571,
+"o": "raw",
+"whisper": "Roar."
+},
+{
+"id": "m_53f2bf38c401",
+"parca": 5,
+"puan": 0.333,
+"o": "gym",
+"whisper": "Jim."
+},
+{
+"id": "tr_11b642a689ae",
+"parca": 5,
+"puan": 0.5,
+"o": "Bu, depozito.",
+"whisper": "Bu deposito."
+},
+{
+"id": "tr_b31c495d8708",
+"parca": 5,
+"puan": 0.0,
+"o": "kronik, süreğen.",
+"whisper": "KROİK SUREAN"
+},
+{
+"id": "m_4cca770fc2a4",
+"parca": 5,
+"puan": 0.5,
+"o": "C. profit.",
+"whisper": "See Profit."
+},
+{
+"id": "m_694b78e31d36",
+"parca": 5,
+"puan": 0.0,
+"o": "turn out",
+"whisper": "Turnout."
+},
+{
+"id": "tr_0a8041e36a99",
+"parca": 5,
+"puan": 0.333,
+"o": "lobi yapmak; lobi.",
+"whisper": "Lobby yapmak. Lobby."
+},
+{
+"id": "tr_258d8fc75081",
+"parca": 5,
+"puan": 0.5,
+"o": "kâğıt; gazete.",
+"whisper": "Kayıt Gazete"
+},
+{
+"id": "tr_29891b4484f6",
+"parca": 5,
+"puan": 0.0,
+"o": "Anlamadığınızı söylemek için:",
+"whisper": "Merhaba, ben bu kursun anlatıcısıyım. Her gün biraz pratik yaparak İngilizcenizi adım adım geliştireceğiz. Acele etmeyin."
+},
+{
+"id": "tr_757394a47587",
+"parca": 5,
+"puan": 0.5,
+"o": "anne (günlük dil).",
+"whisper": "Anne."
+},
+{
+"id": "tr_7f0f8e512a30",
+"parca": 5,
+"puan": 0.5,
+"o": "baba (günlük dil).",
+"whisper": "Baba."
+},
+{
+"id": "tr_f347fc6dca3b",
+"parca": 5,
+"puan": 0.571,
+"o": "Kuruyemişe alerjim var.",
+"whisper": "Kuru yemişe alerjim var."
+},
+{
+"id": "e_3ddcefb29b0f",
+"parca": 5,
+"puan": 0.5,
+"o": "D. neighbourhood.",
+"whisper": "D. Neighborhood"
+},
+{
+"id": "e_c411d921252a",
+"parca": 5,
+"puan": 0.0,
+"o": "hard-working",
+"whisper": "Hardworking."
+},
+{
+"id": "m_ffae328b4da6",
+"parca": 5,
+"puan": 0.0,
+"o": "turn out.",
+"whisper": "Turnout."
+},
+{
+"id": "tr_7acf114b09d6",
+"parca": 5,
+"puan": 0.5,
+"o": "Gençken dansçıydı.",
+"whisper": "Kendiken dansçıydı."
+},
+{
+"id": "e_e90599c184a7",
+"parca": 5,
+"puan": 0.0,
+"o": "turn out",
+"whisper": "Turnout."
+},
+{
+"id": "m_a9af360191c2",
+"parca": 5,
+"puan": 0.571,
+"o": "arrange a viewing",
+"whisper": "a range of viewing."
+},
+{
+"id": "tr_0fbb9f710476",
+"parca": 5,
+"puan": 0.0,
+"o": "yıl dönümü.",
+"whisper": "Yıldönümü"
+},
+{
+"id": "tr_14e9a0b9d84d",
+"parca": 5,
+"puan": 0.5,
+"o": "Grip oldum.",
+"whisper": "Trip oldum."
+},
+{
+"id": "tr_74728adca866",
+"parca": 5,
+"puan": 0.0,
+"o": "denetim izi.",
+"whisper": "Denetimizi"
+},
+{
+"id": "tr_d6b2fd993715",
+"parca": 5,
+"puan": 0.5,
+"o": "pazar, çarşı.",
+"whisper": "Pazar Çerşi"
 }
 ]
