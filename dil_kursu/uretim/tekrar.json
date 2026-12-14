@@ -1279,5 +1279,425 @@
 "puan": 0.5,
 "o": "pazar, çarşı.",
 "whisper": "Pazar Çerşi"
+},
+{
+"id": "m_40b6f79450f9",
+"parca": 6,
+"puan": 0.0,
+"o": "start-up",
+"whisper": "Startup."
+},
+{
+"id": "tr_23ee46984d15",
+"parca": 6,
+"puan": 0.4,
+"o": "havayolu şirketi.",
+"whisper": "Hava Yolu Şirketi"
+},
+{
+"id": "tr_a9fb26a04898",
+"parca": 6,
+"puan": 0.545,
+"o": "Ay'daki yerçekimi çok daha zayıf.",
+"whisper": "Aydaki yer çekimi çok daha zayıf."
+},
+{
+"id": "tr_f97fc6621ad6",
+"parca": 6,
+"puan": 0.0,
+"o": "motive etmek.",
+"whisper": "Motivetmek."
+},
+{
+"id": "e_89cc7749db19",
+"parca": 6,
+"puan": 0.286,
+"o": "bin",
+"whisper": "Then,"
+},
+{
+"id": "e_92220297bf71",
+"parca": 6,
+"puan": 0.5,
+"o": "ageing population",
+"whisper": "Aging population"
+},
+{
+"id": "e_eaa1c858698d",
+"parca": 6,
+"puan": 0.5,
+"o": "cash machine",
+"whisper": "Cache Machine"
+},
+{
+"id": "m_40d69b0776f1",
+"parca": 6,
+"puan": 0.0,
+"o": "per cent",
+"whisper": "Percent."
+},
+{
+"id": "tr_6a3f7ce6e088",
+"parca": 6,
+"puan": 0.5,
+"o": "kriket.",
+"whisper": "Cricut"
+},
+{
+"id": "tr_af9a6965fee1",
+"parca": 6,
+"puan": 0.571,
+"o": "Everest'in tam yüksekliği ne?",
+"whisper": "Everest'in tam yüksekliğine"
+},
+{
+"id": "tr_cf03a4f61401",
+"parca": 6,
+"puan": 0.0,
+"o": "Olumlu cümlede:",
+"whisper": "Merhaba, ben bu kursun anlatıcısıyım. Her gün biraz pratik yaparak İngilizcenizi adım adım geliştirin."
+},
+{
+"id": "e_eda0dbd7342b",
+"parca": 6,
+"puan": 0.571,
+"o": "tie",
+"whisper": "Thai."
+},
+{
+"id": "tr_b83b51b11e3a",
+"parca": 6,
+"puan": 0.4,
+"o": "metro; yer altı.",
+"whisper": "Metro, Yeraltı"
+},
+{
+"id": "tr_d58ed07bfb6c",
+"parca": 6,
+"puan": 0.5,
+"o": "büyük kısmı.",
+"whisper": "Büyük kısma."
+},
+{
+"id": "tr_f615ca08d1e2",
+"parca": 6,
+"puan": 0.286,
+"o": "caz.",
+"whisper": "Jass."
+},
+{
+"id": "tr_1baace646ba6",
+"parca": 6,
+"puan": 0.444,
+"o": "dönem.",
+"whisper": "Dona."
+},
+{
+"id": "tr_7d23ff5d19d4",
+"parca": 6,
+"puan": 0.179,
+"o": "Çıkarırken:",
+"whisper": "Merhaba, ben bu kursun anlatıcısıyım. Her gün biraz pratik yaparak İngilizcenizi..."
+},
+{
+"id": "tr_abae15a4e919",
+"parca": 6,
+"puan": 0.533,
+"o": "beyzbol.",
+"whisper": "Baseball"
+},
+{
+"id": "tr_d591a29628b4",
+"parca": 6,
+"puan": 0.5,
+"o": "iş görüşmesi.",
+"whisper": "Dış Görüşmesi"
+},
+{
+"id": "tr_fc2fbb2fa688",
+"parca": 6,
+"puan": 0.4,
+"o": "ay (gök cismi).",
+"whisper": "Ay, gimsi."
+},
+{
+"id": "e_708f4dc06b1f",
+"parca": 6,
+"puan": 0.364,
+"o": "litre",
+"whisper": "Leader."
+},
+{
+"id": "e_971ecd60d4a8",
+"parca": 6,
+"puan": 0.5,
+"o": "E. had.",
+"whisper": "He had."
+},
+{
+"id": "e_9cd9bf805481",
+"parca": 6,
+"puan": 0.0,
+"o": "fire fighter",
+"whisper": "Firefighter."
+},
+{
+"id": "e_bfedf6738f1f",
+"parca": 6,
+"puan": 0.5,
+"o": "labour shortage",
+"whisper": "Labor shortage."
+},
+{
+"id": "m_7f8368294304",
+"parca": 6,
+"puan": 0.417,
+"o": "Despite many setbacks, she was",
+"whisper": "Despite many setbacks, she was many setbacks, she was any find him on the standlings, an English beating bay."
+},
+{
+"id": "tr_070fe08ae249",
+"parca": 6,
+"puan": 0.571,
+"o": "kuruyemiş, fındık türü.",
+"whisper": "Kuru yemiş fındık türü."
+},
+{
+"id": "tr_36f43437aea9",
+"parca": 6,
+"puan": 0.0,
+"o": "iş yükü.",
+"whisper": "Uşyükü."
+},
+{
+"id": "tr_49c0798b61cb",
+"parca": 6,
+"puan": 0.571,
+"o": "Hangi havayoluyla uçuyorsun?",
+"whisper": "Hangi hava yoluyla uçuyorsun?"
+},
+{
+"id": "tr_888f60ebadf7",
+"parca": 6,
+"puan": 0.5,
+"o": "sivil; medeni.",
+"whisper": "Sivil, medeniyet."
+},
+{
+"id": "tr_ee4feb033819",
+"parca": 6,
+"puan": 0.5,
+"o": "havai fişek.",
+"whisper": "Hawaii Fişek"
+},
+{
+"id": "e_1aa53f35242d",
+"parca": 6,
+"puan": 0.5,
+"o": "guess",
+"whisper": "Yes."
+},
+{
+"id": "e_8c746c1fc75b",
+"parca": 6,
+"puan": 0.0,
+"o": "fee",
+"whisper": "Phi."
+},
+{
+"id": "m_18b91e0bab8e",
+"parca": 6,
+"puan": 0.5,
+"o": "E. so.",
+"whisper": "E, sew."
+},
+{
+"id": "m_220bf8370536",
+"parca": 6,
+"puan": 0.5,
+"o": "suit",
+"whisper": "Seat."
+},
+{
+"id": "m_7cbd22d84302",
+"parca": 6,
+"puan": 0.571,
+"o": "tie",
+"whisper": "Thai"
+},
+{
+"id": "tr_5ec7e76377cc",
+"parca": 6,
+"puan": 0.5,
+"o": "Diyaloğu dinleyin.",
+"whisper": "Dialogu dinleyin."
+},
+{
+"id": "tr_8d319643be87",
+"parca": 6,
+"puan": 0.0,
+"o": "Telefonu aç.",
+"whisper": "Telefonote."
+},
+{
+"id": "tr_aa6c5574d4d9",
+"parca": 6,
+"puan": 0.0,
+"o": "Çok eminseniz:",
+"whisper": "Merhaba, ben bu kursun anlatıcısıyım. Her gün biraz pratik yaparak İngilizcenizi adım adım geliştirin."
+},
+{
+"id": "e_e5cd865d4307",
+"parca": 6,
+"puan": 0.182,
+"o": "laughter",
+"whisper": "Ha, ha, ha, ha, ha, ha, ha."
+},
+{
+"id": "m_1cced94f80c6",
+"parca": 6,
+"puan": 0.5,
+"o": "tour",
+"whisper": "tool"
+},
+{
+"id": "m_f95934704977",
+"parca": 6,
+"puan": 0.444,
+"o": "hall",
+"whisper": "Whole."
+},
+{
+"id": "tr_254fffec3301",
+"parca": 6,
+"puan": 0.5,
+"o": "İngilizcen mükemmel.",
+"whisper": "İngilizcem mükemmel."
+},
+{
+"id": "tr_376579cfac22",
+"parca": 6,
+"puan": 0.444,
+"o": "tıbbi.",
+"whisper": "To be."
+},
+{
+"id": "tr_554f41c1df40",
+"parca": 6,
+"puan": 0.571,
+"o": "Oda kahkahalarla doluydu.",
+"whisper": "O da kahkahalarla doluydu."
+},
+{
+"id": "tr_967e30280739",
+"parca": 6,
+"puan": 0.571,
+"o": "hokey.",
+"whisper": "Ok."
+},
+{
+"id": "tr_bf9fd1d807f4",
+"parca": 6,
+"puan": 0.125,
+"o": "Biraz eminseniz:",
+"whisper": "Merhaba, ben bu kursun anlatıcısıyım. Her gün biraz pratik yaparak İngilizcenizi adım adım geliştirin."
+},
+{
+"id": "tr_f8b13657931f",
+"parca": 6,
+"puan": 0.4,
+"o": "fırın.",
+"whisper": "Türen."
+},
+{
+"id": "e_68a18c155c3b",
+"parca": 6,
+"puan": 0.0,
+"o": "per cent",
+"whisper": "percent."
+},
+{
+"id": "tr_257237daea4f",
+"parca": 6,
+"puan": 0.5,
+"o": "ses (insan sesi).",
+"whisper": "SES"
+},
+{
+"id": "e_8cb75d8b5e86",
+"parca": 6,
+"puan": 0.353,
+"o": "The",
+"whisper": "Then we're at him."
+},
+{
+"id": "m_22b4ba8a611c",
+"parca": 6,
+"puan": 0.0,
+"o": "real-time",
+"whisper": "Realtime."
+},
+{
+"id": "m_8ab69e5af2da",
+"parca": 6,
+"puan": 0.5,
+"o": "B. more.",
+"whisper": "Be more."
+},
+{
+"id": "tr_0d21e8c35f73",
+"parca": 6,
+"puan": 0.167,
+"o": "tekrar etmek (sınava çalışmak).",
+"whisper": "Tekrar etmeyin, dinleyin, tekrar edin ve kendinize güvenin."
+},
+{
+"id": "e_f0d3277dc46d",
+"parca": 6,
+"puan": 0.5,
+"o": "D. integration.",
+"whisper": "De-integration."
+},
+{
+"id": "m_6c6540d2d4a6",
+"parca": 6,
+"puan": 0.25,
+"o": "laughter",
+"whisper": "Ha ha ha ha."
+},
+{
+"id": "m_9538722cd0fa",
+"parca": 6,
+"puan": 0.0,
+"o": "guy",
+"whisper": "Die."
+},
+{
+"id": "m_d8e82895458e",
+"parca": 6,
+"puan": 0.0,
+"o": "data flow",
+"whisper": "Dataflow."
+},
+{
+"id": "tr_0ad4dfe9f6e6",
+"parca": 6,
+"puan": 0.571,
+"o": "Kuruyemişe alerjisi var.",
+"whisper": "Kuru yemişe alerjisi var."
+},
+{
+"id": "tr_9ba485feb823",
+"parca": 6,
+"puan": 0.571,
+"o": "Ders: İş yerinde ilişkiler.",
+"whisper": "Ders İşyerinde İlişkiler"
+},
+{
+"id": "tr_be484ff826ca",
+"parca": 6,
+"puan": 0.0,
+"o": "İkisinin de olmadığını söylemek için:",
+"whisper": "Merhaba, ben bu kursun anlatıcısıyım. Her gün biraz pratik yaparak İngilizcenizi adım adım geliştireceğiz. Acele etmeyin, dinleyin, tekrar..."
 }
 ]
