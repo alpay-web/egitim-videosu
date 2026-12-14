@@ -1699,5 +1699,439 @@
 "puan": 0.0,
 "o": "İkisinin de olmadığını söylemek için:",
 "whisper": "Merhaba, ben bu kursun anlatıcısıyım. Her gün biraz pratik yaparak İngilizcenizi adım adım geliştireceğiz. Acele etmeyin, dinleyin, tekrar..."
+},
+{
+"id": "m_23a475507000",
+"parca": 7,
+"puan": 0.0,
+"o": "increase in",
+"whisper": "Increasing."
+},
+{
+"id": "m_80afb0905025",
+"parca": 7,
+"puan": 0.0,
+"o": "Eco-tourism.",
+"whisper": "Ecotourism"
+},
+{
+"id": "tr_42d3efcde579",
+"parca": 7,
+"puan": 0.5,
+"o": "dışarıda, dışarı.",
+"whisper": "Dışarı, dışarı."
+},
+{
+"id": "tr_bbbf209d25c9",
+"parca": 7,
+"puan": 0.5,
+"o": "kişisel antrenör.",
+"whisper": "Kişisel Entrenör"
+},
+{
+"id": "e_509231f4726e",
+"parca": 7,
+"puan": 0.0,
+"o": "check-up",
+"whisper": "Checkup."
+},
+{
+"id": "e_6a40e275a85f",
+"parca": 7,
+"puan": 0.5,
+"o": "sink",
+"whisper": "SYNC"
+},
+{
+"id": "m_67d4fafc0b64",
+"parca": 7,
+"puan": 0.5,
+"o": "gene",
+"whisper": "Jean."
+},
+{
+"id": "tr_28120f8da69b",
+"parca": 7,
+"puan": 0.5,
+"o": "iş kaybı.",
+"whisper": "Iş kaybı"
+},
+{
+"id": "tr_4e0c2535fabc",
+"parca": 7,
+"puan": 0.5,
+"o": "iş gücü.",
+"whisper": "Dış gücü"
+},
+{
+"id": "tr_573eb6bc9fcd",
+"parca": 7,
+"puan": 0.571,
+"o": "Doğalgazla yemek pişiriyoruz.",
+"whisper": "Doğal gazla yemek pişiriyoruz."
+},
+{
+"id": "m_15568e212e25",
+"parca": 7,
+"puan": 0.444,
+"o": "rate",
+"whisper": "Right."
+},
+{
+"id": "m_690beddf6e6c",
+"parca": 7,
+"puan": 0.571,
+"o": "such as smart watches,",
+"whisper": "such as smartwatches,"
+},
+{
+"id": "tr_174b16664cb8",
+"parca": 7,
+"puan": 0.5,
+"o": "iş arkadaşı.",
+"whisper": "Iş arkadaşı"
+},
+{
+"id": "tr_21b795be51e1",
+"parca": 7,
+"puan": 0.4,
+"o": "medya okuryazarlığı.",
+"whisper": "Medya Okur Yazarlığı"
+},
+{
+"id": "tr_72bb96fa5ec7",
+"parca": 7,
+"puan": 0.5,
+"o": "işten çıkarılmak.",
+"whisper": "Üstten çıkarılmak."
+},
+{
+"id": "tr_7a5fbd3d7760",
+"parca": 7,
+"puan": 0.571,
+"o": "Gemi altıda kalkıyor.",
+"whisper": "Gemi altı da kalkıyor."
+},
+{
+"id": "e_186866861503",
+"parca": 7,
+"puan": 0.5,
+"o": "E. with.",
+"whisper": "E, width."
+},
+{
+"id": "e_c071e92727e8",
+"parca": 7,
+"puan": 0.0,
+"o": "eco-tourism",
+"whisper": "Ecotourism."
+},
+{
+"id": "m_1eeae2c3eeb1",
+"parca": 7,
+"puan": 0.364,
+"o": "lorry",
+"whisper": "Laurie."
+},
+{
+"id": "tr_340d95ac5dac",
+"parca": 7,
+"puan": 0.0,
+"o": "turist tuzağı.",
+"whisper": "Turistuza."
+},
+{
+"id": "tr_92c26e65c184",
+"parca": 7,
+"puan": 0.5,
+"o": "şişman; yağ.",
+"whisper": "Şişman Ya"
+},
+{
+"id": "e_2164c3fade14",
+"parca": 7,
+"puan": 0.5,
+"o": "B. aware.",
+"whisper": "Be aware."
+},
+{
+"id": "e_55a9391385ab",
+"parca": 7,
+"puan": 0.333,
+"o": "gym",
+"whisper": "Jim."
+},
+{
+"id": "m_65538bd1d8d6",
+"parca": 7,
+"puan": 0.5,
+"o": "C. on.",
+"whisper": "See on."
+},
+{
+"id": "tr_59aa3ad11bde",
+"parca": 7,
+"puan": 0.5,
+"o": "etkinlik, olay.",
+"whisper": "Betkinlik Olay"
+},
+{
+"id": "tr_93f22d0ddc5b",
+"parca": 7,
+"puan": 0.571,
+"o": "yön.",
+"whisper": "Yeun"
+},
+{
+"id": "tr_c4b5064288a5",
+"parca": 7,
+"puan": 0.5,
+"o": "Talebinizi aldık.",
+"whisper": "Talebinize aldık."
+},
+{
+"id": "e_8af1b6f81985",
+"parca": 7,
+"puan": 0.5,
+"o": "D. with.",
+"whisper": "D, width."
+},
+{
+"id": "e_95e5725c19af",
+"parca": 7,
+"puan": 0.5,
+"o": "specialise in",
+"whisper": "specialize in."
+},
+{
+"id": "e_e6530305d69f",
+"parca": 7,
+"puan": 0.0,
+"o": "light bulb",
+"whisper": "lightbulb."
+},
+{
+"id": "m_03fad41f5b89",
+"parca": 7,
+"puan": 0.0,
+"o": "work out",
+"whisper": "Workout."
+},
+{
+"id": "m_aeffdb8101c7",
+"parca": 7,
+"puan": 0.0,
+"o": "eco-tourism",
+"whisper": "Ecotourism."
+},
+{
+"id": "m_cf89ecca728b",
+"parca": 7,
+"puan": 0.0,
+"o": "check-up",
+"whisper": "Checkup."
+},
+{
+"id": "tr_1b07cceccd7f",
+"parca": 7,
+"puan": 0.5,
+"o": "bakış açısı.",
+"whisper": "Bakış acısı"
+},
+{
+"id": "tr_30fb51a1ec7e",
+"parca": 7,
+"puan": 0.4,
+"o": "Kredinin vadesi ne?",
+"whisper": "Kredinin vadesine"
+},
+{
+"id": "e_0f1bb7d5d90f",
+"parca": 7,
+"puan": 0.5,
+"o": "were sailing.",
+"whisper": "We're sailing."
+},
+{
+"id": "e_39467ce471cd",
+"parca": 7,
+"puan": 0.5,
+"o": "standardised testing",
+"whisper": "Standardized Testing"
+},
+{
+"id": "e_e898928827f0",
+"parca": 7,
+"puan": 0.5,
+"o": "C. of.",
+"whisper": "See of."
+},
+{
+"id": "m_6a58f9b93e00",
+"parca": 7,
+"puan": 0.5,
+"o": "C. of.",
+"whisper": "See of."
+},
+{
+"id": "tr_51599e7f440a",
+"parca": 7,
+"puan": 0.545,
+"o": "dikkat.",
+"whisper": "Ticat."
+},
+{
+"id": "tr_6ed6f0f4e500",
+"parca": 7,
+"puan": 0.571,
+"o": "gen.",
+"whisper": "Gyan."
+},
+{
+"id": "tr_ae0f15ae51cc",
+"parca": 7,
+"puan": 0.571,
+"o": "kafe.",
+"whisper": "Café"
+},
+{
+"id": "tr_da8bb003e04c",
+"parca": 7,
+"puan": 0.133,
+"o": "altyazı.",
+"whisper": "Delimir kendinize güvenin."
+},
+{
+"id": "e_ae7e78b24da9",
+"parca": 7,
+"puan": 0.5,
+"o": "A. with.",
+"whisper": "A, width."
+},
+{
+"id": "m_daf00a0f3986",
+"parca": 7,
+"puan": 0.5,
+"o": "inclined to",
+"whisper": "Incline to."
+},
+{
+"id": "m_e2a9be8af486",
+"parca": 7,
+"puan": 0.4,
+"o": "E. check-up.",
+"whisper": "E. Checkup."
+},
+{
+"id": "tr_206385e8cf6c",
+"parca": 7,
+"puan": 0.333,
+"o": "Onay oranı ne?",
+"whisper": "Ona yorunu ne?"
+},
+{
+"id": "tr_277f5695b2d6",
+"parca": 7,
+"puan": 0.571,
+"o": "Eski şehirde sokaklar dar.",
+"whisper": "Eskişehir'de sokaklar dar."
+},
+{
+"id": "tr_8a83f264fb49",
+"parca": 7,
+"puan": 0.25,
+"o": "program.",
+"whisper": "Altyazı M.K."
+},
+{
+"id": "tr_c39249e3a1be",
+"parca": 7,
+"puan": 0.571,
+"o": "Büyükanneyle nerede tanıştı?",
+"whisper": "Büyükanne ile nerede tanıştı?"
+},
+{
+"id": "tr_d8e0bd68731f",
+"parca": 7,
+"puan": 0.5,
+"o": "konuşma, nutuk.",
+"whisper": "Konuşma Mutluk"
+},
+{
+"id": "tr_ff5e2ae906b0",
+"parca": 7,
+"puan": 0.5,
+"o": "tık tuzağı.",
+"whisper": "Tık tuzağa."
+},
+{
+"id": "e_0df8ca28502a",
+"parca": 7,
+"puan": 0.5,
+"o": "grade inflation",
+"whisper": "Great inflation."
+},
+{
+"id": "e_c451dda3ab11",
+"parca": 7,
+"puan": 0.0,
+"o": "stone house.",
+"whisper": "Stonehouse."
+},
+{
+"id": "e_d5653df63fdf",
+"parca": 7,
+"puan": 0.5,
+"o": "B. medal.",
+"whisper": "B, metal."
+},
+{
+"id": "m_4541c3166e84",
+"parca": 7,
+"puan": 0.5,
+"o": "C. monitored.",
+"whisper": "See monitored."
+},
+{
+"id": "m_57831a543360",
+"parca": 7,
+"puan": 0.5,
+"o": "standardised testing",
+"whisper": "Standardized Testing"
+},
+{
+"id": "tr_7ecee375119f",
+"parca": 7,
+"puan": 0.0,
+"o": "Vurgu anlamındaki ismin edatı:",
+"whisper": "Merhaba, ben bu kursun anlatıcısıyım. Her gün biraz pratik yaparak İngilizcenizi adım adım geliştireceğiz. Acele etmeyin."
+},
+{
+"id": "e_d0bc93e83148",
+"parca": 7,
+"puan": 0.0,
+"o": "work out",
+"whisper": "Workout."
+},
+{
+"id": "m_6ac348540690",
+"parca": 7,
+"puan": 0.5,
+"o": "B. in.",
+"whisper": "Be in."
+},
+{
+"id": "tr_c62ac13ea91c",
+"parca": 7,
+"puan": 0.571,
+"o": "Büyükbaba nerede doğdu?",
+"whisper": "Büyük baba nerede doğdu?"
+},
+{
+"id": "tr_e66fb1112276",
+"parca": 7,
+"puan": 0.5,
+"o": "insan; insani.",
+"whisper": "İnsan, insanı."
 }
 ]
