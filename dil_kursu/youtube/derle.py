@@ -60,12 +60,16 @@ def sessiz(s): return np.zeros(int(round(s * SR)), np.float32)
 EKSIK = set(); CACHE = {}
 
 
+YOK = {}   # önbellekteki eksik klipler: her kullanımda yeniden EKSIK'e yazılır (önbellek eksikliği gizlemesin)
+
+
 def klip(v, c, tempo=1.0):
     k = (v, c, tempo)
+    if k in YOK: EKSIK.add(YOK[k])
     if k not in CACHE:
         f = SES / f"{kimlik(v, c)}.flac"
         if not f.exists():
-            EKSIK.add(f.name); CACHE[k] = sessiz(0.5)
+            EKSIK.add(f.name); YOK[k] = f.name; CACHE[k] = sessiz(0.5)
         else:
             CACHE[k] = esitle(kirp(oku(f, tempo)))
     return CACHE[k]
@@ -137,7 +141,7 @@ def sure(b):
     return SURE[k]
 
 def tam_mi(b):  # birimin bütün sesleri üretilmiş mi (süre önbellekten gelse bile kontrol et)
-    once = len(EKSIK); x = birim_sesi(*b); return x is None or len(EKSIK) == once
+    EKSIK.clear(); x = birim_sesi(*b); return x is None or not EKSIK
 
 videolar, cur, top = [], [], 0.0
 for b in BIRIMLER:
@@ -151,14 +155,22 @@ for b in BIRIMLER:
 else:
     if cur: videolar.append(cur)
 
+import os
+if os.environ.get("KURU"):   # yalnızca bölüm planını göster
+    for i, v in enumerate(videolar, 1):
+        if i >= ILK: print("bölüm", i, v[0], "→", v[-1], len(v), "birim")
+    sys.exit(0)
 EKSIK.clear()
 for vn in range(ILK, min(ILK + ADET, len(videolar) + 1)):
+    EKSIK.clear()
     birim = videolar[vn - 1]; parcalar, liste, bolum, t = [], [], [], 0.0
     for i, b in enumerate(birim):
         x = birim_sesi(*b); p = OUT / f"_k{vn}_{i}.png"; kare(b[0], b[1], p, vn)
         liste += [f"file '{p}'", f"duration {len(x) / SR:.3f}"]
         bolum.append(f"{zaman(t)} {b[0]} · {DERS[b[0]]['baslik']}" + (" (günlük tekrar)" if b[1] else ""))
         parcalar.append(x); t += len(x) / SR; del x
+    if EKSIK:
+        print(f"Bölüm {vn}: {len(EKSIK)} eksik ses — derlenmedi"); break
     liste.append(liste[-2])
     ad = f"Ingilizce_Sesli_Kurs_Bolum_{vn:02d}"
     wav = OUT / f"_{ad}.wav"; sf.write(wav, np.concatenate(parcalar), SR, subtype="PCM_16")
