@@ -31,6 +31,7 @@ jobs:
           cd dil_kursu && python youtube/derle.py ../ses ../cikti $ILK $ADET
       - name: Yayınla
         run: |
+          shopt -s nullglob
           for f in cikti/Ingilizce_Sesli_Kurs_Bolum_*.mp4; do
             ad=$(basename $f .mp4); no=${ad##*_}; TAG=youtube-bolum-$no
             gh release delete $TAG -y --cleanup-tag 2>/dev/null || true
