@@ -22,7 +22,9 @@ jobs:
           NO=$(grep -o "### parça [0-9]*" out/log.txt | head -1 | awk '{print $3}')
           echo "parça $NO"
           TAG=$(printf "uretim-parca-%02d" "$NO")
-          gh release delete $TAG -y --cleanup-tag 2>/dev/null || true
+          # aynı parça birden çok oturumda üretilirse önceki çıktı silinmesin: -2, -3 ... eki
+          k=2; while gh release view $TAG >/dev/null 2>&1; do TAG=$(printf "uretim-parca-%02d-%d" "$NO" $k); k=$((k+1)); done
+          echo "sürüm: $TAG"
           tar cf ${TAG}.tar -C out paket log.txt
           ls -la ${TAG}.tar
           gh release create $TAG ${TAG}.tar --target dil-kursu-pilot --prerelease -t $TAG -n "Drama 3 üretim parçası $NO"
