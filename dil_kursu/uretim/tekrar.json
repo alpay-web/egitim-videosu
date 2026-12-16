@@ -2133,5 +2133,33 @@
 "puan": 0.5,
 "o": "insan; insani.",
 "whisper": "İnsan, insanı."
+},
+{
+"id": "e_9f5d9ed06203",
+"parca": 8,
+"puan": 0.5,
+"o": "C. see.",
+"whisper": "See, see."
+},
+{
+"id": "m_71a77f0bad3b",
+"parca": 8,
+"puan": 0.5,
+"o": "B. discrete.",
+"whisper": "B. Discreet."
+},
+{
+"id": "tr_2a1c81ad882a",
+"parca": 8,
+"puan": 0.571,
+"o": "Gönüllülerin ortak hedefi ne?",
+"whisper": "Gönüllülerin ortak hedefine,"
+},
+{
+"id": "e_65d58fa105ba",
+"parca": 8,
+"puan": 0.5,
+"o": "C. know.",
+"whisper": "C. No."
 }
 ]
