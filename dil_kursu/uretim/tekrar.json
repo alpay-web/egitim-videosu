@@ -2161,5 +2161,278 @@
 "puan": 0.5,
 "o": "C. know.",
 "whisper": "C. No."
+},
+{
+"id": "m_ff0c0ce4296d",
+"parca": 8,
+"puan": 0.545,
+"o": "more than two hundred kilometres away.",
+"whisper": "more than 200 kilometers away."
+},
+{
+"id": "e_1fecf100d7a3",
+"parca": 8,
+"puan": 0.5,
+"o": "It exceeded ninety per cent.",
+"whisper": "It exceeded 90%."
+},
+{
+"id": "e_2bad0abfa1c3",
+"parca": 8,
+"puan": 0.4,
+"o": "on condition that",
+"whisper": "Uncondition that."
+},
+{
+"id": "e_ac027295e5e6",
+"parca": 8,
+"puan": 0.5,
+"o": "But for.",
+"whisper": "but four."
+},
+{
+"id": "m_72ea380d342a",
+"parca": 8,
+"puan": 0.0,
+"o": "C. whether.",
+"whisper": "See weather."
+},
+{
+"id": "m_edf22e77c497",
+"parca": 8,
+"puan": 0.25,
+"o": "mall",
+"whisper": "More."
+},
+{
+"id": "tr_3de45f6974a9",
+"parca": 8,
+"puan": 0.222,
+"o": "Değer.",
+"whisper": "Dash"
+},
+{
+"id": "tr_5c685231e677",
+"parca": 8,
+"puan": 0.571,
+"o": "Hoşça kal demeden gitti.",
+"whisper": "Hoşçakal demeden gitti."
+},
+{
+"id": "e_1ed770b1cb79",
+"parca": 8,
+"puan": 0.444,
+"o": "cite",
+"whisper": "Sight."
+},
+{
+"id": "m_75931c78d55c",
+"parca": 8,
+"puan": 0.444,
+"o": "cite",
+"whisper": "Sight"
+},
+{
+"id": "tr_69c7286edf0e",
+"parca": 8,
+"puan": 0.5,
+"o": "Garaj; tamirhane.",
+"whisper": "Garaş Tamirhane"
+},
+{
+"id": "tr_db0f1abe17d0",
+"parca": 8,
+"puan": 0.571,
+"o": "Dil.",
+"whisper": "Deal."
+},
+{
+"id": "tr_eb3bac7bb8ab",
+"parca": 8,
+"puan": 0.5,
+"o": "Deneme kabini.",
+"whisper": "Deneme Kabine"
+},
+{
+"id": "e_8da2a6edace4",
+"parca": 8,
+"puan": 0.4,
+"o": "D. cooperate.",
+"whisper": "D. Co-operate."
+},
+{
+"id": "e_ff2832335a2c",
+"parca": 8,
+"puan": 0.545,
+"o": "One euro is one hundred cents.",
+"whisper": "1 euro is 100 cents."
+},
+{
+"id": "tr_4499d9e2d524",
+"parca": 8,
+"puan": 0.4,
+"o": "Düz; dosdoğru.",
+"whisper": "Düz, dost doğru."
+},
+{
+"id": "tr_954f73d69c33",
+"parca": 8,
+"puan": 0.571,
+"o": "Ikiz ev, bitişik nizam.",
+"whisper": "Ikizev, bitişik nizam."
+},
+{
+"id": "m_e24d3d9874ef",
+"parca": 8,
+"puan": 0.571,
+"o": "It costs ten pounds.",
+"whisper": "It costs £10."
+},
+{
+"id": "m_f477dad1ed44",
+"parca": 8,
+"puan": 0.571,
+"o": "It's ninety-nine cents.",
+"whisper": "It's 99 cents."
+},
+{
+"id": "tr_02c37d0c589b",
+"parca": 8,
+"puan": 0.0,
+"o": "...",
+"whisper": "Merhaba, ben bu kursun anlatıcısıyım. Her gün biraz pratik yaparak"
+},
+{
+"id": "tr_17237a4e5733",
+"parca": 8,
+"puan": 0.5,
+"o": "Şartname, belirtim.",
+"whisper": "Şertname, belirtim."
+},
+{
+"id": "tr_1efc6e2654a5",
+"parca": 8,
+"puan": 0.5,
+"o": "Iş ihtiyacı.",
+"whisper": "Iş ihtiyacı"
+},
+{
+"id": "tr_6b11ab61aff1",
+"parca": 8,
+"puan": 0.545,
+"o": "Şu edatlardan sonra fiil ek alır.",
+"whisper": "Şu edatlardan sonra fiile kalır."
+},
+{
+"id": "tr_489453786512",
+"parca": 8,
+"puan": 0.571,
+"o": "Özsaygı, öz değer.",
+"whisper": "Öz saygı, öz değer."
+},
+{
+"id": "e_f8ba761b4e34",
+"parca": 8,
+"puan": 0.5,
+"o": "but for",
+"whisper": "But four."
+},
+{
+"id": "m_492dbf03cf36",
+"parca": 8,
+"puan": 0.5,
+"o": "but for",
+"whisper": "but four."
+},
+{
+"id": "tr_314056df4399",
+"parca": 8,
+"puan": 0.0,
+"o": "Demode, eski moda.",
+"whisper": "Demo de Eskimo da."
+},
+{
+"id": "tr_4ff7a7a6ae63",
+"parca": 8,
+"puan": 0.5,
+"o": "Besin öğesi.",
+"whisper": "Esin öğesi"
+},
+{
+"id": "tr_b8cfea016494",
+"parca": 8,
+"puan": 0.5,
+"o": "Uçaktan korkuyorum.",
+"whisper": "Ucaktan korkuyorum."
+},
+{
+"id": "m_d820a5a4df58",
+"parca": 8,
+"puan": 0.5,
+"o": "C. fulfilment.",
+"whisper": "c. Fulfillment."
+},
+{
+"id": "tr_5d436573d8b1",
+"parca": 8,
+"puan": 0.5,
+"o": "Ağ, şebeke.",
+"whisper": "A Şebeke"
+},
+{
+"id": "tr_9ff58b0d3aab",
+"parca": 8,
+"puan": 0.5,
+"o": "Iş sahibi.",
+"whisper": "Hış sahibi."
+},
+{
+"id": "e_4f481b1d80fe",
+"parca": 8,
+"puan": 0.5,
+"o": "B. residents.",
+"whisper": "B. Residence."
+},
+{
+"id": "e_747e0ed35495",
+"parca": 8,
+"puan": 0.571,
+"o": "It's ninety-nine cents.",
+"whisper": "It's 99 cents."
+},
+{
+"id": "e_a75d5a334f56",
+"parca": 8,
+"puan": 0.5,
+"o": "B. cite.",
+"whisper": "B. Sight."
+},
+{
+"id": "e_fb23fd2611e2",
+"parca": 8,
+"puan": 0.5,
+"o": "The museum has ten thousand artefacts.",
+"whisper": "The museum has 10,000 artifacts."
+},
+{
+"id": "m_0a0561d7bfec",
+"parca": 8,
+"puan": 0.5,
+"o": "Their breathing.",
+"whisper": "They're breathing."
+},
+{
+"id": "m_384a0e4e8ca1",
+"parca": 8,
+"puan": 0.5,
+"o": "D. Whether.",
+"whisper": "D. Weather."
+},
+{
+"id": "tr_36197ab0d877",
+"parca": 8,
+"puan": 0.5,
+"o": "Işlenmiş gıda.",
+"whisper": "Hışlenmiş Gıda"
 }
 ]
