@@ -2385,5 +2385,306 @@
 "puan": 0.5,
 "o": "Işlenmiş gıda.",
 "whisper": "Hışlenmiş Gıda"
+},
+{
+"id": "e_1de3464f183f",
+"parca": 9,
+"puan": 0.5,
+"o": "B. Comprehensive.",
+"whisper": "Be comprehensive."
+},
+{
+"id": "e_c6368a46e992",
+"parca": 9,
+"puan": 0.5,
+"o": "A. whether.",
+"whisper": "A. Weather"
+},
+{
+"id": "m_c1f5a12147e2",
+"parca": 9,
+"puan": 0.5,
+"o": "queue",
+"whisper": "Cue."
+},
+{
+"id": "tr_8a985a4b56f5",
+"parca": 9,
+"puan": 0.0,
+"o": "Ben de.",
+"whisper": "Bende."
+},
+{
+"id": "tr_a15cc4095679",
+"parca": 9,
+"puan": 0.5,
+"o": "Seçim mayısta.",
+"whisper": "Seçim Mayıs'ta."
+},
+{
+"id": "tr_f46e2c8ec0a5",
+"parca": 9,
+"puan": 0.5,
+"o": "Heykel, anıt.",
+"whisper": "Heykel Anad"
+},
+{
+"id": "e_038978ff2612",
+"parca": 9,
+"puan": 0.0,
+"o": "non-fiction",
+"whisper": "Nonfiction"
+},
+{
+"id": "e_81e172fd6c98",
+"parca": 9,
+"puan": 0.5,
+"o": "E. whether.",
+"whisper": "E. Weather"
+},
+{
+"id": "m_27cdc2068de2",
+"parca": 9,
+"puan": 0.5,
+"o": "C. preceded.",
+"whisper": "C. Proceeded."
+},
+{
+"id": "m_ed4cb430b77a",
+"parca": 9,
+"puan": 0.0,
+"o": "e-book",
+"whisper": "ebook"
+},
+{
+"id": "tr_0c247ff934b8",
+"parca": 9,
+"puan": 0.571,
+"o": "Şişe sıcakta patladı.",
+"whisper": "Şişe sıcak da patladı."
+},
+{
+"id": "tr_28599198c3d1",
+"parca": 9,
+"puan": 0.5,
+"o": "Varır varmaz.",
+"whisper": "Varır vermez."
+},
+{
+"id": "tr_acf088155468",
+"parca": 9,
+"puan": 0.5,
+"o": "Vida, cıvata.",
+"whisper": "Vida civata."
+},
+{
+"id": "e_2014ec14a325",
+"parca": 9,
+"puan": 0.5,
+"o": "C. Whether.",
+"whisper": "C. Weather"
+},
+{
+"id": "e_c3bee5a0ec8e",
+"parca": 9,
+"puan": 0.5,
+"o": "B. That.",
+"whisper": "Be that."
+},
+{
+"id": "m_53a9d9cdf4e0",
+"parca": 9,
+"puan": 0.5,
+"o": "write-off",
+"whisper": "Right off."
+},
+{
+"id": "m_bb77bf45e8fa",
+"parca": 9,
+"puan": 0.5,
+"o": "bee",
+"whisper": "B."
+},
+{
+"id": "m_8e334c4e57fb",
+"parca": 9,
+"puan": 0.5,
+"o": "pour",
+"whisper": "Pool."
+},
+{
+"id": "tr_8b2b06a5eab8",
+"parca": 9,
+"puan": 0.5,
+"o": "Paniğe kapılmak.",
+"whisper": "Paniye kapılmak."
+},
+{
+"id": "tr_9054762bed39",
+"parca": 9,
+"puan": 0.0,
+"o": "Cümlenin başında vurgu yapar.",
+"whisper": "Merhaba, ben bu kursun anlatıcısıyım. Her gün biraz pratik yaparak İngilizcenizi adım adım geliştireceğiz. Acele etmeyin."
+},
+{
+"id": "tr_a20b1ed7ac27",
+"parca": 9,
+"puan": 0.069,
+"o": "Son grup: belirsizlik ve şaşkınlık bildiren kalıplar.",
+"whisper": "Merhaba, ben bu kursun anlatıcısıyım. Her gün biraz pratik yaparak İngilizcenizi adım adım geliştireceğiz. Acele etmeyin, dinleyin, tekrar edin ve kendinize güvenin."
+},
+{
+"id": "tr_a8da5490f0d7",
+"parca": 9,
+"puan": 0.222,
+"o": "Siyasi.",
+"whisper": "C.A.C."
+},
+{
+"id": "tr_c5431ce570e7",
+"parca": 9,
+"puan": 0.062,
+"o": "İpucu: bu sorularda cümlenin geri kalanı yazarın tutumunu ele verir.",
+"whisper": "Merhaba, ben bu kursun anlatıcısıyım. Her gün biraz pratik yaparak İngilizcenizi adım adım geliştireceğiz. Acele etmeyin, dinleyin, tekrar edin ve kendinize güvenin."
+},
+{
+"id": "tr_36f747c0cd81",
+"parca": 9,
+"puan": 0.5,
+"o": "Açık hava.",
+"whisper": "Öçük hava."
+},
+{
+"id": "tr_9485517a5378",
+"parca": 9,
+"puan": 0.0,
+"o": "Vurgulanmak istenen öğe ortaya gelir:",
+"whisper": "Merhaba, ben bu kursun anlatıcısıyım. Her gün biraz pratik yaparak İngilizcenizi adım adım geliştireceğiz. Acele etmeyin, dinleyin."
+},
+{
+"id": "e_87c4e9023d77",
+"parca": 9,
+"puan": 0.5,
+"o": "write-off",
+"whisper": "Right off."
+},
+{
+"id": "tr_10a6603796c6",
+"parca": 9,
+"puan": 0.0,
+"o": "El feneri.",
+"whisper": "Elfenerde."
+},
+{
+"id": "tr_34ba56683b2d",
+"parca": 9,
+"puan": 0.5,
+"o": "Ispat yükü.",
+"whisper": "Ispat yükü"
+},
+{
+"id": "tr_8d1e5f52e857",
+"parca": 9,
+"puan": 0.5,
+"o": "Ağ, file.",
+"whisper": "A- File"
+},
+{
+"id": "e_100ced57ef8f",
+"parca": 9,
+"puan": 0.5,
+"o": "bee",
+"whisper": "B."
+},
+{
+"id": "e_53c02eeb77b1",
+"parca": 9,
+"puan": 0.5,
+"o": "rescue centre",
+"whisper": "Rescue Center."
+},
+{
+"id": "tr_df65bc7aca72",
+"parca": 9,
+"puan": 0.4,
+"o": "Arayüz analizi.",
+"whisper": "Ara Yüz Analizi"
+},
+{
+"id": "e_157e07937040",
+"parca": 9,
+"puan": 0.0,
+"o": "play back",
+"whisper": "Playback."
+},
+{
+"id": "e_315254d8a539",
+"parca": 9,
+"puan": 0.4,
+"o": "B. green belt.",
+"whisper": "B. Greenbelt."
+},
+{
+"id": "tr_28ed55a1dd9b",
+"parca": 9,
+"puan": 0.571,
+"o": "Özdeş, tıpatıp aynı.",
+"whisper": "Özdeş, tıpa tıp aynı."
+},
+{
+"id": "tr_a0f6d500f413",
+"parca": 9,
+"puan": 0.545,
+"o": "Şu edattan sonra fiil ek alır:",
+"whisper": "Şu edattan sonra fiile kalır."
+},
+{
+"id": "tr_eb7d1488ecc5",
+"parca": 9,
+"puan": 0.444,
+"o": "Kırsalda bir kır evi kiraladık.",
+"whisper": "Kırsal'da bir kırevi kiraladık."
+},
+{
+"id": "e_bf27d98a2c4d",
+"parca": 9,
+"puan": 0.5,
+"o": "C. that.",
+"whisper": "See that."
+},
+{
+"id": "m_dff53cc91d9c",
+"parca": 9,
+"puan": 0.0,
+"o": "play back",
+"whisper": "Playback."
+},
+{
+"id": "tr_7b9c4c113a4c",
+"parca": 9,
+"puan": 0.571,
+"o": "Hiç köpekbalığı görmedim.",
+"whisper": "Hiç köpek balığı görmedim."
+},
+{
+"id": "tr_9f48052dd87d",
+"parca": 9,
+"puan": 0.571,
+"o": "Fildişi, filin dişi.",
+"whisper": "Til dişi, filin dişi."
+},
+{
+"id": "e_9603a2e74df6",
+"parca": 9,
+"puan": 0.4,
+"o": "sew",
+"whisper": "So."
+},
+{
+"id": "tr_8888e8fb8cc0",
+"parca": 9,
+"puan": 0.5,
+"o": "Ragbi Galler'de çok popüler.",
+"whisper": "Rugby galerde çok popüler."
 }
 ]
