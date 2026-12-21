@@ -2686,5 +2686,243 @@
 "puan": 0.5,
 "o": "Ragbi Galler'de çok popüler.",
 "whisper": "Rugby galerde çok popüler."
+},
+{
+"id": "m_4ef70ca0356f",
+"parca": 10,
+"puan": 0.25,
+"o": "weigh",
+"whisper": "Way."
+},
+{
+"id": "m_534abbf6ec2d",
+"parca": 10,
+"puan": 0.0,
+"o": "whistle-blower",
+"whisper": "Whistleblower."
+},
+{
+"id": "tr_78ce450a4487",
+"parca": 10,
+"puan": 0.5,
+"o": "Şema, diyagram.",
+"whisper": "Şema, Diagram"
+},
+{
+"id": "tr_8f7a68cf336f",
+"parca": 10,
+"puan": 0.5,
+"o": "Veri ambarı.",
+"whisper": "Veri yambarı"
+},
+{
+"id": "tr_a284cd324b9f",
+"parca": 10,
+"puan": 0.0,
+"o": "Huzurevi, bakımevi.",
+"whisper": "Huzur evi, bakım evi."
+},
+{
+"id": "e_767474b17bc7",
+"parca": 10,
+"puan": 0.4,
+"o": "coworking space",
+"whisper": "co-working space."
+},
+{
+"id": "e_23f75a00932a",
+"parca": 10,
+"puan": 0.5,
+"o": "pole",
+"whisper": "Pull."
+},
+{
+"id": "e_290456728142",
+"parca": 10,
+"puan": 0.5,
+"o": "data catalogue",
+"whisper": "Data Catalog."
+},
+{
+"id": "e_c14ead9ed1c3",
+"parca": 10,
+"puan": 0.5,
+"o": "era",
+"whisper": "Error."
+},
+{
+"id": "m_07d4b1d5b78e",
+"parca": 10,
+"puan": 0.4,
+"o": "jewel",
+"whisper": "Joule."
+},
+{
+"id": "m_d717e030995e",
+"parca": 10,
+"puan": 0.4,
+"o": "E. whistle-blower.",
+"whisper": "E. Whistleblower"
+},
+{
+"id": "tr_00cfccfb9b73",
+"parca": 10,
+"puan": 0.5,
+"o": "Işitme; duruşma.",
+"whisper": "Işıtme, duruşma."
+},
+{
+"id": "tr_ab95856e16a7",
+"parca": 10,
+"puan": 0.125,
+"o": "Tez.",
+"whisper": "İzlediğiniz için teşekkür ederim."
+},
+{
+"id": "tr_d666a0741095",
+"parca": 10,
+"puan": 0.0,
+"o": "In yanı sıra.",
+"whisper": "İnya nasıra."
+},
+{
+"id": "tr_e00e4df515e1",
+"parca": 10,
+"puan": 0.4,
+"o": "Eski şehirde kaybolduk.",
+"whisper": "Eskişehir'de kaybolduk."
+},
+{
+"id": "m_bb289cf0c962",
+"parca": 10,
+"puan": 0.333,
+"o": "A. None the less.",
+"whisper": "A. Nonetheless."
+},
+{
+"id": "tr_330190ccf868",
+"parca": 10,
+"puan": 0.0,
+"o": "I.",
+"whisper": "Ay."
+},
+{
+"id": "tr_b2dc0d7f27c4",
+"parca": 10,
+"puan": 0.065,
+"o": "Son grup: miktar, sona erme ve vurgu bildiren yapılar.",
+"whisper": "Merhaba, ben bu kursun anlatıcısıyım. Her gün biraz pratik yaparak İngilizcenizi adım adım geliştireceğiz. Acele etmeyin, dinleyin, tekrar edin ve kendinize güvenin."
+},
+{
+"id": "tr_4c4f7894e8e7",
+"parca": 10,
+"puan": 0.571,
+"o": "Eski şehir görülmeye değer.",
+"whisper": "Eskişehir görülmeye değer."
+},
+{
+"id": "tr_6ac77c4f0df1",
+"parca": 10,
+"puan": 0.0,
+"o": "Daha da.",
+"whisper": "Tahada."
+},
+{
+"id": "e_32ffdf17a66a",
+"parca": 10,
+"puan": 0.0,
+"o": "none the less",
+"whisper": "Nonetheless."
+},
+{
+"id": "m_2286978be805",
+"parca": 10,
+"puan": 0.0,
+"o": "none the less",
+"whisper": "Nonetheless."
+},
+{
+"id": "m_e4f4d0e949f7",
+"parca": 10,
+"puan": 0.4,
+"o": "D. takeaway.",
+"whisper": "D. Take away."
+},
+{
+"id": "m_fa74d7f5d900",
+"parca": 10,
+"puan": 0.5,
+"o": "data catalogue",
+"whisper": "Data Catalog."
+},
+{
+"id": "m_fe83c27c1e9a",
+"parca": 10,
+"puan": 0.0,
+"o": "colour-blind",
+"whisper": "Colorblind."
+},
+{
+"id": "tr_25721a26652c",
+"parca": 10,
+"puan": 0.5,
+"o": "Ana veri.",
+"whisper": "Ona veri."
+},
+{
+"id": "tr_364e721c197a",
+"parca": 10,
+"puan": 0.5,
+"o": "Uçakta uyuyamadım.",
+"whisper": "Ucakta uyuyamadım."
+},
+{
+"id": "tr_4992ef2a660b",
+"parca": 10,
+"puan": 0.5,
+"o": "Pürüzsüz, düz.",
+"whisper": "Hürüzsüz, düz."
+},
+{
+"id": "tr_3a8539b92f25",
+"parca": 10,
+"puan": 0.0,
+"o": "Tek amaç.",
+"whisper": "Teka maç."
+},
+{
+"id": "e_06626864a47f",
+"parca": 10,
+"puan": 0.0,
+"o": "whistle-blower",
+"whisper": "Whistleblower."
+},
+{
+"id": "e_1df45b0a4dda",
+"parca": 10,
+"puan": 0.0,
+"o": "None the less.",
+"whisper": "Nonetheless,"
+},
+{
+"id": "e_6d7cd46ada08",
+"parca": 10,
+"puan": 0.25,
+"o": "weigh",
+"whisper": "way."
+},
+{
+"id": "m_511509c5da04",
+"parca": 10,
+"puan": 0.5,
+"o": "era",
+"whisper": "Error."
+},
+{
+"id": "tr_324398f9e0dd",
+"parca": 10,
+"puan": 0.571,
+"o": "Dil engeli iletişimi zorlaştırdı.",
+"whisper": "Dilengeli iletişimi zorlaştırdı."
 }
 ]
