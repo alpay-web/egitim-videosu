@@ -3155,5 +3155,348 @@
 "puan": 0.5,
 "o": "Dökmek; dökülmek.",
 "whisper": "Dökmek, dökulmek."
+},
+{
+"id": "e_9f622d5bf5db",
+"parca": 12,
+"puan": 0.5,
+"o": "D. ironed.",
+"whisper": "De-ironed."
+},
+{
+"id": "tr_1a633e11cfa3",
+"parca": 12,
+"puan": 0.5,
+"o": "Örnek, numune.",
+"whisper": "Örnek, numuyne."
+},
+{
+"id": "tr_895641a3380a",
+"parca": 12,
+"puan": 0.5,
+"o": "Nispi temsil.",
+"whisper": "Nisbi temsil"
+},
+{
+"id": "tr_fe314e63b96a",
+"parca": 12,
+"puan": 0.5,
+"o": "Şehir silueti.",
+"whisper": "Şehir silüeti"
+},
+{
+"id": "e_94e620b83fe3",
+"parca": 12,
+"puan": 0.5,
+"o": "An independent",
+"whisper": "and independent."
+},
+{
+"id": "tr_166bc62574be",
+"parca": 12,
+"puan": 0.571,
+"o": "Venedik kanallarıyla ünlüdür.",
+"whisper": "Venedik kanalları ile ünlüdür."
+},
+{
+"id": "tr_be9cc884d494",
+"parca": 12,
+"puan": 0.0,
+"o": "Gerçek dışı bir durum için:",
+"whisper": "Merhaba, ben bu kursun anlatıcısıyım. Her gün biraz pratik yaparak İngilizcenizi adım adım geliştireceğiz. Acele etmeyin."
+},
+{
+"id": "e_d42c0643085c",
+"parca": 12,
+"puan": 0.5,
+"o": "E. assure.",
+"whisper": "E. Ashore"
+},
+{
+"id": "m_8c92f8508abc",
+"parca": 12,
+"puan": 0.4,
+"o": "throwaway culture",
+"whisper": "Throw away culture."
+},
+{
+"id": "tr_3e3acf733c97",
+"parca": 12,
+"puan": 0.571,
+"o": "Az al, iyi seç.",
+"whisper": "Azal, iyi seç."
+},
+{
+"id": "tr_fa07920ea008",
+"parca": 12,
+"puan": 0.5,
+"o": "Tescilli yapı.",
+"whisper": "Tesilli yapı"
+},
+{
+"id": "e_82d318b1688e",
+"parca": 12,
+"puan": 0.5,
+"o": "C. whilst.",
+"whisper": "See whilst."
+},
+{
+"id": "e_acb59899f8ac",
+"parca": 12,
+"puan": 0.5,
+"o": "With phishing.",
+"whisper": "with fishing."
+},
+{
+"id": "tr_aa28f8cef001",
+"parca": 12,
+"puan": 0.333,
+"o": "Dik.",
+"whisper": "Bit."
+},
+{
+"id": "tr_b7f9cf586007",
+"parca": 12,
+"puan": 0.0,
+"o": "Jet uçağı.",
+"whisper": "J'ai toutçu."
+},
+{
+"id": "e_5ddbc55d3c80",
+"parca": 12,
+"puan": 0.333,
+"o": "C. Albeit.",
+"whisper": "C. I'll be it."
+},
+{
+"id": "e_a846ac37c2b5",
+"parca": 12,
+"puan": 0.4,
+"o": "throwaway culture",
+"whisper": "Throw away culture."
+},
+{
+"id": "m_2a47e2695b41",
+"parca": 12,
+"puan": 0.5,
+"o": "B. came.",
+"whisper": "Bee came."
+},
+{
+"id": "m_5dce2e310aad",
+"parca": 12,
+"puan": 0.571,
+"o": "Who built Göbeklitepe?",
+"whisper": "Who built Gobekli Tepe?"
+},
+{
+"id": "tr_29a34240316f",
+"parca": 12,
+"puan": 0.0,
+"o": "Staj; yerleştirme.",
+"whisper": "STAŞ YERLEŞTIRME"
+},
+{
+"id": "m_db337a4c8ed2",
+"parca": 12,
+"puan": 0.0,
+"o": "eco-label",
+"whisper": "Ecolabel"
+},
+{
+"id": "tr_3c6977256b3a",
+"parca": 12,
+"puan": 0.571,
+"o": "Çoğunluk evet oyu verdi.",
+"whisper": "Çoğunluk evet oyuverdi."
+},
+{
+"id": "tr_449df6048a9f",
+"parca": 12,
+"puan": 0.235,
+"o": "Edebî.",
+"whisper": "İzlediğiniz için teşekkür ederim."
+},
+{
+"id": "tr_76a4246709c0",
+"parca": 12,
+"puan": 0.571,
+"o": "Elektrik süpürgesiyle süpürmek.",
+"whisper": "Elektrik süpürgesi ile süpürmek"
+},
+{
+"id": "tr_dd4d267f8e4f",
+"parca": 12,
+"puan": 0.4,
+"o": "Demiryolu; ray.",
+"whisper": "Demir yolu, ray."
+},
+{
+"id": "e_0f3d6722fd6d",
+"parca": 12,
+"puan": 0.0,
+"o": "eco-label",
+"whisper": "Ecolabel"
+},
+{
+"id": "e_1e14614b205b",
+"parca": 12,
+"puan": 0.0,
+"o": "make-up",
+"whisper": "Makeup."
+},
+{
+"id": "m_c081784c29d8",
+"parca": 12,
+"puan": 0.0,
+"o": "hair dryer",
+"whisper": "Hairdryer"
+},
+{
+"id": "tr_21c942509b9f",
+"parca": 12,
+"puan": 0.5,
+"o": "Sağlık görevlisi.",
+"whisper": "Salık Görevlisi"
+},
+{
+"id": "tr_b0ea6e1ef5a1",
+"parca": 12,
+"puan": 0.5,
+"o": "Bestelemek; oluşturmak.",
+"whisper": "Bestelemek, oluturmak"
+},
+{
+"id": "tr_f90c753b4f67",
+"parca": 12,
+"puan": 0.5,
+"o": "Iş yeri.",
+"whisper": "ış yeri."
+},
+{
+"id": "e_1e53ee428457",
+"parca": 12,
+"puan": 0.5,
+"o": "A. phishing.",
+"whisper": "A. Fishing"
+},
+{
+"id": "e_6ee94d6ebaa4",
+"parca": 12,
+"puan": 0.5,
+"o": "junior",
+"whisper": "Jr."
+},
+{
+"id": "m_0994a329b4db",
+"parca": 12,
+"puan": 0.0,
+"o": "make-up",
+"whisper": "Makeup"
+},
+{
+"id": "tr_2dc7a2fa4a7d",
+"parca": 12,
+"puan": 0.571,
+"o": "Domatesleri serada yetiştiriyoruz.",
+"whisper": "Domatesleri sera da yetiştiriyoruz."
+},
+{
+"id": "tr_30668ed0b197",
+"parca": 12,
+"puan": 0.4,
+"o": "Uçurum, yalı yar.",
+"whisper": "Uçurum Yalıyar"
+},
+{
+"id": "tr_bfc88bcef287",
+"parca": 12,
+"puan": 0.5,
+"o": "Kâkül, perçem.",
+"whisper": "Kökül, perçem."
+},
+{
+"id": "tr_c4dd0e91b3f2",
+"parca": 12,
+"puan": 0.5,
+"o": "İniş yumuşaktı.",
+"whisper": "İniş yumuşakta."
+},
+{
+"id": "tr_e8aee90720f4",
+"parca": 12,
+"puan": 0.0,
+"o": "Yer altı.",
+"whisper": "Yeraltı"
+},
+{
+"id": "tr_09826a3d5cc7",
+"parca": 12,
+"puan": 0.4,
+"o": "Eski şehirde dolaştık.",
+"whisper": "Eskişehir'de dolaştık."
+},
+{
+"id": "tr_438fbe9d73fa",
+"parca": 12,
+"puan": 0.0,
+"o": "Deniz altı.",
+"whisper": "Denizaltı"
+},
+{
+"id": "tr_7b6cdcb8e2c7",
+"parca": 12,
+"puan": 0.5,
+"o": "Işe alım.",
+"whisper": "İşe alın."
+},
+{
+"id": "tr_8e6c982afc05",
+"parca": 12,
+"puan": 0.545,
+"o": "Bu kalıplardan sonra fiil ek alır:",
+"whisper": "Bu kalıplardan sonra fiile kalır."
+},
+{
+"id": "tr_d2544b56102c",
+"parca": 12,
+"puan": 0.4,
+"o": "Aynı, tıpatıp.",
+"whisper": "Aynı tıpı tıp."
+},
+{
+"id": "e_2c8263ed533f",
+"parca": 12,
+"puan": 0.333,
+"o": "B. albeit.",
+"whisper": "B. I'll be it."
+},
+{
+"id": "e_8f1614d81afd",
+"parca": 12,
+"puan": 0.333,
+"o": "A. albeit.",
+"whisper": "A. I'll be it."
+},
+{
+"id": "e_b2a4d4069a96",
+"parca": 12,
+"puan": 0.571,
+"o": "Göbeklitepe, near Şanlıurfa in south-eastern Turkey, challenged that idea.",
+"whisper": "Göbekli Tepe, near Şanlı Urfa in southeastern Turkey, challenged that idea."
+},
+{
+"id": "m_d9b3d2aea1db",
+"parca": 12,
+"puan": 0.5,
+"o": "B. devoted.",
+"whisper": "Be devoted."
+},
+{
+"id": "tr_5e77fb57a456",
+"parca": 12,
+"puan": 0.5,
+"o": "Yas tutan.",
+"whisper": "Yaz Tutan"
 }
 ]
