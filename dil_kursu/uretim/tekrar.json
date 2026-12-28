@@ -3498,5 +3498,243 @@
 "puan": 0.5,
 "o": "Yas tutan.",
 "whisper": "Yaz Tutan"
+},
+{
+"id": "e_207db3f77c80",
+"parca": 13,
+"puan": 0.5,
+"o": "B. strong.",
+"whisper": "Be strong."
+},
+{
+"id": "e_40daaef2045f",
+"parca": 13,
+"puan": 0.5,
+"o": "principal, principle",
+"whisper": "Principle, principle."
+},
+{
+"id": "e_bebb031c2e7a",
+"parca": 13,
+"puan": 0.5,
+"o": "C. high.",
+"whisper": "C. Hi"
+},
+{
+"id": "tr_ac3e126e3bc1",
+"parca": 13,
+"puan": 0.0,
+"o": "Sanal su.",
+"whisper": "Sanansu."
+},
+{
+"id": "tr_bf809e916726",
+"parca": 13,
+"puan": 0.571,
+"o": "Gündelik konuşmada kısaltılabilir:",
+"whisper": "Gündelik konuşma da kısaltılabilir."
+},
+{
+"id": "e_50f552a3fcfc",
+"parca": 13,
+"puan": 0.5,
+"o": "elicit, illicit",
+"whisper": "illicit, illicit."
+},
+{
+"id": "m_196ee94e6280",
+"parca": 13,
+"puan": 0.5,
+"o": "C. blueprint.",
+"whisper": "See Blueprint."
+},
+{
+"id": "tr_adcff3189d43",
+"parca": 13,
+"puan": 0.571,
+"o": "Arabulucu ne önerdi?",
+"whisper": "Ara bulucu ne önerdi?"
+},
+{
+"id": "tr_bfc505e67ce1",
+"parca": 13,
+"puan": 0.571,
+"o": "Sepetini meyveyle doldurdu.",
+"whisper": "Sepetini meyve ile doldurdu."
+},
+{
+"id": "tr_d39214b65663",
+"parca": 13,
+"puan": 0.4,
+"o": "Gişe rekortmeni.",
+"whisper": "Gişe Rekort Menü"
+},
+{
+"id": "m_1cc3e88951a7",
+"parca": 13,
+"puan": 0.5,
+"o": "elicit, illicit",
+"whisper": "Elicit, elicit."
+},
+{
+"id": "m_6b0c95320ed9",
+"parca": 13,
+"puan": 0.4,
+"o": "walk-away point",
+"whisper": "walkaway point."
+},
+{
+"id": "tr_030eb5076eff",
+"parca": 13,
+"puan": 0.571,
+"o": "Görüşmeler çıkmazla sonuçlandı.",
+"whisper": "Görüşmeler çıkmaz da sonuçlandı."
+},
+{
+"id": "tr_33e216f01a2e",
+"parca": 13,
+"puan": 0.4,
+"o": "Başparmağını kesti.",
+"whisper": "Baş parmağını kesti."
+},
+{
+"id": "tr_dd590caea390",
+"parca": 13,
+"puan": 0.5,
+"o": "Içsel değer.",
+"whisper": "İçsel Beğer"
+},
+{
+"id": "e_099638c39cdf",
+"parca": 13,
+"puan": 0.444,
+"o": "seize",
+"whisper": "Seas."
+},
+{
+"id": "m_fc718ace8597",
+"parca": 13,
+"puan": 0.0,
+"o": "The",
+"whisper": "BIAIBA"
+},
+{
+"id": "tr_4a3dcf8a8655",
+"parca": 13,
+"puan": 0.0,
+"o": "Kat bildirmek için:",
+"whisper": "Merhaba, ben bu kursun anlatıcısıyım. Her gün biraz pratik yaparak İngilizcenizi adım adım geliştireceğiz."
+},
+{
+"id": "tr_9defcb44ca58",
+"parca": 13,
+"puan": 0.0,
+"o": "Yer çekimi.",
+"whisper": "Yerçekimi"
+},
+{
+"id": "e_9a999dca95e3",
+"parca": 13,
+"puan": 0.0,
+"o": "non-profit",
+"whisper": "Nonprofit."
+},
+{
+"id": "tr_67b39498477d",
+"parca": 13,
+"puan": 0.5,
+"o": "Domates salçası.",
+"whisper": "Domates salcası"
+},
+{
+"id": "tr_8d2fb60b7102",
+"parca": 13,
+"puan": 0.571,
+"o": "Süregelen, devam eden.",
+"whisper": "Süre gelen, devam eden."
+},
+{
+"id": "e_b9d7e97df2f4",
+"parca": 13,
+"puan": 0.0,
+"o": "counter-offer",
+"whisper": "counteroffer."
+},
+{
+"id": "e_e4aab23a464d",
+"parca": 13,
+"puan": 0.5,
+"o": "grey matter",
+"whisper": "Gray matter."
+},
+{
+"id": "tr_baa5722ce19f",
+"parca": 13,
+"puan": 0.5,
+"o": "Havuza daldı.",
+"whisper": "Havuza dağıldı."
+},
+{
+"id": "m_0bc1d68091cc",
+"parca": 13,
+"puan": 0.5,
+"o": "principal, principle",
+"whisper": "Principle, Principle"
+},
+{
+"id": "m_5f4553aacafc",
+"parca": 13,
+"puan": 0.571,
+"o": "Last month saw a",
+"whisper": "Last month Sora"
+},
+{
+"id": "tr_2c65e577815a",
+"parca": 13,
+"puan": 0.4,
+"o": "Yer altı suyu.",
+"whisper": "Yeraltı suyu"
+},
+{
+"id": "m_e558e92e91a6",
+"parca": 13,
+"puan": 0.5,
+"o": "B. rigid.",
+"whisper": "Be rigid."
+},
+{
+"id": "tr_a395450691a3",
+"parca": 13,
+"puan": 0.0,
+"o": "Gece kuşu.",
+"whisper": "Gecekuşu"
+},
+{
+"id": "tr_35ae73f7ac9c",
+"parca": 13,
+"puan": 0.5,
+"o": "Blenderdan geçirmek.",
+"whisper": "Blender'dan geçirmek"
+},
+{
+"id": "tr_6dc503e36d12",
+"parca": 13,
+"puan": 0.5,
+"o": "Israr etmek.",
+"whisper": "İSRAR ETMEK"
+},
+{
+"id": "tr_8bd371575f24",
+"parca": 13,
+"puan": 0.5,
+"o": "Avcılık, av.",
+"whisper": "Avcılık, af."
+},
+{
+"id": "tr_af4ed194447f",
+"parca": 13,
+"puan": 0.571,
+"o": "Uyurgezerlik çocuklarda yaygın.",
+"whisper": "Uyur gezerlik çocuklarda yaygın."
 }
 ]
